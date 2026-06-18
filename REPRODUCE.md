@@ -19,10 +19,8 @@ pip install -r requirements.txt
 在 `experiment_formal/` 下创建 `.env` 文件：
 ```
 DEEPSEEK_API_KEY=sk-xxxxxxxxxxxxxxxx
-SILICONFLOW_API_KEY=sk-xxxxxxxxxxxx
 ```
-- DEEPSEEK_API_KEY：被测模型（deepseek-v4-flash）+ 评分模型（deepseek-v4-pro）
-- SILICONFLOW_API_KEY：BGE-M3 嵌入（用于 M 指标计算）
+- DEEPSEEK_API_KEY：被测模型（deepseek-v4-flash）+ 评分模型（deepseek-v4-pro），也用于 BGE-M3 嵌入（M 指标计算）
 
 ## 2. 代码入口
 

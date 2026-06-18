@@ -1,5 +1,4 @@
 # 实验矩阵。分阶段（A主效应/B数量消融/C约束对抗消融），每阶段独立可跑。
-# 详见 ../导论课/通信质量基准_整合版/PIPELINE_修正版.md §三
 
 tasks:
   - key: fundamental
@@ -20,7 +19,7 @@ ablation_N: [3, 5, 7, 9]        # Agent 数量消融
 ablation_constraint: [strict, loose]   # 通信约束消融
 repeats: 3                       # 每配置重复次数（消随机）
 
-# ── 分阶段（继承 PIPELINE 修正版 §三，精简版）──
+# ── 分阶段 ──
 stages:
 
   stage_A:  # 主效应：回答 Q0(优于单Agent吗)、Q1(哪种拓扑最优/任务依赖吗)

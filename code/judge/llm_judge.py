@@ -1,14 +1,14 @@
 """
-judge/llm_judge.py — Y 线 LLM-as-Judge（GLM-5.1）
+judge/llm_judge.py — Y 线 LLM-as-Judge（DeepSeek-V4-Pro）
 
-设计（PIPELINE 修正版 §5.5）：
-  - 单 Judge：glm-5.1（主分析用，无交叉验证）
+设计：
+  - 单 Judge：deepseek-v4-pro（主分析用）
   - 只评 5 通用维度（completeness/accuracy/depth/coherence/actionability）
   - 每维度采样 3 次取中位
   - 加权聚合成主 Y ∈ [0,1]
 
 6 工程规范：分项打分/1-5整数/多次采样/长度归一/独立实例/元评估。
-依赖 backends/clients.py call_glm。
+依赖 backends/clients.py call_judge。
 """
 from __future__ import annotations
 import statistics

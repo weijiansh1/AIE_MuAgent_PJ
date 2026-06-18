@@ -5,7 +5,5 @@
   "stage_B_ablation_N": [301, 302, 303],
   "_stage_B_note": "数量消融：2任务×最优拓扑×4数量×3重复=24 run。",
   "stage_C_ablation_constraint": [301, 302, 303],
-  "_stage_C_note": "约束/对抗消融：2任务×最优拓扑×N=7×{strict,loose}×3重复=24 run。",
-  "smoke": [0],
-  "_smoke_note": "管道验证用，非正式数据。"
+  "_stage_C_note": "约束/对抗消融：2任务×最优拓扑×N=7×{strict,loose}×3重复=24 run。"
 }

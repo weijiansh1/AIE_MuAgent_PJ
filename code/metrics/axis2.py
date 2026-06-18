@@ -1,8 +1,7 @@
 """
 metrics/axis2.py — 轴二：通信行为纪律(R̄/B) + 内容合规(Ψ/Ω/Λ)
 
-本版已砍 C(收敛) 和 Comp(约束遵守)，算法存档见
-../导论课/通信质量基准_整合版/PIPELINE_修正版.md 附录§A。
+本版已砍 C(收敛) 和 Comp(约束遵守)。
 
 依赖 axis1_fidelity._embed/_cosine（embedding 复用）。
 """

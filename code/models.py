@@ -34,13 +34,13 @@ class RunConfig:
     instance_id: str                       # 例 fundamental_0001 / act_0042
     topology: str                          # single|chain|star|graph|hybrid
     seed: int
-    stage: str                             # A|B|C|smoke
+    stage: str                             # A|B|C
     n_agents: int = 7
     constraint_mode: str = "strict"
     # 以下从 config/ 自动填充
     agent_model: str = "deepseek-v4-flash"
     agent_temperature: float = 0.3
-    judge_model: str = "glm-5.1"
+    judge_model: str = "deepseek-v4-pro"
 
 
 @dataclass
@@ -89,7 +89,7 @@ class Scores:
     comm_score: Optional[float] = None  # Single为null
     comm_score_status: str = "ok"       # ok|communication_failed
     # Y 线
-    Y: dict = field(default_factory=dict)  # {glm51: {weighted_mean, per_dim}}
+    Y: dict = field(default_factory=dict)  # {judge: {weighted_mean, per_dim}}
     # 协变量（分析用）
     n_rounds: Optional[int] = None      # graph/hybrid 的辩论轮数
     n_agents: int = 1                   # agent数量（N消融用）

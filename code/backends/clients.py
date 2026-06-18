@@ -2,8 +2,8 @@
 backends/clients.py — LLM 客户端（DeepSeek）
 
 被测Agent: deepseek-v4-flash
-Judge:    deepseek-v4-pro
-都是 OpenAI 兼容端点。模型名全小写。
+Judge:    deepseek-v4-pro（DeepSeek-V4-Pro）
+都是 OpenAI 兼容端点。
 """
 from __future__ import annotations
 import os

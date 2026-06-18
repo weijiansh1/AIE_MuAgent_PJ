@@ -22,7 +22,7 @@ code/
 │   ├── topology.py        ←   拓扑特异（Hub/Path/Loop/Bridge）
 │   └── aggregate.py       ←   CommScore 聚合（几何平均，过 Ψ 门槛）
 ├── judge/
-│   └── llm_judge.py       ← Y 线 GLM-5.1 Judge（P0）：5 通用维度 × 3 采样
+│   └── llm_judge.py       ← Y 线 DeepSeek-V4-Pro Judge（P0）：5 通用维度 × 3 采样
 ├── analyze.py             ← 从 runs 读 trace → 算指标 → 出 summary.csv
 └── requirements.txt       ← 固定依赖
 ```
@@ -41,22 +41,11 @@ code/
    - 关键：trace 里显式存 receiver、references、routing_source、prompt_hash
    - graph/hybrid 的 references 用 prompt 强制 Agent 自标 + LLM 抽取兜底
 
-3. **P0-c `metrics/axis1_fidelity.py`**：Φ 重写为语义版（PIPELINE 修正版 §5.1）。
+3. **P0-c `metrics/axis1_fidelity.py`**：Φ 重写为语义版。
 
-4. **P0-d `judge/llm_judge.py`**：接 GLM-5.1，5 维度 × 3 采样。
+4. **P0-d `judge/llm_judge.py`**：接 deepseek-v4-pro，5 维度 × 3 采样。
 
 5. **P0-e `metrics/aggregate.py`**：CommScore 聚合（改权重 Φ_recv^0.35·Φ_sys^0.35·Ω^0.30）。
-
----
-
-## 与旧 PJ 代码的关系
-
-| PJ 文件 | 复用方式 |
-|---|---|
-| `PJ/experiments/autogen_runner.py` | **复用骨架**：autogen adapter 思路（graph→SelectorGroupChat, hybrid→分组） |
-| `PJ/experiments/backends.py` | **复用**：deepseek/openai 兼容后端 |
-| `PJ/experiments/metrics.py` | **弃用**：MD5 冗余、子串覆盖口径错，换本目录 metrics/ |
-| `PJ/experiments/scorer.py` | **弃用**：Q_llm=null，换本目录 judge/ |
 
 ---
 

@@ -1,7 +1,7 @@
 # 通信数据记录与管理规范
 
 > 本文档定义：trace 怎么记、怎么存、怎么管理，才能让结果**可复现、有源可循、可独立验证**。
-> 这是整个正式实验的命根子。旧 `log/` 的问题就是通信记录散落、格式随拓扑变、无种子无版本——本规范根除这些问题。
+> 这是整个正式实验的命根子。通信记录格式统一、随拓扑变、带种子和版本——本规范保证可复现。
 >
 > 依赖：autogen v0.4+ AgentChat。详见 `config/models.json`。
 
@@ -103,7 +103,7 @@ graph 用 `SelectorGroupChat` 时，autogen 让一个 LLM selector 每轮选下�
 三种方式，按可靠性排序：
 1. **Agent 输出时自标**（最可靠）：prompt 里要求 Agent 在引用前文时标注 `[ref:turn_3]`，后处理解析成 references。需要 prompt 设计配合。
 2. **executor 注入上下文时记录**（中等）：chain/star 编排时，executor 知道喂给 agent 的前文是哪些 turn，直接写进 references。
-3. **事后 LLM 抽取**（兜底）：对没自标的 content，用 GLM-5.1 判定"这段话引用了哪些前序 turn"。
+3. **事后 LLM 抽取**（兜底）：对没自标的 content，用 LLM 判定"这段话引用了哪些前序 turn"。
 
 **正式实验用方式 1+2 组合**：编排类拓扑(chain/star)用方式2（executor 知道），辩论类(graph/hybrid)用方式1（prompt 强制自标）+ 方式3兜底。
 
@@ -139,8 +139,8 @@ trace 里每条消息不记这个，而是在 **manifest.json** 里记 run 级�
 
 ```
 分析结果（summary.csv 某行的 CommScore=0.87）
-        ↑ analyze.py 从 trace 算出来的（指标算法见 PIPELINE 修正版 §五）
-每 run 的 scores.json（M 各指标 + Y_glm51）
+        ↑ analyze.py 从 trace 算出来的
+每 run 的 scores.json（M 各指标 + Y）
         ↑ 从 trace.jsonl 算出来的
 每 run 的 trace.jsonl + manifest.json  ← 冻结的完整上下文
         ↑ 怎么生成的
@@ -233,7 +233,7 @@ analysis/
 
 ---
 
-## 七、与旧 log/ 的根本区别
+## 七、追溯能力
 
 | 维度 | 旧 log/ | 本规范 |
 |---|---|---|
