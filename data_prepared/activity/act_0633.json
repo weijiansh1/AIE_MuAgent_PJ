@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0633",
+  "event_type": "行业展会",
+  "client": "政府经贸部门",
+  "scale_people": 2600,
+  "budget_cny": 1919000,
+  "duration_days": 3,
+  "location_pref": "会展中心",
+  "venue_options": [
+    {
+      "name": "国际展览中心",
+      "capacity": 3536,
+      "rental_cny": 445000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "临时展棚区",
+      "capacity": 4423,
+      "rental_cny": 1237000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "物流布撤展",
+    "参展商管理",
+    "安保/人流管控"
+  ],
+  "stakeholders": [
+    "观众",
+    "场馆",
+    "主办方",
+    "安保"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 865.4,
+    "budget_jitter": 0.853
+  },
+  "instance_id": "act_0633"
+}

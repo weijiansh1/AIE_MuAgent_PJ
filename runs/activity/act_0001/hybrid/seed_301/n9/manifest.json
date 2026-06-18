@@ -1,0 +1,25 @@
+{
+  "run_id": "act_0001__hybrid__N9__seed_301",
+  "task": "activity",
+  "instance_id": "act_0001",
+  "topology": "hybrid",
+  "seed": 301,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#hybrid"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 43,
+  "generated_at": "2026-06-16T17:37:44.107257+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": {
+    "stop_reason": "converged",
+    "n_rounds": 5,
+    "max_rounds": 6
+  }
+}

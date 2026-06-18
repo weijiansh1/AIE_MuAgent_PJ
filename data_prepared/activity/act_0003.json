@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0003",
+  "event_type": "企业年会",
+  "client": "某零售集团",
+  "scale_people": 230,
+  "budget_cny": 240000,
+  "duration_days": 2,
+  "location_pref": "新一线城市，性价比高",
+  "venue_options": [
+    {
+      "name": "国际会议中心",
+      "capacity": 336,
+      "rental_cny": 97000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 294,
+      "rental_cny": 74000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "户外广场",
+      "capacity": 229,
+      "rental_cny": 46000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "含餐饮/节目/颁奖/抽奖",
+    "总预算内完成",
+    "需应急预案"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "外部供应商",
+    "员工"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1135.7,
+    "budget_jitter": 0.919
+  },
+  "instance_id": "act_0003"
+}

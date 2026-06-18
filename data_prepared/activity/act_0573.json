@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0573",
+  "event_type": "婚礼",
+  "client": "跨国家庭",
+  "scale_people": 150,
+  "budget_cny": 178000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 182,
+      "rental_cny": 70000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 190,
+      "rental_cny": 70000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "双方家庭协调",
+    "雨天预案(户外)",
+    "个性化主题"
+  ],
+  "stakeholders": [
+    "新人",
+    "摄影团队",
+    "婚庆团队",
+    "酒店",
+    "双方家庭"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 868.9,
+    "budget_jitter": 1.366
+  },
+  "instance_id": "act_0573"
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0193",
+  "event_type": "新品发布会",
+  "client": "食品饮料公司",
+  "scale_people": 240,
+  "budget_cny": 471000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 322,
+      "rental_cny": 119000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "品牌旗舰店",
+      "capacity": 365,
+      "rental_cny": 95000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "线上直播并发",
+    "含KOL邀约",
+    "需媒体区/体验区/直播"
+  ],
+  "stakeholders": [
+    "市场部",
+    "KOL",
+    "媒体"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2223.7,
+    "budget_jitter": 0.883
+  },
+  "instance_id": "act_0193"
+}

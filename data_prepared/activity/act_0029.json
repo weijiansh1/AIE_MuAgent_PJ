@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0029",
+  "event_type": "企业年会",
+  "client": "某医药企业",
+  "scale_people": 160,
+  "budget_cny": 96000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，交通便利",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 186,
+      "rental_cny": 43000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 211,
+      "rental_cny": 81000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "演出团队",
+    "公司管理层",
+    "外部供应商"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 765.6,
+    "budget_jitter": 0.785
+  },
+  "instance_id": "act_0029"
+}

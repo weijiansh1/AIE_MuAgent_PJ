@@ -1,0 +1,2730 @@
+{
+  "instance_id": "fundamental_0003",
+  "ticker": "CSRA",
+  "company_name": "CSRA Inc.",
+  "gics_sector": "Information Technology",
+  "gics_sub_industry": "IT Consulting & Other Services",
+  "headquarters": "Falls Church, Virginia",
+  "fundamentals": [
+    {
+      "": "394",
+      "Ticker Symbol": "CSRA",
+      "Period Ending": "2015-04-03",
+      "Accounts Payable": "680696000.0",
+      "Accounts Receivable": "7996000.0",
+      "Add'l income/expense items": "-5608000.0",
+      "After Tax ROE": "25.0",
+      "Capital Expenditures": "-70183000.0",
+      "Capital Surplus": "0.0",
+      "Cash Ratio": "1.0",
+      "Cash and Cash Equivalents": "4979000.0",
+      "Changes in Inventories": "0.0",
+      "Common Stocks": "0.0",
+      "Cost of Revenue": "3282301000.0",
+      "Current Ratio": "113.0",
+      "Deferred Asset Charges": "0.0",
+      "Deferred Liability Charges": "153297000.0",
+      "Depreciation": "146764000.0",
+      "Earnings Before Interest and Tax": "450572000.0",
+      "Earnings Before Tax": "428708000.0",
+      "Effect of Exchange Rate": "0.0",
+      "Equity Earnings/Loss Unconsolidated Subsidiary": "0.0",
+      "Fixed Assets": "436732000.0",
+      "Goodwill": "802582000.0",
+      "Gross Margin": "19.0",
+      "Gross Profit": "787445000.0",
+      "Income Tax": "160996000.0",
+      "Intangible Assets": "68666000.0",
+      "Interest Expense": "21864000.0",
+      "Inventory": "0.0",
+      "Investments": "0.0",
+      "Liabilities": "3066000.0",
+      "Long-Term Debt": "129933000.0",
+      "Long-Term Investments": "0.0",
+      "Minority Interest": "27961000.0",
+      "Misc. Stocks": "0.0",
+      "Net Borrowings": "-28902000.0",
+      "Net Cash Flow": "1000000.0",
+      "Net Cash Flow-Operating": "486938000.0",
+      "Net Cash Flows-Financing": "-369289000.0",
+      "Net Cash Flows-Investing": "-116649000.0",
+      "Net Income": "265835000.0",
+      "Net Income Adjustments": "26618000.0",
+      "Net Income Applicable to Common Shareholders": "251757000.0",
+      "Net Income-Cont. Operations": "267712000.0",
+      "Net Receivables": "696727000.0",
+      "Non-Recurring Items": "0.0",
+      "Operating Income": "456180000.0",
+      "Operating Margin": "11.0",
+      "Other Assets": "58931000.0",
+      "Other Current Assets": "92665000.0",
+      "Other Current Liabilities": "0.0",
+      "Other Equity": "1067087000.0",
+      "Other Financing Activities": "0.0",
+      "Other Investing Activities": "-46466000.0",
+      "Other Liabilities": "80957000.0",
+      "Other Operating Activities": "36659000.0",
+      "Other Operating Items": "137058000.0",
+      "Pre-Tax Margin": "11.0",
+      "Pre-Tax ROE": "40.0",
+      "Profit Margin": "7.0",
+      "Quick Ratio": "113.0",
+      "Research and Development": "0.0",
+      "Retained Earnings": "0.0",
+      "Sale and Purchase of Stock": "-340387000.0",
+      "Sales, General and Admin.": "194207000.0",
+      "Short-Term Debt / Current Portion of Long-Term Debt": "21351000.0",
+      "Short-Term Investments": "0.0",
+      "Total Assets": "2161282000.0",
+      "Total Current Assets": "794371000.0",
+      "Total Current Liabilities": "702047000.0",
+      "Total Equity": "1067087000.0",
+      "Total Liabilities": "1094195000.0",
+      "Total Liabilities & Equity": "2161282000.0",
+      "Total Revenue": "4069746000.0",
+      "Treasury Stock": "0.0",
+      "For Year": "",
+      "Earnings Per Share": "",
+      "Estimated Shares Outstanding": ""
+    },
+    {
+      "": "395",
+      "Ticker Symbol": "CSRA",
+      "Period Ending": "2016-04-01",
+      "Accounts Payable": "915548000.0",
+      "Accounts Receivable": "185939000.0",
+      "Add'l income/expense items": "15221000.0",
+      "After Tax ROE": "159.0",
+      "Capital Expenditures": "-139420000.0",
+      "Capital Surplus": "117376000.0",
+      "Cash Ratio": "12.0",
+      "Cash and Cash Equivalents": "130016000.0",
+      "Changes in Inventories": "0.0",
+      "Common Stocks": "163000.0",
+      "Cost of Revenue": "3575631000.0",
+      "Current Ratio": "93.0",
+      "Deferred Asset Charges": "0.0",
+      "Deferred Liability Charges": "162844000.0",
+      "Depreciation": "195189000.0",
+      "Earnings Before Interest and Tax": "202564000.0",
+      "Earnings Before Tax": "149089000.0",
+      "Effect of Exchange Rate": "0.0",
+      "Equity Earnings/Loss Unconsolidated Subsidiary": "0.0",
+      "Fixed Assets": "530087000.0",
+      "Goodwill": "2332158000.0",
+      "Gross Margin": "16.0",
+      "Gross Profit": "674816000.0",
+      "Income Tax": "46167000.0",
+      "Intangible Assets": "910836000.0",
+      "Interest Expense": "53475000.0",
+      "Inventory": "0.0",
+      "Investments": "0.0",
+      "Liabilities": "-60266000.0",
+      "Long-Term Debt": "2764854000.0",
+      "Long-Term Investments": "0.0",
+      "Minority Interest": "25692000.0",
+      "Misc. Stocks": "0.0",
+      "Net Borrowings": "2463465000.0",
+      "Net Cash Flow": "125037000.0",
+      "Net Cash Flow-Operating": "553516000.0",
+      "Net Cash Flows-Financing": "1176840000.0",
+      "Net Cash Flows-Investing": "-1605319000.0",
+      "Net Income": "102922000.0",
+      "Net Income Adjustments": "159587000.0",
+      "Net Income Applicable to Common Shareholders": "87145000.0",
+      "Net Income-Cont. Operations": "102922000.0",
+      "Net Receivables": "751228000.0",
+      "Non-Recurring Items": "117987000.0",
+      "Operating Income": "187343000.0",
+      "Operating Margin": "4.0",
+      "Other Assets": "68697000.0",
+      "Other Current Assets": "123278000.0",
+      "Other Current Liabilities": "0.0",
+      "Other Equity": "20908000.0",
+      "Other Financing Activities": "7977000.0",
+      "Other Investing Activities": "-1465899000.0",
+      "Other Liabilities": "742625000.0",
+      "Other Operating Activities": "-29855000.0",
+      "Other Operating Items": "182242000.0",
+      "Pre-Tax Margin": "4.0",
+      "Pre-Tax ROE": "231.0",
+      "Profit Margin": "2.0",
+      "Quick Ratio": "93.0",
+      "Research and Development": "0.0",
+      "Retained Earnings": "-73901000.0",
+      "Sale and Purchase of Stock": "-74733000.0",
+      "Sales, General and Admin.": "187244000.0",
+      "Short-Term Debt / Current Portion of Long-Term Debt": "170191000.0",
+      "Short-Term Investments": "0.0",
+      "Total Assets": "4846300000.0",
+      "Total Current Assets": "1004522000.0",
+      "Total Current Liabilities": "1085739000.0",
+      "Total Equity": "64546000.0",
+      "Total Liabilities": "4781754000.0",
+      "Total Liabilities & Equity": "4846300000.0",
+      "Total Revenue": "4250447000.0",
+      "Treasury Stock": "0.0",
+      "For Year": "2016.0",
+      "Earnings Per Share": "0.54",
+      "Estimated Shares Outstanding": "190596296.296"
+    }
+  ],
+  "prices": [
+    {
+      "date": "2015-11-16",
+      "symbol": "CSRA",
+      "open": "30.5",
+      "close": "31.9",
+      "low": "30.5",
+      "high": "32.900002",
+      "volume": "80700.0"
+    },
+    {
+      "date": "2015-11-17",
+      "symbol": "CSRA",
+      "open": "32.189999",
+      "close": "32.974998",
+      "low": "32.189999",
+      "high": "33.439999",
+      "volume": "144700.0"
+    },
+    {
+      "date": "2015-11-18",
+      "symbol": "CSRA",
+      "open": "33.0",
+      "close": "33.02",
+      "low": "33.0",
+      "high": "33.279999",
+      "volume": "18900.0"
+    },
+    {
+      "date": "2015-11-19",
+      "symbol": "CSRA",
+      "open": "33.189999",
+      "close": "32.5",
+      "low": "32.5",
+      "high": "33.189999",
+      "volume": "454100.0"
+    },
+    {
+      "date": "2015-11-20",
+      "symbol": "CSRA",
+      "open": "32.990002",
+      "close": "32.200001",
+      "low": "32.060001",
+      "high": "32.990002",
+      "volume": "58400.0"
+    },
+    {
+      "date": "2015-11-23",
+      "symbol": "CSRA",
+      "open": "32.5",
+      "close": "32.450001",
+      "low": "32.25",
+      "high": "32.59",
+      "volume": "32800.0"
+    },
+    {
+      "date": "2015-11-24",
+      "symbol": "CSRA",
+      "open": "32.779999",
+      "close": "31.98",
+      "low": "31.48",
+      "high": "32.790001",
+      "volume": "88500.0"
+    },
+    {
+      "date": "2015-11-25",
+      "symbol": "CSRA",
+      "open": "32.009998",
+      "close": "30.389999",
+      "low": "30.0",
+      "high": "32.009998",
+      "volume": "2005400.0"
+    },
+    {
+      "date": "2015-11-27",
+      "symbol": "CSRA",
+      "open": "29.110001",
+      "close": "29.209999",
+      "low": "29.08",
+      "high": "30.99",
+      "volume": "5199700.0"
+    },
+    {
+      "date": "2015-11-30",
+      "symbol": "CSRA",
+      "open": "29.389999",
+      "close": "31.51",
+      "low": "29.049999",
+      "high": "32.599998",
+      "volume": "8567500.0"
+    },
+    {
+      "date": "2015-12-01",
+      "symbol": "CSRA",
+      "open": "31.52",
+      "close": "30.57",
+      "low": "29.98",
+      "high": "31.52",
+      "volume": "3789500.0"
+    },
+    {
+      "date": "2015-12-02",
+      "symbol": "CSRA",
+      "open": "30.07",
+      "close": "30.76",
+      "low": "30.0",
+      "high": "31.17",
+      "volume": "3214500.0"
+    },
+    {
+      "date": "2015-12-03",
+      "symbol": "CSRA",
+      "open": "30.799999",
+      "close": "29.4",
+      "low": "27.51",
+      "high": "30.799999",
+      "volume": "8547100.0"
+    },
+    {
+      "date": "2015-12-04",
+      "symbol": "CSRA",
+      "open": "28.809999",
+      "close": "29.0",
+      "low": "28.639999",
+      "high": "30.040001",
+      "volume": "5684500.0"
+    },
+    {
+      "date": "2015-12-07",
+      "symbol": "CSRA",
+      "open": "29.0",
+      "close": "28.629999",
+      "low": "28.469999",
+      "high": "29.209999",
+      "volume": "3102600.0"
+    },
+    {
+      "date": "2015-12-08",
+      "symbol": "CSRA",
+      "open": "28.16",
+      "close": "27.91",
+      "low": "26.719999",
+      "high": "28.75",
+      "volume": "3959400.0"
+    },
+    {
+      "date": "2015-12-09",
+      "symbol": "CSRA",
+      "open": "27.91",
+      "close": "28.08",
+      "low": "26.950001",
+      "high": "28.75",
+      "volume": "2887300.0"
+    },
+    {
+      "date": "2015-12-10",
+      "symbol": "CSRA",
+      "open": "27.77",
+      "close": "28.540001",
+      "low": "27.601999",
+      "high": "28.780001",
+      "volume": "4054400.0"
+    },
+    {
+      "date": "2015-12-11",
+      "symbol": "CSRA",
+      "open": "28.17",
+      "close": "28.92",
+      "low": "27.91",
+      "high": "29.209999",
+      "volume": "2172300.0"
+    },
+    {
+      "date": "2015-12-14",
+      "symbol": "CSRA",
+      "open": "28.940001",
+      "close": "28.42",
+      "low": "28.139999",
+      "high": "29.23",
+      "volume": "1355000.0"
+    },
+    {
+      "date": "2015-12-15",
+      "symbol": "CSRA",
+      "open": "28.32",
+      "close": "27.530001",
+      "low": "27.450001",
+      "high": "28.940001",
+      "volume": "2341500.0"
+    },
+    {
+      "date": "2015-12-16",
+      "symbol": "CSRA",
+      "open": "27.76",
+      "close": "27.440001",
+      "low": "26.799999",
+      "high": "28.059999",
+      "volume": "2268400.0"
+    },
+    {
+      "date": "2015-12-17",
+      "symbol": "CSRA",
+      "open": "27.42",
+      "close": "26.67",
+      "low": "26.370001",
+      "high": "27.84",
+      "volume": "2309000.0"
+    },
+    {
+      "date": "2015-12-18",
+      "symbol": "CSRA",
+      "open": "26.43",
+      "close": "27.459999",
+      "low": "26.26",
+      "high": "27.75",
+      "volume": "2778700.0"
+    },
+    {
+      "date": "2015-12-21",
+      "symbol": "CSRA",
+      "open": "27.84",
+      "close": "27.360001",
+      "low": "26.77",
+      "high": "28.129999",
+      "volume": "1330400.0"
+    },
+    {
+      "date": "2015-12-22",
+      "symbol": "CSRA",
+      "open": "27.18",
+      "close": "27.08",
+      "low": "26.84",
+      "high": "27.76",
+      "volume": "1394800.0"
+    },
+    {
+      "date": "2015-12-23",
+      "symbol": "CSRA",
+      "open": "27.120001",
+      "close": "27.01",
+      "low": "26.9",
+      "high": "27.43",
+      "volume": "1826200.0"
+    },
+    {
+      "date": "2015-12-24",
+      "symbol": "CSRA",
+      "open": "26.790001",
+      "close": "28.02",
+      "low": "26.68",
+      "high": "28.43",
+      "volume": "723900.0"
+    },
+    {
+      "date": "2015-12-28",
+      "symbol": "CSRA",
+      "open": "27.99",
+      "close": "29.49",
+      "low": "27.879999",
+      "high": "29.530001",
+      "volume": "1138700.0"
+    },
+    {
+      "date": "2015-12-29",
+      "symbol": "CSRA",
+      "open": "29.540001",
+      "close": "29.59",
+      "low": "29.245001",
+      "high": "30.15",
+      "volume": "1608000.0"
+    },
+    {
+      "date": "2015-12-30",
+      "symbol": "CSRA",
+      "open": "29.540001",
+      "close": "29.85",
+      "low": "29.459999",
+      "high": "30.17",
+      "volume": "1290000.0"
+    },
+    {
+      "date": "2015-12-31",
+      "symbol": "CSRA",
+      "open": "29.620001",
+      "close": "30.0",
+      "low": "29.610001",
+      "high": "30.34",
+      "volume": "944600.0"
+    },
+    {
+      "date": "2016-01-04",
+      "symbol": "CSRA",
+      "open": "29.57",
+      "close": "29.18",
+      "low": "28.860001",
+      "high": "29.747999",
+      "volume": "1826700.0"
+    },
+    {
+      "date": "2016-01-05",
+      "symbol": "CSRA",
+      "open": "29.0",
+      "close": "28.51",
+      "low": "28.004999",
+      "high": "29.48",
+      "volume": "2439100.0"
+    },
+    {
+      "date": "2016-01-06",
+      "symbol": "CSRA",
+      "open": "28.059999",
+      "close": "28.059999",
+      "low": "27.870001",
+      "high": "28.360001",
+      "volume": "1561500.0"
+    },
+    {
+      "date": "2016-01-07",
+      "symbol": "CSRA",
+      "open": "27.66",
+      "close": "27.469999",
+      "low": "27.34",
+      "high": "28.110001",
+      "volume": "2597600.0"
+    },
+    {
+      "date": "2016-01-08",
+      "symbol": "CSRA",
+      "open": "27.709999",
+      "close": "27.690001",
+      "low": "27.190001",
+      "high": "28.059999",
+      "volume": "2013900.0"
+    },
+    {
+      "date": "2016-01-11",
+      "symbol": "CSRA",
+      "open": "27.82",
+      "close": "28.09",
+      "low": "27.360001",
+      "high": "28.209999",
+      "volume": "2192700.0"
+    },
+    {
+      "date": "2016-01-12",
+      "symbol": "CSRA",
+      "open": "28.09",
+      "close": "29.02",
+      "low": "27.809999",
+      "high": "29.110001",
+      "volume": "1693000.0"
+    },
+    {
+      "date": "2016-01-13",
+      "symbol": "CSRA",
+      "open": "29.08",
+      "close": "28.76",
+      "low": "28.440001",
+      "high": "29.309999",
+      "volume": "1673200.0"
+    },
+    {
+      "date": "2016-01-14",
+      "symbol": "CSRA",
+      "open": "28.98",
+      "close": "29.15",
+      "low": "28.620001",
+      "high": "29.299999",
+      "volume": "1558400.0"
+    },
+    {
+      "date": "2016-01-15",
+      "symbol": "CSRA",
+      "open": "28.540001",
+      "close": "28.42",
+      "low": "27.92",
+      "high": "28.639999",
+      "volume": "2345900.0"
+    },
+    {
+      "date": "2016-01-19",
+      "symbol": "CSRA",
+      "open": "28.559999",
+      "close": "28.82",
+      "low": "28.48",
+      "high": "29.15",
+      "volume": "2939600.0"
+    },
+    {
+      "date": "2016-01-20",
+      "symbol": "CSRA",
+      "open": "28.48",
+      "close": "27.92",
+      "low": "27.110001",
+      "high": "28.629999",
+      "volume": "2302200.0"
+    },
+    {
+      "date": "2016-01-21",
+      "symbol": "CSRA",
+      "open": "28.07",
+      "close": "26.799999",
+      "low": "26.65",
+      "high": "28.25",
+      "volume": "1601200.0"
+    },
+    {
+      "date": "2016-01-22",
+      "symbol": "CSRA",
+      "open": "27.1",
+      "close": "27.85",
+      "low": "26.49",
+      "high": "27.950001",
+      "volume": "1589900.0"
+    },
+    {
+      "date": "2016-01-25",
+      "symbol": "CSRA",
+      "open": "27.65",
+      "close": "26.5",
+      "low": "26.42",
+      "high": "27.65",
+      "volume": "1652400.0"
+    },
+    {
+      "date": "2016-01-26",
+      "symbol": "CSRA",
+      "open": "26.540001",
+      "close": "26.809999",
+      "low": "26.059999",
+      "high": "27.32",
+      "volume": "1540100.0"
+    },
+    {
+      "date": "2016-01-27",
+      "symbol": "CSRA",
+      "open": "26.809999",
+      "close": "26.110001",
+      "low": "24.74",
+      "high": "26.809999",
+      "volume": "2822200.0"
+    },
+    {
+      "date": "2016-01-28",
+      "symbol": "CSRA",
+      "open": "26.08",
+      "close": "25.889999",
+      "low": "25.6",
+      "high": "26.48",
+      "volume": "1050400.0"
+    },
+    {
+      "date": "2016-01-29",
+      "symbol": "CSRA",
+      "open": "26.08",
+      "close": "26.780001",
+      "low": "25.709999",
+      "high": "26.92",
+      "volume": "1718000.0"
+    },
+    {
+      "date": "2016-02-01",
+      "symbol": "CSRA",
+      "open": "26.74",
+      "close": "26.809999",
+      "low": "26.379999",
+      "high": "27.059999",
+      "volume": "1275300.0"
+    },
+    {
+      "date": "2016-02-02",
+      "symbol": "CSRA",
+      "open": "26.459999",
+      "close": "26.459999",
+      "low": "26.02",
+      "high": "26.620001",
+      "volume": "1026700.0"
+    },
+    {
+      "date": "2016-02-03",
+      "symbol": "CSRA",
+      "open": "26.58",
+      "close": "26.17",
+      "low": "25.49",
+      "high": "26.620001",
+      "volume": "911800.0"
+    },
+    {
+      "date": "2016-02-04",
+      "symbol": "CSRA",
+      "open": "26.190001",
+      "close": "25.84",
+      "low": "25.74",
+      "high": "26.65",
+      "volume": "1452000.0"
+    },
+    {
+      "date": "2016-02-05",
+      "symbol": "CSRA",
+      "open": "25.709999",
+      "close": "24.639999",
+      "low": "24.5",
+      "high": "25.879999",
+      "volume": "1598200.0"
+    },
+    {
+      "date": "2016-02-08",
+      "symbol": "CSRA",
+      "open": "24.24",
+      "close": "22.889999",
+      "low": "20.98",
+      "high": "24.280001",
+      "volume": "2827800.0"
+    },
+    {
+      "date": "2016-02-09",
+      "symbol": "CSRA",
+      "open": "22.200001",
+      "close": "22.34",
+      "low": "21.040001",
+      "high": "23.209999",
+      "volume": "3112000.0"
+    },
+    {
+      "date": "2016-02-10",
+      "symbol": "CSRA",
+      "open": "22.290001",
+      "close": "22.34",
+      "low": "22.040001",
+      "high": "23.85",
+      "volume": "2689200.0"
+    },
+    {
+      "date": "2016-02-11",
+      "symbol": "CSRA",
+      "open": "25.209999",
+      "close": "24.76",
+      "low": "23.74",
+      "high": "25.379999",
+      "volume": "3755400.0"
+    },
+    {
+      "date": "2016-02-12",
+      "symbol": "CSRA",
+      "open": "24.950001",
+      "close": "25.75",
+      "low": "24.059999",
+      "high": "26.030001",
+      "volume": "2727300.0"
+    },
+    {
+      "date": "2016-02-16",
+      "symbol": "CSRA",
+      "open": "25.99",
+      "close": "25.309999",
+      "low": "25.120001",
+      "high": "26.540001",
+      "volume": "1762300.0"
+    },
+    {
+      "date": "2016-02-17",
+      "symbol": "CSRA",
+      "open": "25.6",
+      "close": "25.370001",
+      "low": "24.870001",
+      "high": "26.389999",
+      "volume": "1546700.0"
+    },
+    {
+      "date": "2016-02-18",
+      "symbol": "CSRA",
+      "open": "25.65",
+      "close": "25.84",
+      "low": "24.950001",
+      "high": "25.940001",
+      "volume": "923300.0"
+    },
+    {
+      "date": "2016-02-19",
+      "symbol": "CSRA",
+      "open": "25.879999",
+      "close": "26.129999",
+      "low": "25.68",
+      "high": "26.360001",
+      "volume": "1007900.0"
+    },
+    {
+      "date": "2016-02-22",
+      "symbol": "CSRA",
+      "open": "26.59",
+      "close": "26.690001",
+      "low": "26.17",
+      "high": "27.450001",
+      "volume": "1209600.0"
+    },
+    {
+      "date": "2016-02-23",
+      "symbol": "CSRA",
+      "open": "26.559999",
+      "close": "26.200001",
+      "low": "25.469999",
+      "high": "26.93",
+      "volume": "1396100.0"
+    },
+    {
+      "date": "2016-02-24",
+      "symbol": "CSRA",
+      "open": "26.530001",
+      "close": "25.75",
+      "low": "24.889999",
+      "high": "26.66",
+      "volume": "1631900.0"
+    },
+    {
+      "date": "2016-02-25",
+      "symbol": "CSRA",
+      "open": "26.1",
+      "close": "26.540001",
+      "low": "25.360001",
+      "high": "26.559999",
+      "volume": "988500.0"
+    },
+    {
+      "date": "2016-02-26",
+      "symbol": "CSRA",
+      "open": "26.59",
+      "close": "26.6",
+      "low": "26.309999",
+      "high": "27.49",
+      "volume": "963600.0"
+    },
+    {
+      "date": "2016-02-29",
+      "symbol": "CSRA",
+      "open": "26.440001",
+      "close": "25.950001",
+      "low": "25.92",
+      "high": "27.16",
+      "volume": "1007600.0"
+    },
+    {
+      "date": "2016-03-01",
+      "symbol": "CSRA",
+      "open": "26.370001",
+      "close": "25.809999",
+      "low": "25.49",
+      "high": "26.5",
+      "volume": "957900.0"
+    },
+    {
+      "date": "2016-03-02",
+      "symbol": "CSRA",
+      "open": "25.709999",
+      "close": "25.799999",
+      "low": "25.549999",
+      "high": "26.33",
+      "volume": "886900.0"
+    },
+    {
+      "date": "2016-03-03",
+      "symbol": "CSRA",
+      "open": "25.77",
+      "close": "26.120001",
+      "low": "25.59",
+      "high": "26.26",
+      "volume": "925500.0"
+    },
+    {
+      "date": "2016-03-04",
+      "symbol": "CSRA",
+      "open": "26.299999",
+      "close": "25.82",
+      "low": "25.43",
+      "high": "26.34",
+      "volume": "841100.0"
+    },
+    {
+      "date": "2016-03-07",
+      "symbol": "CSRA",
+      "open": "25.76",
+      "close": "26.200001",
+      "low": "25.74",
+      "high": "26.4",
+      "volume": "971200.0"
+    },
+    {
+      "date": "2016-03-08",
+      "symbol": "CSRA",
+      "open": "25.959999",
+      "close": "25.51",
+      "low": "25.49",
+      "high": "26.200001",
+      "volume": "1182500.0"
+    },
+    {
+      "date": "2016-03-09",
+      "symbol": "CSRA",
+      "open": "26.0",
+      "close": "25.33",
+      "low": "24.93",
+      "high": "26.0",
+      "volume": "919900.0"
+    },
+    {
+      "date": "2016-03-10",
+      "symbol": "CSRA",
+      "open": "25.209999",
+      "close": "24.66",
+      "low": "24.58",
+      "high": "25.5",
+      "volume": "751300.0"
+    },
+    {
+      "date": "2016-03-11",
+      "symbol": "CSRA",
+      "open": "24.940001",
+      "close": "25.01",
+      "low": "24.719999",
+      "high": "25.23",
+      "volume": "915300.0"
+    },
+    {
+      "date": "2016-03-14",
+      "symbol": "CSRA",
+      "open": "24.860001",
+      "close": "25.16",
+      "low": "24.860001",
+      "high": "25.360001",
+      "volume": "768800.0"
+    },
+    {
+      "date": "2016-03-15",
+      "symbol": "CSRA",
+      "open": "24.969999",
+      "close": "25.07",
+      "low": "24.67",
+      "high": "25.299999",
+      "volume": "893700.0"
+    },
+    {
+      "date": "2016-03-16",
+      "symbol": "CSRA",
+      "open": "24.99",
+      "close": "24.66",
+      "low": "24.629999",
+      "high": "25.08",
+      "volume": "809200.0"
+    },
+    {
+      "date": "2016-03-17",
+      "symbol": "CSRA",
+      "open": "24.719999",
+      "close": "24.799999",
+      "low": "24.66",
+      "high": "25.27",
+      "volume": "1290300.0"
+    },
+    {
+      "date": "2016-03-18",
+      "symbol": "CSRA",
+      "open": "24.940001",
+      "close": "24.51",
+      "low": "24.450001",
+      "high": "25.190001",
+      "volume": "3183200.0"
+    },
+    {
+      "date": "2016-03-21",
+      "symbol": "CSRA",
+      "open": "24.620001",
+      "close": "24.59",
+      "low": "24.299999",
+      "high": "24.98",
+      "volume": "1669200.0"
+    },
+    {
+      "date": "2016-03-22",
+      "symbol": "CSRA",
+      "open": "24.450001",
+      "close": "24.190001",
+      "low": "24.190001",
+      "high": "24.74",
+      "volume": "1116300.0"
+    },
+    {
+      "date": "2016-03-23",
+      "symbol": "CSRA",
+      "open": "23.66",
+      "close": "24.17",
+      "low": "23.66",
+      "high": "24.26",
+      "volume": "1028900.0"
+    },
+    {
+      "date": "2016-03-24",
+      "symbol": "CSRA",
+      "open": "24.030001",
+      "close": "24.360001",
+      "low": "23.889999",
+      "high": "24.735001",
+      "volume": "1073900.0"
+    },
+    {
+      "date": "2016-03-28",
+      "symbol": "CSRA",
+      "open": "24.389999",
+      "close": "25.860001",
+      "low": "24.360001",
+      "high": "26.110001",
+      "volume": "1578700.0"
+    },
+    {
+      "date": "2016-03-29",
+      "symbol": "CSRA",
+      "open": "25.92",
+      "close": "26.559999",
+      "low": "25.485001",
+      "high": "26.68",
+      "volume": "1389900.0"
+    },
+    {
+      "date": "2016-03-30",
+      "symbol": "CSRA",
+      "open": "26.75",
+      "close": "27.190001",
+      "low": "26.746",
+      "high": "27.700001",
+      "volume": "1975400.0"
+    },
+    {
+      "date": "2016-03-31",
+      "symbol": "CSRA",
+      "open": "27.139999",
+      "close": "26.9",
+      "low": "26.52",
+      "high": "27.436001",
+      "volume": "1640500.0"
+    },
+    {
+      "date": "2016-04-01",
+      "symbol": "CSRA",
+      "open": "26.559999",
+      "close": "27.27",
+      "low": "26.450001",
+      "high": "27.360001",
+      "volume": "1276600.0"
+    },
+    {
+      "date": "2016-04-04",
+      "symbol": "CSRA",
+      "open": "27.32",
+      "close": "26.879999",
+      "low": "26.84",
+      "high": "27.32",
+      "volume": "1131800.0"
+    },
+    {
+      "date": "2016-04-05",
+      "symbol": "CSRA",
+      "open": "26.690001",
+      "close": "26.389999",
+      "low": "25.975",
+      "high": "26.860001",
+      "volume": "1312200.0"
+    },
+    {
+      "date": "2016-04-06",
+      "symbol": "CSRA",
+      "open": "26.450001",
+      "close": "26.450001",
+      "low": "26.25",
+      "high": "26.719999",
+      "volume": "742500.0"
+    },
+    {
+      "date": "2016-04-07",
+      "symbol": "CSRA",
+      "open": "26.299999",
+      "close": "25.75",
+      "low": "25.700001",
+      "high": "26.34",
+      "volume": "1299400.0"
+    },
+    {
+      "date": "2016-04-08",
+      "symbol": "CSRA",
+      "open": "25.91",
+      "close": "25.68",
+      "low": "25.5",
+      "high": "26.1",
+      "volume": "963300.0"
+    },
+    {
+      "date": "2016-04-11",
+      "symbol": "CSRA",
+      "open": "25.83",
+      "close": "26.190001",
+      "low": "25.620001",
+      "high": "26.27",
+      "volume": "1088100.0"
+    },
+    {
+      "date": "2016-04-12",
+      "symbol": "CSRA",
+      "open": "26.18",
+      "close": "26.15",
+      "low": "25.9",
+      "high": "26.42",
+      "volume": "1128000.0"
+    },
+    {
+      "date": "2016-04-13",
+      "symbol": "CSRA",
+      "open": "26.23",
+      "close": "26.49",
+      "low": "25.969999",
+      "high": "26.51",
+      "volume": "1154600.0"
+    },
+    {
+      "date": "2016-04-14",
+      "symbol": "CSRA",
+      "open": "26.469999",
+      "close": "26.940001",
+      "low": "26.16",
+      "high": "26.98",
+      "volume": "1446100.0"
+    },
+    {
+      "date": "2016-04-15",
+      "symbol": "CSRA",
+      "open": "26.91",
+      "close": "27.18",
+      "low": "26.73",
+      "high": "27.209999",
+      "volume": "1098400.0"
+    },
+    {
+      "date": "2016-04-18",
+      "symbol": "CSRA",
+      "open": "27.15",
+      "close": "27.15",
+      "low": "26.889999",
+      "high": "27.280001",
+      "volume": "674100.0"
+    },
+    {
+      "date": "2016-04-19",
+      "symbol": "CSRA",
+      "open": "27.18",
+      "close": "27.129999",
+      "low": "26.924999",
+      "high": "27.290001",
+      "volume": "681000.0"
+    },
+    {
+      "date": "2016-04-20",
+      "symbol": "CSRA",
+      "open": "27.120001",
+      "close": "26.48",
+      "low": "26.43",
+      "high": "27.24",
+      "volume": "920100.0"
+    },
+    {
+      "date": "2016-04-21",
+      "symbol": "CSRA",
+      "open": "26.4",
+      "close": "26.6",
+      "low": "26.4",
+      "high": "26.84",
+      "volume": "605500.0"
+    },
+    {
+      "date": "2016-04-22",
+      "symbol": "CSRA",
+      "open": "26.530001",
+      "close": "26.66",
+      "low": "26.360001",
+      "high": "26.700001",
+      "volume": "518700.0"
+    },
+    {
+      "date": "2016-04-25",
+      "symbol": "CSRA",
+      "open": "26.6",
+      "close": "27.01",
+      "low": "26.540001",
+      "high": "27.110001",
+      "volume": "518000.0"
+    },
+    {
+      "date": "2016-04-26",
+      "symbol": "CSRA",
+      "open": "26.950001",
+      "close": "26.49",
+      "low": "26.440001",
+      "high": "27.25",
+      "volume": "934100.0"
+    },
+    {
+      "date": "2016-04-27",
+      "symbol": "CSRA",
+      "open": "26.530001",
+      "close": "26.58",
+      "low": "26.43",
+      "high": "26.799999",
+      "volume": "535000.0"
+    },
+    {
+      "date": "2016-04-28",
+      "symbol": "CSRA",
+      "open": "26.51",
+      "close": "26.59",
+      "low": "26.290001",
+      "high": "26.940001",
+      "volume": "804500.0"
+    },
+    {
+      "date": "2016-04-29",
+      "symbol": "CSRA",
+      "open": "26.49",
+      "close": "25.959999",
+      "low": "25.84",
+      "high": "26.49",
+      "volume": "794700.0"
+    },
+    {
+      "date": "2016-05-02",
+      "symbol": "CSRA",
+      "open": "25.940001",
+      "close": "26.030001",
+      "low": "25.780001",
+      "high": "26.280001",
+      "volume": "604900.0"
+    },
+    {
+      "date": "2016-05-03",
+      "symbol": "CSRA",
+      "open": "25.889999",
+      "close": "25.33",
+      "low": "25.25",
+      "high": "25.889999",
+      "volume": "731100.0"
+    },
+    {
+      "date": "2016-05-04",
+      "symbol": "CSRA",
+      "open": "25.27",
+      "close": "25.530001",
+      "low": "25.0",
+      "high": "25.65",
+      "volume": "635800.0"
+    },
+    {
+      "date": "2016-05-05",
+      "symbol": "CSRA",
+      "open": "25.49",
+      "close": "25.16",
+      "low": "24.969999",
+      "high": "25.530001",
+      "volume": "1113700.0"
+    },
+    {
+      "date": "2016-05-06",
+      "symbol": "CSRA",
+      "open": "25.09",
+      "close": "25.809999",
+      "low": "24.91",
+      "high": "25.809999",
+      "volume": "624900.0"
+    },
+    {
+      "date": "2016-05-09",
+      "symbol": "CSRA",
+      "open": "25.82",
+      "close": "26.219999",
+      "low": "25.819",
+      "high": "26.26",
+      "volume": "495800.0"
+    },
+    {
+      "date": "2016-05-10",
+      "symbol": "CSRA",
+      "open": "26.32",
+      "close": "26.139999",
+      "low": "25.809999",
+      "high": "26.32",
+      "volume": "607700.0"
+    },
+    {
+      "date": "2016-05-11",
+      "symbol": "CSRA",
+      "open": "25.950001",
+      "close": "25.18",
+      "low": "25.18",
+      "high": "26.09",
+      "volume": "745300.0"
+    },
+    {
+      "date": "2016-05-12",
+      "symbol": "CSRA",
+      "open": "25.040001",
+      "close": "24.23",
+      "low": "23.775",
+      "high": "25.059999",
+      "volume": "1740900.0"
+    },
+    {
+      "date": "2016-05-13",
+      "symbol": "CSRA",
+      "open": "24.24",
+      "close": "24.27",
+      "low": "24.08",
+      "high": "24.49",
+      "volume": "602700.0"
+    },
+    {
+      "date": "2016-05-16",
+      "symbol": "CSRA",
+      "open": "24.370001",
+      "close": "24.43",
+      "low": "24.27",
+      "high": "24.73",
+      "volume": "502200.0"
+    },
+    {
+      "date": "2016-05-17",
+      "symbol": "CSRA",
+      "open": "24.42",
+      "close": "24.139999",
+      "low": "24.07",
+      "high": "24.51",
+      "volume": "732700.0"
+    },
+    {
+      "date": "2016-05-18",
+      "symbol": "CSRA",
+      "open": "24.18",
+      "close": "24.42",
+      "low": "23.85",
+      "high": "24.565001",
+      "volume": "654700.0"
+    },
+    {
+      "date": "2016-05-19",
+      "symbol": "CSRA",
+      "open": "24.299999",
+      "close": "24.58",
+      "low": "24.24",
+      "high": "24.719999",
+      "volume": "724400.0"
+    },
+    {
+      "date": "2016-05-20",
+      "symbol": "CSRA",
+      "open": "24.65",
+      "close": "25.01",
+      "low": "24.530001",
+      "high": "25.24",
+      "volume": "649100.0"
+    },
+    {
+      "date": "2016-05-23",
+      "symbol": "CSRA",
+      "open": "25.059999",
+      "close": "24.870001",
+      "low": "24.85",
+      "high": "25.290001",
+      "volume": "785100.0"
+    },
+    {
+      "date": "2016-05-24",
+      "symbol": "CSRA",
+      "open": "24.9",
+      "close": "25.440001",
+      "low": "24.889999",
+      "high": "25.535",
+      "volume": "1016800.0"
+    },
+    {
+      "date": "2016-05-25",
+      "symbol": "CSRA",
+      "open": "25.35",
+      "close": "25.639999",
+      "low": "24.98",
+      "high": "25.775",
+      "volume": "1804800.0"
+    },
+    {
+      "date": "2016-05-26",
+      "symbol": "CSRA",
+      "open": "25.9",
+      "close": "24.17",
+      "low": "24.059999",
+      "high": "25.9",
+      "volume": "3353800.0"
+    },
+    {
+      "date": "2016-05-27",
+      "symbol": "CSRA",
+      "open": "24.02",
+      "close": "24.879999",
+      "low": "23.68",
+      "high": "25.129999",
+      "volume": "3101800.0"
+    },
+    {
+      "date": "2016-05-31",
+      "symbol": "CSRA",
+      "open": "24.91",
+      "close": "24.77",
+      "low": "24.415001",
+      "high": "24.969999",
+      "volume": "2118500.0"
+    },
+    {
+      "date": "2016-06-01",
+      "symbol": "CSRA",
+      "open": "24.77",
+      "close": "25.129999",
+      "low": "24.459999",
+      "high": "25.129999",
+      "volume": "1425400.0"
+    },
+    {
+      "date": "2016-06-02",
+      "symbol": "CSRA",
+      "open": "25.16",
+      "close": "25.67",
+      "low": "25.08",
+      "high": "25.674999",
+      "volume": "915800.0"
+    },
+    {
+      "date": "2016-06-03",
+      "symbol": "CSRA",
+      "open": "25.559999",
+      "close": "25.32",
+      "low": "24.99",
+      "high": "25.620001",
+      "volume": "1150600.0"
+    },
+    {
+      "date": "2016-06-06",
+      "symbol": "CSRA",
+      "open": "25.26",
+      "close": "24.93",
+      "low": "24.855",
+      "high": "25.26",
+      "volume": "1223500.0"
+    },
+    {
+      "date": "2016-06-07",
+      "symbol": "CSRA",
+      "open": "24.91",
+      "close": "24.780001",
+      "low": "24.75",
+      "high": "25.040001",
+      "volume": "2511200.0"
+    },
+    {
+      "date": "2016-06-08",
+      "symbol": "CSRA",
+      "open": "24.719999",
+      "close": "24.51",
+      "low": "24.190001",
+      "high": "24.860001",
+      "volume": "2621300.0"
+    },
+    {
+      "date": "2016-06-09",
+      "symbol": "CSRA",
+      "open": "24.5",
+      "close": "23.799999",
+      "low": "23.709999",
+      "high": "24.559999",
+      "volume": "3352000.0"
+    },
+    {
+      "date": "2016-06-10",
+      "symbol": "CSRA",
+      "open": "23.52",
+      "close": "24.26",
+      "low": "23.35",
+      "high": "24.33",
+      "volume": "1251000.0"
+    },
+    {
+      "date": "2016-06-13",
+      "symbol": "CSRA",
+      "open": "24.110001",
+      "close": "23.85",
+      "low": "23.790001",
+      "high": "24.549999",
+      "volume": "1375200.0"
+    },
+    {
+      "date": "2016-06-14",
+      "symbol": "CSRA",
+      "open": "23.76",
+      "close": "23.610001",
+      "low": "23.52",
+      "high": "23.995001",
+      "volume": "1361100.0"
+    },
+    {
+      "date": "2016-06-15",
+      "symbol": "CSRA",
+      "open": "23.540001",
+      "close": "23.17",
+      "low": "23.16",
+      "high": "23.68",
+      "volume": "1084600.0"
+    },
+    {
+      "date": "2016-06-16",
+      "symbol": "CSRA",
+      "open": "23.07",
+      "close": "23.040001",
+      "low": "22.860001",
+      "high": "23.200001",
+      "volume": "917900.0"
+    },
+    {
+      "date": "2016-06-17",
+      "symbol": "CSRA",
+      "open": "23.049999",
+      "close": "22.67",
+      "low": "22.610001",
+      "high": "23.190001",
+      "volume": "1631400.0"
+    },
+    {
+      "date": "2016-06-20",
+      "symbol": "CSRA",
+      "open": "22.76",
+      "close": "22.889999",
+      "low": "22.76",
+      "high": "23.049999",
+      "volume": "1568000.0"
+    },
+    {
+      "date": "2016-06-21",
+      "symbol": "CSRA",
+      "open": "22.969999",
+      "close": "23.700001",
+      "low": "22.969999",
+      "high": "23.799999",
+      "volume": "1375800.0"
+    },
+    {
+      "date": "2016-06-22",
+      "symbol": "CSRA",
+      "open": "23.700001",
+      "close": "24.370001",
+      "low": "23.684999",
+      "high": "24.700001",
+      "volume": "2482000.0"
+    },
+    {
+      "date": "2016-06-23",
+      "symbol": "CSRA",
+      "open": "24.639999",
+      "close": "24.610001",
+      "low": "24.34",
+      "high": "24.76",
+      "volume": "1805600.0"
+    },
+    {
+      "date": "2016-06-24",
+      "symbol": "CSRA",
+      "open": "23.75",
+      "close": "23.43",
+      "low": "23.4",
+      "high": "24.25",
+      "volume": "5584100.0"
+    },
+    {
+      "date": "2016-06-27",
+      "symbol": "CSRA",
+      "open": "23.190001",
+      "close": "22.15",
+      "low": "22.07",
+      "high": "23.280001",
+      "volume": "1946300.0"
+    },
+    {
+      "date": "2016-06-28",
+      "symbol": "CSRA",
+      "open": "22.35",
+      "close": "22.35",
+      "low": "21.950001",
+      "high": "22.559999",
+      "volume": "1550100.0"
+    },
+    {
+      "date": "2016-06-29",
+      "symbol": "CSRA",
+      "open": "22.440001",
+      "close": "22.67",
+      "low": "22.34",
+      "high": "22.68",
+      "volume": "1227900.0"
+    },
+    {
+      "date": "2016-06-30",
+      "symbol": "CSRA",
+      "open": "22.700001",
+      "close": "23.43",
+      "low": "22.57",
+      "high": "23.440001",
+      "volume": "1164600.0"
+    },
+    {
+      "date": "2016-07-01",
+      "symbol": "CSRA",
+      "open": "23.26",
+      "close": "23.49",
+      "low": "23.26",
+      "high": "23.65",
+      "volume": "694200.0"
+    },
+    {
+      "date": "2016-07-05",
+      "symbol": "CSRA",
+      "open": "23.370001",
+      "close": "23.18",
+      "low": "23.08",
+      "high": "23.43",
+      "volume": "1038700.0"
+    },
+    {
+      "date": "2016-07-06",
+      "symbol": "CSRA",
+      "open": "23.1",
+      "close": "23.620001",
+      "low": "22.969999",
+      "high": "23.82",
+      "volume": "1150600.0"
+    },
+    {
+      "date": "2016-07-07",
+      "symbol": "CSRA",
+      "open": "23.620001",
+      "close": "23.77",
+      "low": "23.17",
+      "high": "23.84",
+      "volume": "1182000.0"
+    },
+    {
+      "date": "2016-07-08",
+      "symbol": "CSRA",
+      "open": "23.93",
+      "close": "24.01",
+      "low": "23.68",
+      "high": "24.07",
+      "volume": "930200.0"
+    },
+    {
+      "date": "2016-07-11",
+      "symbol": "CSRA",
+      "open": "23.969999",
+      "close": "24.389999",
+      "low": "23.540001",
+      "high": "24.42",
+      "volume": "1220300.0"
+    },
+    {
+      "date": "2016-07-12",
+      "symbol": "CSRA",
+      "open": "24.5",
+      "close": "25.200001",
+      "low": "24.459999",
+      "high": "25.309999",
+      "volume": "1848100.0"
+    },
+    {
+      "date": "2016-07-13",
+      "symbol": "CSRA",
+      "open": "25.299999",
+      "close": "25.08",
+      "low": "24.98",
+      "high": "25.389999",
+      "volume": "883400.0"
+    },
+    {
+      "date": "2016-07-14",
+      "symbol": "CSRA",
+      "open": "25.200001",
+      "close": "24.889999",
+      "low": "24.77",
+      "high": "25.35",
+      "volume": "749600.0"
+    },
+    {
+      "date": "2016-07-15",
+      "symbol": "CSRA",
+      "open": "24.889999",
+      "close": "24.51",
+      "low": "24.4",
+      "high": "24.889999",
+      "volume": "810300.0"
+    },
+    {
+      "date": "2016-07-18",
+      "symbol": "CSRA",
+      "open": "24.59",
+      "close": "25.1",
+      "low": "24.379999",
+      "high": "25.129999",
+      "volume": "872500.0"
+    },
+    {
+      "date": "2016-07-19",
+      "symbol": "CSRA",
+      "open": "25.0",
+      "close": "24.93",
+      "low": "24.709999",
+      "high": "25.16",
+      "volume": "817500.0"
+    },
+    {
+      "date": "2016-07-20",
+      "symbol": "CSRA",
+      "open": "25.01",
+      "close": "25.16",
+      "low": "25.0",
+      "high": "25.309999",
+      "volume": "889600.0"
+    },
+    {
+      "date": "2016-07-21",
+      "symbol": "CSRA",
+      "open": "25.030001",
+      "close": "25.129999",
+      "low": "24.98",
+      "high": "25.32",
+      "volume": "1356500.0"
+    },
+    {
+      "date": "2016-07-22",
+      "symbol": "CSRA",
+      "open": "25.209999",
+      "close": "25.559999",
+      "low": "25.08",
+      "high": "25.610001",
+      "volume": "931800.0"
+    },
+    {
+      "date": "2016-07-25",
+      "symbol": "CSRA",
+      "open": "25.59",
+      "close": "25.91",
+      "low": "25.59",
+      "high": "26.15",
+      "volume": "1171300.0"
+    },
+    {
+      "date": "2016-07-26",
+      "symbol": "CSRA",
+      "open": "25.959999",
+      "close": "26.6",
+      "low": "25.855",
+      "high": "26.665001",
+      "volume": "1477600.0"
+    },
+    {
+      "date": "2016-07-27",
+      "symbol": "CSRA",
+      "open": "26.639999",
+      "close": "26.860001",
+      "low": "26.42",
+      "high": "26.959999",
+      "volume": "1195600.0"
+    },
+    {
+      "date": "2016-07-28",
+      "symbol": "CSRA",
+      "open": "26.92",
+      "close": "27.01",
+      "low": "26.625",
+      "high": "27.09",
+      "volume": "1056800.0"
+    },
+    {
+      "date": "2016-07-29",
+      "symbol": "CSRA",
+      "open": "27.049999",
+      "close": "26.92",
+      "low": "26.77",
+      "high": "27.23",
+      "volume": "1285500.0"
+    },
+    {
+      "date": "2016-08-01",
+      "symbol": "CSRA",
+      "open": "26.93",
+      "close": "26.57",
+      "low": "26.5",
+      "high": "27.030001",
+      "volume": "1535700.0"
+    },
+    {
+      "date": "2016-08-02",
+      "symbol": "CSRA",
+      "open": "26.459999",
+      "close": "25.85",
+      "low": "25.65",
+      "high": "26.662001",
+      "volume": "1325700.0"
+    },
+    {
+      "date": "2016-08-03",
+      "symbol": "CSRA",
+      "open": "25.85",
+      "close": "26.1",
+      "low": "25.780001",
+      "high": "26.299999",
+      "volume": "1166500.0"
+    },
+    {
+      "date": "2016-08-04",
+      "symbol": "CSRA",
+      "open": "26.059999",
+      "close": "25.85",
+      "low": "25.82",
+      "high": "26.209999",
+      "volume": "1565100.0"
+    },
+    {
+      "date": "2016-08-05",
+      "symbol": "CSRA",
+      "open": "25.889999",
+      "close": "26.24",
+      "low": "25.879999",
+      "high": "26.48",
+      "volume": "1817400.0"
+    },
+    {
+      "date": "2016-08-08",
+      "symbol": "CSRA",
+      "open": "26.299999",
+      "close": "25.84",
+      "low": "25.700001",
+      "high": "26.49",
+      "volume": "1797100.0"
+    },
+    {
+      "date": "2016-08-09",
+      "symbol": "CSRA",
+      "open": "25.889999",
+      "close": "25.82",
+      "low": "25.74",
+      "high": "26.190001",
+      "volume": "1903400.0"
+    },
+    {
+      "date": "2016-08-10",
+      "symbol": "CSRA",
+      "open": "25.799999",
+      "close": "26.280001",
+      "low": "25.799999",
+      "high": "26.450001",
+      "volume": "3330100.0"
+    },
+    {
+      "date": "2016-08-11",
+      "symbol": "CSRA",
+      "open": "27.0",
+      "close": "26.5",
+      "low": "26.35",
+      "high": "27.49",
+      "volume": "2239700.0"
+    },
+    {
+      "date": "2016-08-12",
+      "symbol": "CSRA",
+      "open": "26.26",
+      "close": "25.940001",
+      "low": "25.67",
+      "high": "26.278",
+      "volume": "1781500.0"
+    },
+    {
+      "date": "2016-08-15",
+      "symbol": "CSRA",
+      "open": "26.08",
+      "close": "26.139999",
+      "low": "25.709999",
+      "high": "26.375",
+      "volume": "1290000.0"
+    },
+    {
+      "date": "2016-08-16",
+      "symbol": "CSRA",
+      "open": "26.129999",
+      "close": "25.379999",
+      "low": "25.365",
+      "high": "26.129999",
+      "volume": "1372000.0"
+    },
+    {
+      "date": "2016-08-17",
+      "symbol": "CSRA",
+      "open": "25.23",
+      "close": "25.17",
+      "low": "25.0",
+      "high": "25.48",
+      "volume": "2079800.0"
+    },
+    {
+      "date": "2016-08-18",
+      "symbol": "CSRA",
+      "open": "25.15",
+      "close": "25.209999",
+      "low": "24.959999",
+      "high": "25.254999",
+      "volume": "1175000.0"
+    },
+    {
+      "date": "2016-08-19",
+      "symbol": "CSRA",
+      "open": "25.120001",
+      "close": "25.5",
+      "low": "25.01",
+      "high": "25.559999",
+      "volume": "667500.0"
+    },
+    {
+      "date": "2016-08-22",
+      "symbol": "CSRA",
+      "open": "25.530001",
+      "close": "25.42",
+      "low": "25.200001",
+      "high": "25.66",
+      "volume": "805000.0"
+    },
+    {
+      "date": "2016-08-23",
+      "symbol": "CSRA",
+      "open": "25.5",
+      "close": "26.059999",
+      "low": "25.5",
+      "high": "26.139999",
+      "volume": "1455200.0"
+    },
+    {
+      "date": "2016-08-24",
+      "symbol": "CSRA",
+      "open": "26.09",
+      "close": "25.76",
+      "low": "25.645",
+      "high": "26.1",
+      "volume": "774800.0"
+    },
+    {
+      "date": "2016-08-25",
+      "symbol": "CSRA",
+      "open": "25.59",
+      "close": "25.799999",
+      "low": "25.57",
+      "high": "25.969999",
+      "volume": "847900.0"
+    },
+    {
+      "date": "2016-08-26",
+      "symbol": "CSRA",
+      "open": "25.91",
+      "close": "25.77",
+      "low": "25.559999",
+      "high": "26.045",
+      "volume": "704300.0"
+    },
+    {
+      "date": "2016-08-29",
+      "symbol": "CSRA",
+      "open": "25.49",
+      "close": "25.450001",
+      "low": "25.434999",
+      "high": "25.969999",
+      "volume": "778800.0"
+    },
+    {
+      "date": "2016-08-30",
+      "symbol": "CSRA",
+      "open": "25.52",
+      "close": "25.540001",
+      "low": "25.309999",
+      "high": "25.67",
+      "volume": "449400.0"
+    },
+    {
+      "date": "2016-08-31",
+      "symbol": "CSRA",
+      "open": "25.469999",
+      "close": "25.389999",
+      "low": "25.290001",
+      "high": "25.66",
+      "volume": "769200.0"
+    },
+    {
+      "date": "2016-09-01",
+      "symbol": "CSRA",
+      "open": "25.58",
+      "close": "26.09",
+      "low": "25.559999",
+      "high": "26.530001",
+      "volume": "997400.0"
+    },
+    {
+      "date": "2016-09-02",
+      "symbol": "CSRA",
+      "open": "26.190001",
+      "close": "26.4",
+      "low": "26.190001",
+      "high": "26.48",
+      "volume": "796800.0"
+    },
+    {
+      "date": "2016-09-06",
+      "symbol": "CSRA",
+      "open": "26.5",
+      "close": "26.120001",
+      "low": "25.955",
+      "high": "26.559999",
+      "volume": "850500.0"
+    },
+    {
+      "date": "2016-09-07",
+      "symbol": "CSRA",
+      "open": "26.040001",
+      "close": "26.620001",
+      "low": "25.99",
+      "high": "26.67",
+      "volume": "978100.0"
+    },
+    {
+      "date": "2016-09-08",
+      "symbol": "CSRA",
+      "open": "26.51",
+      "close": "26.77",
+      "low": "26.41",
+      "high": "26.799999",
+      "volume": "1080200.0"
+    },
+    {
+      "date": "2016-09-09",
+      "symbol": "CSRA",
+      "open": "26.57",
+      "close": "26.200001",
+      "low": "26.110001",
+      "high": "26.700001",
+      "volume": "1185300.0"
+    },
+    {
+      "date": "2016-09-12",
+      "symbol": "CSRA",
+      "open": "26.16",
+      "close": "26.780001",
+      "low": "26.030001",
+      "high": "26.799999",
+      "volume": "1416200.0"
+    },
+    {
+      "date": "2016-09-13",
+      "symbol": "CSRA",
+      "open": "26.559999",
+      "close": "26.32",
+      "low": "26.004999",
+      "high": "26.870001",
+      "volume": "1391900.0"
+    },
+    {
+      "date": "2016-09-14",
+      "symbol": "CSRA",
+      "open": "26.280001",
+      "close": "26.35",
+      "low": "26.030001",
+      "high": "26.559999",
+      "volume": "1700200.0"
+    },
+    {
+      "date": "2016-09-15",
+      "symbol": "CSRA",
+      "open": "26.33",
+      "close": "25.91",
+      "low": "25.85",
+      "high": "26.370001",
+      "volume": "978000.0"
+    },
+    {
+      "date": "2016-09-16",
+      "symbol": "CSRA",
+      "open": "25.809999",
+      "close": "25.690001",
+      "low": "25.59",
+      "high": "26.129999",
+      "volume": "5224100.0"
+    },
+    {
+      "date": "2016-09-19",
+      "symbol": "CSRA",
+      "open": "25.74",
+      "close": "26.200001",
+      "low": "25.695",
+      "high": "26.523001",
+      "volume": "917000.0"
+    },
+    {
+      "date": "2016-09-20",
+      "symbol": "CSRA",
+      "open": "26.34",
+      "close": "25.950001",
+      "low": "25.91",
+      "high": "26.459999",
+      "volume": "516800.0"
+    },
+    {
+      "date": "2016-09-21",
+      "symbol": "CSRA",
+      "open": "26.129999",
+      "close": "26.93",
+      "low": "26.08",
+      "high": "26.959999",
+      "volume": "1034800.0"
+    },
+    {
+      "date": "2016-09-22",
+      "symbol": "CSRA",
+      "open": "27.0",
+      "close": "27.129999",
+      "low": "26.73",
+      "high": "27.209999",
+      "volume": "1613700.0"
+    },
+    {
+      "date": "2016-09-23",
+      "symbol": "CSRA",
+      "open": "27.209999",
+      "close": "27.120001",
+      "low": "27.09",
+      "high": "27.280001",
+      "volume": "1039600.0"
+    },
+    {
+      "date": "2016-09-26",
+      "symbol": "CSRA",
+      "open": "26.99",
+      "close": "26.75",
+      "low": "26.719999",
+      "high": "27.09",
+      "volume": "694600.0"
+    },
+    {
+      "date": "2016-09-27",
+      "symbol": "CSRA",
+      "open": "26.65",
+      "close": "26.870001",
+      "low": "26.48",
+      "high": "26.950001",
+      "volume": "602000.0"
+    },
+    {
+      "date": "2016-09-28",
+      "symbol": "CSRA",
+      "open": "26.92",
+      "close": "27.09",
+      "low": "26.67",
+      "high": "27.110001",
+      "volume": "491500.0"
+    },
+    {
+      "date": "2016-09-29",
+      "symbol": "CSRA",
+      "open": "27.059999",
+      "close": "27.059999",
+      "low": "26.879999",
+      "high": "27.315001",
+      "volume": "1351400.0"
+    },
+    {
+      "date": "2016-09-30",
+      "symbol": "CSRA",
+      "open": "27.24",
+      "close": "26.9",
+      "low": "26.610001",
+      "high": "27.299999",
+      "volume": "913000.0"
+    },
+    {
+      "date": "2016-10-03",
+      "symbol": "CSRA",
+      "open": "26.76",
+      "close": "26.99",
+      "low": "26.700001",
+      "high": "27.055",
+      "volume": "606400.0"
+    },
+    {
+      "date": "2016-10-04",
+      "symbol": "CSRA",
+      "open": "26.950001",
+      "close": "26.93",
+      "low": "26.834999",
+      "high": "27.18",
+      "volume": "908700.0"
+    },
+    {
+      "date": "2016-10-05",
+      "symbol": "CSRA",
+      "open": "27.110001",
+      "close": "26.610001",
+      "low": "26.59",
+      "high": "27.209999",
+      "volume": "1092200.0"
+    },
+    {
+      "date": "2016-10-06",
+      "symbol": "CSRA",
+      "open": "26.48",
+      "close": "26.620001",
+      "low": "26.42",
+      "high": "26.889999",
+      "volume": "886500.0"
+    },
+    {
+      "date": "2016-10-07",
+      "symbol": "CSRA",
+      "open": "26.719999",
+      "close": "26.23",
+      "low": "26.1",
+      "high": "26.77",
+      "volume": "637400.0"
+    },
+    {
+      "date": "2016-10-10",
+      "symbol": "CSRA",
+      "open": "26.309999",
+      "close": "26.41",
+      "low": "26.27",
+      "high": "26.530001",
+      "volume": "447100.0"
+    },
+    {
+      "date": "2016-10-11",
+      "symbol": "CSRA",
+      "open": "26.309999",
+      "close": "26.049999",
+      "low": "25.895",
+      "high": "26.360001",
+      "volume": "626200.0"
+    },
+    {
+      "date": "2016-10-12",
+      "symbol": "CSRA",
+      "open": "26.120001",
+      "close": "25.940001",
+      "low": "25.93",
+      "high": "26.190001",
+      "volume": "688200.0"
+    },
+    {
+      "date": "2016-10-13",
+      "symbol": "CSRA",
+      "open": "25.709999",
+      "close": "25.93",
+      "low": "25.68",
+      "high": "26.07",
+      "volume": "424400.0"
+    },
+    {
+      "date": "2016-10-14",
+      "symbol": "CSRA",
+      "open": "26.01",
+      "close": "26.190001",
+      "low": "25.77",
+      "high": "26.360001",
+      "volume": "709600.0"
+    },
+    {
+      "date": "2016-10-17",
+      "symbol": "CSRA",
+      "open": "26.299999",
+      "close": "25.889999",
+      "low": "25.860001",
+      "high": "26.360001",
+      "volume": "621500.0"
+    },
+    {
+      "date": "2016-10-18",
+      "symbol": "CSRA",
+      "open": "26.120001",
+      "close": "26.129999",
+      "low": "25.959999",
+      "high": "26.32",
+      "volume": "348900.0"
+    },
+    {
+      "date": "2016-10-19",
+      "symbol": "CSRA",
+      "open": "26.23",
+      "close": "26.33",
+      "low": "25.93",
+      "high": "26.424999",
+      "volume": "841500.0"
+    },
+    {
+      "date": "2016-10-20",
+      "symbol": "CSRA",
+      "open": "26.309999",
+      "close": "26.200001",
+      "low": "25.870001",
+      "high": "26.360001",
+      "volume": "656500.0"
+    },
+    {
+      "date": "2016-10-21",
+      "symbol": "CSRA",
+      "open": "26.08",
+      "close": "26.209999",
+      "low": "26.07",
+      "high": "26.290001",
+      "volume": "620700.0"
+    },
+    {
+      "date": "2016-10-24",
+      "symbol": "CSRA",
+      "open": "26.33",
+      "close": "26.120001",
+      "low": "26.059999",
+      "high": "26.51",
+      "volume": "485100.0"
+    },
+    {
+      "date": "2016-10-25",
+      "symbol": "CSRA",
+      "open": "26.120001",
+      "close": "25.559999",
+      "low": "25.549999",
+      "high": "26.16",
+      "volume": "864200.0"
+    },
+    {
+      "date": "2016-10-26",
+      "symbol": "CSRA",
+      "open": "25.32",
+      "close": "25.299999",
+      "low": "25.209999",
+      "high": "25.719999",
+      "volume": "963200.0"
+    },
+    {
+      "date": "2016-10-27",
+      "symbol": "CSRA",
+      "open": "25.4",
+      "close": "24.610001",
+      "low": "24.475",
+      "high": "25.475",
+      "volume": "1429100.0"
+    },
+    {
+      "date": "2016-10-28",
+      "symbol": "CSRA",
+      "open": "24.620001",
+      "close": "24.950001",
+      "low": "24.51",
+      "high": "25.1",
+      "volume": "1178300.0"
+    },
+    {
+      "date": "2016-10-31",
+      "symbol": "CSRA",
+      "open": "24.98",
+      "close": "25.09",
+      "low": "24.85",
+      "high": "25.209999",
+      "volume": "1299900.0"
+    },
+    {
+      "date": "2016-11-01",
+      "symbol": "CSRA",
+      "open": "25.17",
+      "close": "25.33",
+      "low": "25.08",
+      "high": "25.450001",
+      "volume": "1370300.0"
+    },
+    {
+      "date": "2016-11-02",
+      "symbol": "CSRA",
+      "open": "25.32",
+      "close": "25.559999",
+      "low": "25.32",
+      "high": "25.65",
+      "volume": "1245600.0"
+    },
+    {
+      "date": "2016-11-03",
+      "symbol": "CSRA",
+      "open": "25.559999",
+      "close": "25.809999",
+      "low": "25.440001",
+      "high": "25.889999",
+      "volume": "1017200.0"
+    },
+    {
+      "date": "2016-11-04",
+      "symbol": "CSRA",
+      "open": "25.85",
+      "close": "25.77",
+      "low": "25.74",
+      "high": "26.1",
+      "volume": "1179500.0"
+    },
+    {
+      "date": "2016-11-07",
+      "symbol": "CSRA",
+      "open": "26.190001",
+      "close": "26.34",
+      "low": "26.0",
+      "high": "26.4",
+      "volume": "1575600.0"
+    },
+    {
+      "date": "2016-11-08",
+      "symbol": "CSRA",
+      "open": "26.35",
+      "close": "26.450001",
+      "low": "26.18",
+      "high": "26.780001",
+      "volume": "1614600.0"
+    },
+    {
+      "date": "2016-11-09",
+      "symbol": "CSRA",
+      "open": "25.959999",
+      "close": "27.389999",
+      "low": "25.721001",
+      "high": "27.860001",
+      "volume": "2763100.0"
+    },
+    {
+      "date": "2016-11-10",
+      "symbol": "CSRA",
+      "open": "28.74",
+      "close": "29.950001",
+      "low": "27.91",
+      "high": "30.23",
+      "volume": "5020300.0"
+    },
+    {
+      "date": "2016-11-11",
+      "symbol": "CSRA",
+      "open": "29.98",
+      "close": "30.42",
+      "low": "29.700001",
+      "high": "30.485001",
+      "volume": "3195000.0"
+    },
+    {
+      "date": "2016-11-14",
+      "symbol": "CSRA",
+      "open": "30.440001",
+      "close": "31.950001",
+      "low": "30.391001",
+      "high": "32.02",
+      "volume": "4562500.0"
+    },
+    {
+      "date": "2016-11-15",
+      "symbol": "CSRA",
+      "open": "31.969999",
+      "close": "31.42",
+      "low": "31.299999",
+      "high": "32.490002",
+      "volume": "2424500.0"
+    },
+    {
+      "date": "2016-11-16",
+      "symbol": "CSRA",
+      "open": "31.24",
+      "close": "31.440001",
+      "low": "31.120001",
+      "high": "31.5",
+      "volume": "1131600.0"
+    },
+    {
+      "date": "2016-11-17",
+      "symbol": "CSRA",
+      "open": "31.459999",
+      "close": "32.080002",
+      "low": "31.41",
+      "high": "32.195",
+      "volume": "1434200.0"
+    },
+    {
+      "date": "2016-11-18",
+      "symbol": "CSRA",
+      "open": "32.169998",
+      "close": "31.67",
+      "low": "31.639999",
+      "high": "32.470001",
+      "volume": "1873700.0"
+    },
+    {
+      "date": "2016-11-21",
+      "symbol": "CSRA",
+      "open": "31.09",
+      "close": "31.309999",
+      "low": "30.77",
+      "high": "31.459999",
+      "volume": "2606700.0"
+    },
+    {
+      "date": "2016-11-22",
+      "symbol": "CSRA",
+      "open": "31.42",
+      "close": "31.75",
+      "low": "31.35",
+      "high": "32.02",
+      "volume": "2029400.0"
+    },
+    {
+      "date": "2016-11-23",
+      "symbol": "CSRA",
+      "open": "31.690001",
+      "close": "31.73",
+      "low": "31.6",
+      "high": "32.009998",
+      "volume": "2363300.0"
+    },
+    {
+      "date": "2016-11-25",
+      "symbol": "CSRA",
+      "open": "31.799999",
+      "close": "31.93",
+      "low": "31.66",
+      "high": "32.009998",
+      "volume": "400300.0"
+    },
+    {
+      "date": "2016-11-28",
+      "symbol": "CSRA",
+      "open": "31.91",
+      "close": "31.83",
+      "low": "31.610001",
+      "high": "32.055",
+      "volume": "1872800.0"
+    },
+    {
+      "date": "2016-11-29",
+      "symbol": "CSRA",
+      "open": "31.940001",
+      "close": "32.450001",
+      "low": "31.66",
+      "high": "32.825001",
+      "volume": "1568600.0"
+    },
+    {
+      "date": "2016-11-30",
+      "symbol": "CSRA",
+      "open": "32.450001",
+      "close": "32.009998",
+      "low": "31.889999",
+      "high": "32.48",
+      "volume": "1404200.0"
+    },
+    {
+      "date": "2016-12-01",
+      "symbol": "CSRA",
+      "open": "32.040001",
+      "close": "31.85",
+      "low": "31.719999",
+      "high": "32.130001",
+      "volume": "1824300.0"
+    },
+    {
+      "date": "2016-12-02",
+      "symbol": "CSRA",
+      "open": "31.860001",
+      "close": "31.83",
+      "low": "31.639999",
+      "high": "32.139999",
+      "volume": "900300.0"
+    },
+    {
+      "date": "2016-12-05",
+      "symbol": "CSRA",
+      "open": "32.080002",
+      "close": "32.060001",
+      "low": "31.950001",
+      "high": "32.380001",
+      "volume": "1129300.0"
+    },
+    {
+      "date": "2016-12-06",
+      "symbol": "CSRA",
+      "open": "32.18",
+      "close": "32.200001",
+      "low": "31.700001",
+      "high": "32.380001",
+      "volume": "1205100.0"
+    },
+    {
+      "date": "2016-12-07",
+      "symbol": "CSRA",
+      "open": "32.200001",
+      "close": "32.029999",
+      "low": "32.0",
+      "high": "32.290001",
+      "volume": "1875900.0"
+    },
+    {
+      "date": "2016-12-08",
+      "symbol": "CSRA",
+      "open": "32.130001",
+      "close": "32.610001",
+      "low": "32.040001",
+      "high": "32.779999",
+      "volume": "1885800.0"
+    },
+    {
+      "date": "2016-12-09",
+      "symbol": "CSRA",
+      "open": "32.470001",
+      "close": "32.700001",
+      "low": "32.240002",
+      "high": "32.84",
+      "volume": "1490600.0"
+    },
+    {
+      "date": "2016-12-12",
+      "symbol": "CSRA",
+      "open": "32.68",
+      "close": "31.65",
+      "low": "31.48",
+      "high": "32.779999",
+      "volume": "1928200.0"
+    },
+    {
+      "date": "2016-12-13",
+      "symbol": "CSRA",
+      "open": "31.9",
+      "close": "31.66",
+      "low": "31.51",
+      "high": "31.98",
+      "volume": "931100.0"
+    },
+    {
+      "date": "2016-12-14",
+      "symbol": "CSRA",
+      "open": "31.639999",
+      "close": "31.42",
+      "low": "31.360001",
+      "high": "32.040001",
+      "volume": "1507100.0"
+    },
+    {
+      "date": "2016-12-15",
+      "symbol": "CSRA",
+      "open": "31.440001",
+      "close": "31.49",
+      "low": "31.290001",
+      "high": "31.83",
+      "volume": "1205800.0"
+    },
+    {
+      "date": "2016-12-16",
+      "symbol": "CSRA",
+      "open": "31.530001",
+      "close": "31.68",
+      "low": "31.450001",
+      "high": "31.92",
+      "volume": "2125800.0"
+    },
+    {
+      "date": "2016-12-19",
+      "symbol": "CSRA",
+      "open": "31.639999",
+      "close": "32.330002",
+      "low": "31.6",
+      "high": "32.52",
+      "volume": "1223500.0"
+    },
+    {
+      "date": "2016-12-20",
+      "symbol": "CSRA",
+      "open": "32.32",
+      "close": "32.27",
+      "low": "32.09",
+      "high": "32.389999",
+      "volume": "651900.0"
+    },
+    {
+      "date": "2016-12-21",
+      "symbol": "CSRA",
+      "open": "32.130001",
+      "close": "32.0",
+      "low": "31.9",
+      "high": "32.16",
+      "volume": "587600.0"
+    },
+    {
+      "date": "2016-12-22",
+      "symbol": "CSRA",
+      "open": "31.969999",
+      "close": "31.870001",
+      "low": "31.6",
+      "high": "32.09",
+      "volume": "1131100.0"
+    },
+    {
+      "date": "2016-12-23",
+      "symbol": "CSRA",
+      "open": "31.93",
+      "close": "31.889999",
+      "low": "31.52",
+      "high": "31.93",
+      "volume": "371400.0"
+    },
+    {
+      "date": "2016-12-27",
+      "symbol": "CSRA",
+      "open": "31.940001",
+      "close": "32.02",
+      "low": "31.92",
+      "high": "32.110001",
+      "volume": "892500.0"
+    },
+    {
+      "date": "2016-12-28",
+      "symbol": "CSRA",
+      "open": "31.98",
+      "close": "31.690001",
+      "low": "31.57",
+      "high": "32.220001",
+      "volume": "816800.0"
+    },
+    {
+      "date": "2016-12-29",
+      "symbol": "CSRA",
+      "open": "31.549999",
+      "close": "31.940001",
+      "low": "31.549999",
+      "high": "31.98",
+      "volume": "501600.0"
+    },
+    {
+      "date": "2016-12-30",
+      "symbol": "CSRA",
+      "open": "32.0",
+      "close": "31.84",
+      "low": "31.74",
+      "high": "32.040001",
+      "volume": "884300.0"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0909",
+  "event_type": "校园文化节",
+  "client": "大学学生会",
+  "scale_people": 3200,
+  "budget_cny": 63000,
+  "duration_days": 3,
+  "location_pref": "校园内多点分布",
+  "venue_options": [
+    {
+      "name": "临时帐篷区",
+      "capacity": 6016,
+      "rental_cny": 700000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "校园广场",
+      "capacity": 4495,
+      "rental_cny": 801000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "多社团活动统筹",
+    "低预算创意",
+    "学生自主执行"
+  ],
+  "stakeholders": [
+    "校方",
+    "各社团",
+    "赞助商(如有)"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 23.8,
+    "budget_jitter": 0.827
+  },
+  "instance_id": "act_0909"
+}

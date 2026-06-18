@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0730",
+  "event_type": "城市庆典",
+  "client": "市政部门",
+  "scale_people": 16200,
+  "budget_cny": 2531000,
+  "duration_days": 3,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 24076,
+      "rental_cny": 6060000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "公园",
+      "capacity": 39474,
+      "rental_cny": 5222000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "中心广场",
+      "capacity": 32908,
+      "rental_cny": 5585000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "多场次统筹",
+    "媒体报道统筹",
+    "审批手续",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "市民",
+    "演出团体",
+    "媒体"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 172.5,
+    "budget_jitter": 0.905
+  },
+  "instance_id": "act_0730"
+}

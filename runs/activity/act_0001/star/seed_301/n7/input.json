@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0001",
+  "event_type": "企业年会",
+  "client": "某制造企业",
+  "scale_people": 680,
+  "budget_cny": 309000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "酒店宴会厅",
+      "capacity": 852,
+      "rental_cny": 77000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 701,
+      "rental_cny": 169000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "保密要求(如有)",
+    "需应急预案",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "演出团队",
+    "行政/HR",
+    "公司管理层",
+    "外部供应商"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 525.0,
+    "budget_jitter": 0.865
+  },
+  "instance_id": "act_0001"
+}

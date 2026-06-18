@@ -1,0 +1,41 @@
+{
+  "task": "activity",
+  "instance_id": "act_0001",
+  "topology": "graph",
+  "seed": "303",
+  "phi_recv": 0.8141,
+  "phi_sys": 1.0,
+  "redundancy_gain": 0.1859,
+  "redundancy_rbar": 0.0544,
+  "turn_balance_B": 0.8311,
+  "fact_consistency_psi": 0.6035,
+  "dim_coverage_omega": 1.0,
+  "closure_lambda": 1.0,
+  "topology_specific": {
+    "conflict": {
+      "conflict_freq": 0.9804,
+      "resolve_rate": 1.0,
+      "stalemate": 0.0,
+      "n_challenges": 50,
+      "n_confirms": 47
+    }
+  },
+  "comm_score": 0.9305,
+  "comm_score_status": "ok",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.667,
+      "per_dim": {
+        "completeness": 3,
+        "accuracy": 3,
+        "depth": 3,
+        "coherence": 4,
+        "actionability": 4
+      },
+      "geometric_mean": 0.673,
+      "min_score": 0.6
+    }
+  },
+  "n_rounds": 5,
+  "n_agents": 9
+}

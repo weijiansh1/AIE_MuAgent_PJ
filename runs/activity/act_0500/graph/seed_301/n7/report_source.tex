@@ -1,0 +1,206 @@
+```latex
+\documentclass[UTF8]{ctexart}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=*}
+
+\title{沉浸式灯光艺术活动策划方案设计报告}
+\author{首席分析师综合各专家结论}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{需求与目标}
+\subsection{核心需求梳理}
+本次活动以“自然·共生”为主题，通过LED隧道和呼吸森林光纤维管打造沉浸式灯光体验。核心需求包括：
+\begin{itemize}
+  \item 创意装置需适应场地物理限制（净高、电源分布）。
+  \item 兼顾安全性与参与体验，明确安全容量和到场率。
+  \item 实现低能耗、高互动、易落地的设计。
+\end{itemize}
+
+\subsection{量化目标（基于保守假设）}
+\begin{tabular}{llr}
+  \toprule
+  目标维度 & 指标 & 预设值 \\
+  \midrule
+  参与人数 & 目标到场人数 & 280--315人（安全容量500人，历史到场率70\%） \\
+  体验质量 & 同时段在场人数 & $\le$ 安全容量的70\%（350人） \\
+  能耗 & 创意装置总功率 & $\le$ 60W（纤维管） + 500W（LED隧道） \\
+  满意度 & 互动停留时间 & 隧道$\ge$3分钟，纤维管$\ge$2分钟 \\
+   & 问卷调查满意度 & $\ge$85\% \\
+  \bottomrule
+\end{tabular}
+
+\subsection{成功标准}
+\begin{itemize}
+  \item 实际到场人数在目标区间内（$\pm$10\%），无安全投诉或踩踏事件。
+  \item 用电负荷不超过预定值，无跳闸或过热。
+  \item 现场应急响应时间$\le$2分钟。
+\end{itemize}
+
+\section{创意主题与体验设计}
+\subsection{主题核心：“自然·共生”}
+通过科技装置（LED隧道）与自然元素（呼吸森林纤维管）的对比融合，营造沉浸式空间对话。
+
+\subsection{亮点环节}
+\begin{itemize}
+  \item \textbf{LED隧道模块化设计}：每段2米，组合成6--8米直线或半弧形穹顶。入口感应触发冷白至暖黄渐变，模拟日出。
+  \item \textbf{呼吸森林纤维管}：12支低功率USB供电（单支$\le$5W），分散布置于现有插座附近。内置呼吸感应芯片，靠近时亮度逐级提升。
+  \item \textbf{互动创意}：隧道出口设“光之寄语”触摸屏，参与者文字转化为光点投射至纤维管丛林中；每小时整点“呼吸同步”，灯光以12次/分钟频率明灭。
+\end{itemize}
+
+\subsection{对协同维度的需求}
+\begin{itemize}
+  \item 场地净高 $\ge$3.5m（决定隧道直线或弧形方案）。
+  \item 现有插座位置图及额定负载容量（决定纤维管布点）。
+  \item 是否允许地面或顶棚固定结构（影响隧道安装方式）。
+\end{itemize}
+
+\section{场地与物料规划}
+\subsection{场地选择建议}
+\begin{tabular}{ll}
+  \toprule
+  参数 & 要求 \\
+  \midrule
+  净高 & $\ge$3.5m（隧道高度2.5m + 安全余量） \\
+  宽度 & $\ge$10m（隧道宽度2.5m + 两侧通道） \\
+  面积 & 200--300m²（活动区规整） \\
+  插座分布 & 墙面或立柱旁有多处插座，间距均匀 \\
+  结构 & 避免阶梯或斜顶，室内柱间距均匀 \\
+  \bottomrule
+\end{tabular}
+
+\subsection{物料清单}
+\begin{longtable}{lllc}
+  \toprule
+  物料名称 & 规格/参数 & 数量 & 备注 \\
+  \midrule
+  LED隧道模块 & 铝合金框架+LED面板，每段2m×2.5m×2.5m & 3--4段 & 总功率约500W，需2个16A插座 \\
+  光纤维管 & USB低功率，$\le$5W/支 & 12支 & 配备6个多口USB充电器 \\
+  辅助物料 & 活动区地毯（200m²）、安全围栏（2组） & 1批 & 线缆管理槽20m，备用延长线4根 \\
+  人流动线标识 & 地贴 & 5个 & 视到场率增加 \\
+  \bottomrule
+\end{longtable}
+注：物料总量需根据到场率调整，预算上限决定材质（亚克力或PVC面板）。
+
+\section{预算分配}
+假设总预算为10万元，按以下比例分配（可随实际数据调整）：
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    预算类别 & 比例 & 金额（万元） \\
+    \midrule
+    创意物料（LED模块+纤维管+互动屏） & 40\% & 4.0 \\
+    场地安全改造（应急照明、灭火器、线路优化） & 30\% & 3.0 \\
+    人员及执行（搭建、安保、志愿者补贴） & 15\% & 1.5 \\
+    预备金（设备损坏、额外改造） & 15\% & 1.5 \\
+    \bottomrule
+  \end{tabular}
+  \caption{预算分配方案}
+\end{table}
+
+\textbf{成本控制重点}：LED模块化缩减至6--8米，纤维管减至12支，设备成本可控制在原方案的60\%以内，电力消耗降低约70\%。若场地无需大范围电源改造，可节省电路改造费5000--8000元。
+
+\section{执行流程与人员分工}
+\subsection{时间轴规划}
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{ll}
+    \toprule
+    时间节点 & 关键任务 \\
+    \midrule
+    活动前30天 & 确认场地参数（净高、电源图、安全容量），同步至创意与执行团队 \\
+    活动前20天 & 启动物料采购与制作（LED模块、纤维管、线缆、安全配件） \\
+    活动前10天 & 物料入库质检，确定搭建团队分工 \\
+    活动前3天 & 现场搭建与设备调试，应急设备检查，安全疏散演练 \\
+    活动当天 & 活动前2小时最终联调与安保检查，专人监控电力负载与通道 \\
+    \bottomrule
+  \end{tabular}
+  \caption{执行时间轴}
+\end{table}
+
+\subsection{人员分工}
+\begin{itemize}
+  \item \textbf{项目经理}（1人）：统筹全局，对接场地与创意团队。
+  \item \textbf{技术搭建组}（3--4人）：LED模块拼接、纤维管布置、电路安装（需电工资质）。
+  \item \textbf{安全与后勤组}（2人）：消防通道确认、应急设备点检、人流监控。
+  \item \textbf{活动执行志愿者}（5--8人，含2名熟悉应急预案者）：现场引导、秩序维护。
+\end{itemize}
+
+\subsection{关键依赖数据}
+\begin{itemize}
+  \item 活动前30天需获取场地数据，否则模块化LED隧道设计无法定型。
+  \item 活动前3天需完成全场景电力负载模拟（USB纤维管共60W，隧道500W，需确认插座容量）。
+  \item 安全演练需依据消防通道位置与应急照明分布。
+\end{itemize}
+
+\section{风险应急与安全预案}
+\subsection{已识别风险及初步措施}
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lll}
+    \toprule
+    风险类型 & 风险描述 & 初步措施 \\
+    \midrule
+    结构安全 & LED隧道与场地净高冲突导致不稳 & 搭建前出具荷载计算书，预留24小时试装 \\
+    电气火灾 & 线路老化或过载 & 携带漏保插座，电工全程值守 \\
+    人流踩踏 & 瞬时人数超限 & 分时段预约制，按目标人数1.5倍设定警戒线 \\
+    电力中断 & 主电源故障 & 备用UPS为呼吸森林装置及应急照明供电 \\
+    火情 & 火源触发 & 灭火器初期控制，同步疏散（需确认消防通道） \\
+    \bottomrule
+  \end{tabular}
+  \caption{风险登记与初步措施}
+\end{table}
+
+\subsection{应急场景预案框架}
+\begin{itemize}
+  \item \textbf{场景A：人员超限} $\rightarrow$ 启动“一出一进”管控，联动出入口安保。
+  \item \textbf{场景B：电力中断} $\rightarrow$ UPS供电，手持广播引导。
+  \item \textbf{场景C：火情预警} $\rightarrow$ 灭火器初期控制，疏散至消防通道。
+  \item \textbf{场景D：医疗事件} $\rightarrow$ 设置医疗点（1名红十字会急救员），规划疏散路线。
+\end{itemize}
+
+\subsection{待补全数据（关键缺口）}
+\begin{itemize}
+  \item 场地最大安全容量人数（消防验收或租赁合同）。
+  \item 主要出入口数量及宽度。
+  \item 消防通道位置及是否畅通。
+  \item 现有应急照明、疏散指示、灭火器设备清单。
+  \item 场地平面图（含电源、水源、障碍物标注）。
+\end{itemize}
+
+\section{协作确认与数据需求}
+各维度间存在以下依赖关系，需在活动前30天完成数据闭环：
+\begin{itemize}
+  \item \textbf{场地物料}需提供：安全容量、到场率基准、净高、平面图。
+  \item \textbf{需求目标}根据上述数据校准参与人数与成功标准。
+  \item \textbf{创意主题}根据净高与插座位置确定隧道弧形/直线方案及纤维管布点。
+  \item \textbf{预算}根据实际物料选型（亚克力/PVC）调整分配。
+  \item \textbf{风险应急}根据平面图与设备清单细化四种场景的响应流程。
+  \item \textbf{执行流程}根据安全容量调整人员配置与排期。
+\end{itemize}
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lll}
+    \toprule
+    数据项 & 提供方 & 截止时间 \\
+    \midrule
+    最大安全容量 & 场地物料 & 活动前30天 \\
+    历史到场率（近1年3场） & 需求目标（或主办方） & 活动前30天 \\
+    场地平面图（含电源、消防通道） & 场地物料 & 活动前30天 \\
+    现有应急设备清单 & 场地物料 & 活动前20天 \\
+    \bottomrule
+  \end{tabular}
+  \caption{数据需求清单}
+\end{table}
+
+\end{document}
+```

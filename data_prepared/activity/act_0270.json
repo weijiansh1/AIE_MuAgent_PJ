@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0270",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 82,
+  "budget_cny": 142000,
+  "duration_days": 1,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "城市团建基地",
+      "capacity": 98,
+      "rental_cny": 13000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 94,
+      "rental_cny": 27000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 89,
+      "rental_cny": 20000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "餐饮安排",
+    "破冰/协作/休闲平衡",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "部门负责人"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1755.0,
+    "budget_jitter": 0.984
+  },
+  "instance_id": "act_0270"
+}

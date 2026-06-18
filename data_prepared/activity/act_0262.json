@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0262",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 47,
+  "budget_cny": 75000,
+  "duration_days": 3,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 60,
+      "rental_cny": 17000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 59,
+      "rental_cny": 23000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "预算内完成",
+    "餐饮安排",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "团建教练",
+    "员工"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1665.7,
+    "budget_jitter": 0.958
+  },
+  "instance_id": "act_0262"
+}

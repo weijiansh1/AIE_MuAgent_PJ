@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0426",
+  "event_type": "学术会议",
+  "client": "学会/协会",
+  "scale_people": 180,
+  "budget_cny": 222000,
+  "duration_days": 3,
+  "location_pref": "一线城市，交通便利",
+  "venue_options": [
+    {
+      "name": "会展中心",
+      "capacity": 225,
+      "rental_cny": 53000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "学术交流中心",
+      "capacity": 243,
+      "rental_cny": 85000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "大学会议中心",
+      "capacity": 228,
+      "rental_cny": 54000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "特邀讲者差旅",
+    "含主旨/分会/海报",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "组委会",
+    "参会者",
+    "讲者"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1417.1,
+    "budget_jitter": 0.871
+  },
+  "instance_id": "act_0426"
+}

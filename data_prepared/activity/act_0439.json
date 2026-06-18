@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0439",
+  "event_type": "学术会议",
+  "client": "工程院",
+  "scale_people": 82,
+  "budget_cny": 208000,
+  "duration_days": 2,
+  "location_pref": "大学校园或邻近",
+  "venue_options": [
+    {
+      "name": "学术交流中心",
+      "capacity": 88,
+      "rental_cny": 17000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "大学会议中心",
+      "capacity": 82,
+      "rental_cny": 15000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "会展中心",
+      "capacity": 111,
+      "rental_cny": 41000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "论文评审流程",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "参会者",
+    "赞助商",
+    "讲者",
+    "组委会",
+    "学生志愿者"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2119.6,
+    "budget_jitter": 1.199
+  },
+  "instance_id": "act_0439"
+}

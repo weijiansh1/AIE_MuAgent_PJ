@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0171",
+  "event_type": "新品发布会",
+  "client": "游戏厂商",
+  "scale_people": 170,
+  "budget_cny": 534000,
+  "duration_days": 1,
+  "location_pref": "地标性场地",
+  "venue_options": [
+    {
+      "name": "艺术中心",
+      "capacity": 217,
+      "rental_cny": 65000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 197,
+      "rental_cny": 52000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 193,
+      "rental_cny": 64000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "线上直播并发",
+    "含KOL邀约",
+    "保密期前不泄露",
+    "需媒体区/体验区/直播"
+  ],
+  "stakeholders": [
+    "产品团队",
+    "KOL",
+    "媒体"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2763.4,
+    "budget_jitter": 1.136
+  },
+  "instance_id": "act_0171"
+}

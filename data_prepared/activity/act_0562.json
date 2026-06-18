@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0562",
+  "event_type": "婚礼",
+  "client": "明星夫妇(保密)",
+  "scale_people": 200,
+  "budget_cny": 424000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 266,
+      "rental_cny": 59000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 214,
+      "rental_cny": 69000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "双方家庭协调",
+    "个性化主题",
+    "含仪式/婚宴/摄影/流程"
+  ],
+  "stakeholders": [
+    "双方家庭",
+    "新人",
+    "摄影团队",
+    "酒店"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1731.6,
+    "budget_jitter": 1.224
+  },
+  "instance_id": "act_0562"
+}

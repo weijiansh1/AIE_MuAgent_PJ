@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0323",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 88,
+  "budget_cny": 240000,
+  "duration_days": 3,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "温泉酒店",
+      "capacity": 111,
+      "rental_cny": 15000,
+      "feature": "需改造"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 94,
+      "rental_cny": 17000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "餐饮安排",
+    "破冰/协作/休闲平衡",
+    "含交通方案",
+    "含住宿(若多日)"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "团建教练",
+    "员工",
+    "行政"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2817.1,
+    "budget_jitter": 0.969
+  },
+  "instance_id": "act_0323"
+}

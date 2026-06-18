@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0826",
+  "event_type": "行业论坛",
+  "client": "行业协会",
+  "scale_people": 140,
+  "budget_cny": 262000,
+  "duration_days": 1,
+  "location_pref": "商务中心",
+  "venue_options": [
+    {
+      "name": "智库自有场地",
+      "capacity": 180,
+      "rental_cny": 53000,
+      "feature": "需改造"
+    },
+    {
+      "name": "会议中心",
+      "capacity": 149,
+      "rental_cny": 54000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "闭门圆桌(如需)",
+    "白皮书/成果发布",
+    "预算内完成",
+    "媒体管控"
+  ],
+  "stakeholders": [
+    "主办方",
+    "赞助商",
+    "媒体"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1517.8,
+    "budget_jitter": 1.235
+  },
+  "instance_id": "act_0826"
+}

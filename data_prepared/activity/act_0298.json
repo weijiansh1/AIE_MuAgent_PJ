@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0298",
+  "event_type": "团队建设",
+  "client": "外企中国区",
+  "scale_people": 83,
+  "budget_cny": 173000,
+  "duration_days": 3,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "城市团建基地",
+      "capacity": 94,
+      "rental_cny": 20000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 98,
+      "rental_cny": 18000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "餐饮安排",
+    "破冰/协作/休闲平衡",
+    "含交通方案",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "团建教练",
+    "行政"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1704.4,
+    "budget_jitter": 1.226
+  },
+  "instance_id": "act_0298"
+}

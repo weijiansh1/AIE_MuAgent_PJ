@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0490",
+  "event_type": "婚礼",
+  "client": "跨国家庭",
+  "scale_people": 220,
+  "budget_cny": 220000,
+  "duration_days": 1,
+  "location_pref": "新人家乡/工作地",
+  "venue_options": [
+    {
+      "name": "艺术空间",
+      "capacity": 309,
+      "rental_cny": 87000,
+      "feature": "需改造"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 293,
+      "rental_cny": 26000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 239,
+      "rental_cny": 67000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "个性化主题",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "婚庆团队",
+    "双方家庭",
+    "酒店",
+    "新人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 867.8,
+    "budget_jitter": 1.153
+  },
+  "instance_id": "act_0490"
+}

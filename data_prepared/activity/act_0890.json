@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0890",
+  "event_type": "行业论坛",
+  "client": "智库",
+  "scale_people": 120,
+  "budget_cny": 392000,
+  "duration_days": 2,
+  "location_pref": "商务中心",
+  "venue_options": [
+    {
+      "name": "会议中心",
+      "capacity": 130,
+      "rental_cny": 21000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "商务会所",
+      "capacity": 141,
+      "rental_cny": 21000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "白皮书/成果发布",
+    "闭门圆桌(如需)"
+  ],
+  "stakeholders": [
+    "政商嘉宾",
+    "主办方",
+    "赞助商"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2825.6,
+    "budget_jitter": 1.156
+  },
+  "instance_id": "act_0890"
+}

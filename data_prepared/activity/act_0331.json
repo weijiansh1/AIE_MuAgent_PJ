@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0331",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 75,
+  "budget_cny": 75000,
+  "duration_days": 2,
+  "location_pref": "城市内团建基地",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 88,
+      "rental_cny": 12000,
+      "feature": "需改造"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 97,
+      "rental_cny": 18000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "餐饮安排",
+    "含住宿(若多日)",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "行政",
+    "员工",
+    "团建教练"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1080.3,
+    "budget_jitter": 0.922
+  },
+  "instance_id": "act_0331"
+}

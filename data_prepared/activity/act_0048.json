@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0048",
+  "event_type": "企业年会",
+  "client": "某科技公司",
+  "scale_people": 460,
+  "budget_cny": 298000,
+  "duration_days": 2,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "酒店宴会厅",
+      "capacity": 685,
+      "rental_cny": 67000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 497,
+      "rental_cny": 73000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "户外广场",
+      "capacity": 624,
+      "rental_cny": 108000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "保密要求(如有)",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "员工",
+    "行政/HR"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 845.2,
+    "budget_jitter": 0.767
+  },
+  "instance_id": "act_0048"
+}

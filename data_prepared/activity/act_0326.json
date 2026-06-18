@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0326",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 61,
+  "budget_cny": 114000,
+  "duration_days": 2,
+  "location_pref": "城市内团建基地",
+  "venue_options": [
+    {
+      "name": "温泉酒店",
+      "capacity": 62,
+      "rental_cny": 15000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 67,
+      "rental_cny": 17000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "破冰/协作/休闲平衡",
+    "餐饮安排",
+    "含住宿(若多日)"
+  ],
+  "stakeholders": [
+    "行政",
+    "团建教练",
+    "员工",
+    "部门负责人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 2473.2,
+    "budget_jitter": 0.755
+  },
+  "instance_id": "act_0326"
+}

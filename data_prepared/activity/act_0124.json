@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0124",
+  "event_type": "企业年会",
+  "client": "某医药企业",
+  "scale_people": 780,
+  "budget_cny": 1169000,
+  "duration_days": 1,
+  "location_pref": "新一线城市，性价比高",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 1124,
+      "rental_cny": 347000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 969,
+      "rental_cny": 238000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 1019,
+      "rental_cny": 284000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "容纳全部员工",
+    "保密要求(如有)",
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖"
+  ],
+  "stakeholders": [
+    "公司管理层",
+    "外部供应商",
+    "演出团队"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1436.4,
+    "budget_jitter": 1.044
+  },
+  "instance_id": "act_0124"
+}

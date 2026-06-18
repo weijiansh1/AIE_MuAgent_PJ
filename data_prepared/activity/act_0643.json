@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0643",
+  "event_type": "行业展会",
+  "client": "产业集群联盟",
+  "scale_people": 3600,
+  "budget_cny": 2440000,
+  "duration_days": 3,
+  "location_pref": "一线/新一线城市",
+  "venue_options": [
+    {
+      "name": "会议中心展厅",
+      "capacity": 4690,
+      "rental_cny": 1636000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "体育馆改造展场",
+      "capacity": 4877,
+      "rental_cny": 1712000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "物流布撤展",
+    "安保/人流管控",
+    "含展位/论坛/对接"
+  ],
+  "stakeholders": [
+    "安保",
+    "场馆",
+    "主办方"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 703.5,
+    "budget_jitter": 0.963
+  },
+  "instance_id": "act_0643"
+}

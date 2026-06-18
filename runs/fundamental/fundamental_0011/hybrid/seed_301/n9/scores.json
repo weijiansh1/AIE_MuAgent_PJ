@@ -1,0 +1,41 @@
+{
+  "task": "fundamental",
+  "instance_id": "fundamental_0011",
+  "topology": "hybrid",
+  "seed": "301",
+  "phi_recv": 0.6701,
+  "phi_sys": 1.0,
+  "redundancy_gain": 0.3299,
+  "redundancy_rbar": 0.0182,
+  "turn_balance_B": 0.6642,
+  "fact_consistency_psi": 1.0,
+  "dim_coverage_omega": 0.8333,
+  "closure_lambda": 1.0,
+  "topology_specific": {
+    "conflict": {
+      "conflict_freq": 0.8333,
+      "resolve_rate": 1.0,
+      "stalemate": 0.0,
+      "n_challenges": 5,
+      "n_confirms": 5
+    }
+  },
+  "comm_score": 0.823,
+  "comm_score_status": "ok",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.567,
+      "per_dim": {
+        "completeness": 2,
+        "accuracy": 1,
+        "depth": 4,
+        "coherence": 4,
+        "actionability": 4
+      },
+      "geometric_mean": 0.528,
+      "min_score": 0.2
+    }
+  },
+  "n_rounds": 5,
+  "n_agents": 9
+}

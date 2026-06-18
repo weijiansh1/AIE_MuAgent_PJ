@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0045",
+  "event_type": "企业年会",
+  "client": "某金融机构",
+  "scale_people": 1700,
+  "budget_cny": 1986000,
+  "duration_days": 1,
+  "location_pref": "新一线城市，性价比高",
+  "venue_options": [
+    {
+      "name": "酒店宴会厅",
+      "capacity": 1628,
+      "rental_cny": 515000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "户外广场",
+      "capacity": 2097,
+      "rental_cny": 561000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "总预算内完成",
+    "需应急预案",
+    "容纳全部员工",
+    "含餐饮/节目/颁奖/抽奖"
+  ],
+  "stakeholders": [
+    "公司管理层",
+    "行政/HR",
+    "外部供应商",
+    "员工",
+    "演出团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1186.8,
+    "budget_jitter": 0.985
+  },
+  "instance_id": "act_0045"
+}

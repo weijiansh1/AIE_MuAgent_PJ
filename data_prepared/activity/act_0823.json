@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0823",
+  "event_type": "行业论坛",
+  "client": "投资机构",
+  "scale_people": 73,
+  "budget_cny": 206000,
+  "duration_days": 1,
+  "location_pref": "一线城市高端酒店",
+  "venue_options": [
+    {
+      "name": "智库自有场地",
+      "capacity": 88,
+      "rental_cny": 19000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "商务会所",
+      "capacity": 86,
+      "rental_cny": 11000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 90,
+      "rental_cny": 11000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "闭门圆桌(如需)",
+    "预算内完成",
+    "VIP接待"
+  ],
+  "stakeholders": [
+    "政商嘉宾",
+    "媒体",
+    "赞助商",
+    "主办方"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 3315.7,
+    "budget_jitter": 0.85
+  },
+  "instance_id": "act_0823"
+}

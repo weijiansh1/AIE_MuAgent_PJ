@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0763",
+  "event_type": "电竞赛事",
+  "client": "体育赛事公司",
+  "scale_people": 840,
+  "budget_cny": 737000,
+  "duration_days": 3,
+  "location_pref": "线上为主+线下决赛",
+  "venue_options": [
+    {
+      "name": "综合体育馆",
+      "capacity": 1197,
+      "rental_cny": 158000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "展览中心",
+      "capacity": 1112,
+      "rental_cny": 235000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "线上直播并发",
+    "赛程编排",
+    "转播设备",
+    "选手/解说/裁判管理"
+  ],
+  "stakeholders": [
+    "线下观众",
+    "直播平台",
+    "线上观众",
+    "选手"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 843.3,
+    "budget_jitter": 1.04
+  },
+  "instance_id": "act_0763"
+}

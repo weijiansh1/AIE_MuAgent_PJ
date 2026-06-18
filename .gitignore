@@ -1,0 +1,7 @@
+.env
+.venv/
+runs.zip
+__pycache__/
+*.pyc
+.DS_Store
+data_raw/

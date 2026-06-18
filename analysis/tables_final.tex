@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[UTF8]{ctex}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{geometry}
+\geometry{left=2cm,right=2cm,top=2.5cm,bottom=2.5cm}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\title{多智能体协作实验：统计结果表}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{table}[htbp]
+\centering
+\caption{拓扑与任务类型对产出质量的影响（均值 $\pm$ 95\% Bootstrap CI）}
+\label{tab:decision}
+\begin{tabular}{lcc}
+\toprule
+拓扑 & 基本面分析（深度型） & 活动策划（广度型） \\
+\midrule
+single   & 0.615 $\pm$ 0.045 & 0.558 $\pm$ 0.047 \\
+chain    & 0.629 $\pm$ 0.023 & 0.575 $\pm$ 0.024 \\
+star     & \textbf{0.680 $\pm$ 0.018} & 0.533 $\pm$ 0.017 \\
+graph    & 0.582 $\pm$ 0.035 & 0.584 $\pm$ 0.017 \\
+hybrid   & 0.594 $\pm$ 0.036 & \textbf{0.596 $\pm$ 0.025} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize CI 由 2000 次 bootstrap 重采样估计。
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{通信质量各子指标与产出质量 $Y$ 的 Spearman 相关系数}
+\label{tab:corr}
+\begin{tabular}{lccccc}
+\toprule
+指标 & 全局 & chain & star & graph & hybrid \\
+\midrule
+接收保真   & $\rho{=}{-}0.07$ & $-0.14$ & $+0.08$ & $-0.15$ & $+0.00$ \\
+系统保真   & $\rho{=}{+}0.09$ & $+0.21^{*}$ & --- & --- & --- \\
+冗余度     & $\rho{=}{-}0.17^{**}$ & $-0.05$ & $-0.34^{***}$ & $-0.19$ & $+0.02$ \\
+维度覆盖   & $\rho{=}{-}0.16^{**}$ & $-0.31^{***}$ & --- & $-0.27^{**}$ & $-0.05$ \\
+事实一致   & $\rho{=}{-}0.08$ & $-0.05$ & $-0.27^{**}$ & $+0.14$ & $-0.14$ \\
+话轮均衡   & $\rho{=}{+}0.07$ & $-0.04$ & $+0.01$ & $+0.16$ & $-0.03$ \\
+逻辑闭环   & $\rho{=}{-}0.04$ & $+0.13$ & $-0.19^{*}$ & $-0.07$ & $+0.04$ \\
+CommScore  & $\rho{=}{-}0.11^{*}$ & $-0.22^{*}$ & $+0.08$ & $-0.23^{*}$ & $+0.08$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize $^{*}p<0.05$\quad$^{**}p<0.01$\quad$^{***}p<0.001$。
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{拓扑架构与 Agent 数量对产出质量 $Y$ 的效应量}
+\label{tab:eta}
+\begin{tabular}{lcc}
+\toprule
+ & 基本面分析 & 活动策划 \\
+\midrule
+贡献度（拓扑） & \textbf{0.459} & \textbf{0.282} \\
+贡献度（Agent 数量 $N$） & 0.082 & 0.037 \\
+\midrule
+Kruskal-Wallis $H$ & 26.9 & 18.9 \\
+$p$ 值 & $<0.001$ & $<0.001$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize 数值表示该因子对产出质量方差的贡献度。
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Agent 数量消融：各拓扑在不同 $N$ 下的产出质量 $Y$}
+\label{tab:N_ablation}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{基本面分析} & \multicolumn{4}{c}{活动策划} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+拓扑 & $N{=}3$ & $N{=}5$ & $N{=}7$ & $N{=}9$ & $N{=}3$ & $N{=}5$ & $N{=}7$ & $N{=}9$ \\
+\midrule
+chain  & 0.700 & 0.607 & 0.568 & 0.645 & 0.595 & 0.574 & 0.595 & 0.545 \\
+star   & 0.655 & 0.668 & \textbf{0.721} & 0.677 & 0.550 & 0.543 & 0.527 & 0.512 \\
+graph  & 0.599 & 0.593 & 0.581 & 0.566 & 0.590 & 0.586 & 0.591 & 0.566 \\
+hybrid & --- & 0.592 & 0.605 & 0.589 & --- & 0.577 & 0.600 & \textbf{0.604} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{冲突频率与产出质量的关系（Graph 与 Hybrid 拓扑，$n=162$）}
+\label{tab:conflict}
+\begin{tabular}{lcc}
+\toprule
+冲突频率区间 & $Y$ 均值 & 样本数 \\
+\midrule
+{[0.50, 0.75]} & 0.620 & 61 \\
+{[0.75, 0.92]} & 0.579 & 58 \\
+{[0.92, 0.99]} & \textbf{0.570} & 55 \\
+\midrule
+Spearman $\rho$ & \multicolumn{2}{c}{$-0.253^{**}$} \\
+$p$ 值 & \multicolumn{2}{c}{$0.001$} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize 冲突解决率均值为 0.957（强制收束机制设计所致）。
+\end{table}
+
+\end{document}

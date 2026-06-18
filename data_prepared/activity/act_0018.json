@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0018",
+  "event_type": "企业年会",
+  "client": "某互联网公司",
+  "scale_people": 1400,
+  "budget_cny": 1703000,
+  "duration_days": 2,
+  "location_pref": "企业自有场地",
+  "venue_options": [
+    {
+      "name": "户外广场",
+      "capacity": 1811,
+      "rental_cny": 148000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 1913,
+      "rental_cny": 287000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 1650,
+      "rental_cny": 426000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "容纳全部员工",
+    "需应急预案",
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "演出团队",
+    "外部供应商",
+    "行政/HR",
+    "员工"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1075.7,
+    "budget_jitter": 1.131
+  },
+  "instance_id": "act_0018"
+}

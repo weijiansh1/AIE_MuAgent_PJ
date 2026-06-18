@@ -1,0 +1,41 @@
+{
+  "task": "activity",
+  "instance_id": "act_0001",
+  "topology": "hybrid",
+  "seed": "301",
+  "phi_recv": 0.0,
+  "phi_sys": 0.0,
+  "redundancy_gain": 0.0,
+  "redundancy_rbar": 0.0,
+  "turn_balance_B": 0.0,
+  "fact_consistency_psi": 1.0,
+  "dim_coverage_omega": 0.0,
+  "closure_lambda": 1.0,
+  "topology_specific": {
+    "conflict": {
+      "conflict_freq": 0.0,
+      "resolve_rate": 1.0,
+      "stalemate": 0.0,
+      "n_challenges": 0,
+      "n_confirms": 0
+    }
+  },
+  "comm_score": null,
+  "comm_score_status": "failed_run",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.483,
+      "per_dim": {
+        "completeness": 3,
+        "accuracy": 2,
+        "depth": 3,
+        "coherence": 2,
+        "actionability": 2
+      },
+      "geometric_mean": 0.47,
+      "min_score": 0.4
+    }
+  },
+  "n_rounds": 1,
+  "n_agents": 3
+}

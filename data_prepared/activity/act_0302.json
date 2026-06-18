@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0302",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 31,
+  "budget_cny": 76000,
+  "duration_days": 1,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "海边民宿群",
+      "capacity": 33,
+      "rental_cny": 5000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 37,
+      "rental_cny": 7000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "餐饮安排",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "团建教练"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2088.5,
+    "budget_jitter": 1.171
+  },
+  "instance_id": "act_0302"
+}

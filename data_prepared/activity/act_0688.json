@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0688",
+  "event_type": "城市庆典",
+  "client": "区委区政府",
+  "scale_people": 11000,
+  "budget_cny": 2457000,
+  "duration_days": 6,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 23521,
+      "rental_cny": 2508000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "公园",
+      "capacity": 27476,
+      "rental_cny": 10049000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "多分会场",
+      "capacity": 16705,
+      "rental_cny": 6153000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "审批手续",
+    "媒体报道统筹",
+    "多场次统筹"
+  ],
+  "stakeholders": [
+    "政府",
+    "演出团体",
+    "市民",
+    "安保",
+    "媒体"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 212.0,
+    "budget_jitter": 1.054
+  },
+  "instance_id": "act_0688"
+}

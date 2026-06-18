@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0825",
+  "event_type": "行业论坛",
+  "client": "商学院",
+  "scale_people": 240,
+  "budget_cny": 505000,
+  "duration_days": 2,
+  "location_pref": "地标性会议场所",
+  "venue_options": [
+    {
+      "name": "智库自有场地",
+      "capacity": 307,
+      "rental_cny": 94000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "会议中心",
+      "capacity": 252,
+      "rental_cny": 84000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "白皮书/成果发布",
+    "媒体管控",
+    "预算内完成",
+    "VIP接待"
+  ],
+  "stakeholders": [
+    "媒体",
+    "主办方",
+    "政商嘉宾",
+    "赞助商"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2000.6,
+    "budget_jitter": 1.052
+  },
+  "instance_id": "act_0825"
+}

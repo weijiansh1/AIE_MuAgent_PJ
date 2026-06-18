@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0044",
+  "event_type": "企业年会",
+  "client": "某制造企业",
+  "scale_people": 160,
+  "budget_cny": 108000,
+  "duration_days": 2,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "企业自有礼堂",
+      "capacity": 192,
+      "rental_cny": 42000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 225,
+      "rental_cny": 65000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 213,
+      "rental_cny": 32000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "含餐饮/节目/颁奖/抽奖",
+    "容纳全部员工"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "公司管理层",
+    "员工",
+    "行政/HR"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 626.2,
+    "budget_jitter": 1.075
+  },
+  "instance_id": "act_0044"
+}

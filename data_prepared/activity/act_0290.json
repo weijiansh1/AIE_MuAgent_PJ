@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0290",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 72,
+  "budget_cny": 121000,
+  "duration_days": 3,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 81,
+      "rental_cny": 28000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 76,
+      "rental_cny": 30000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "含交通方案",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "团建教练",
+    "员工",
+    "行政"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2089.6,
+    "budget_jitter": 0.806
+  },
+  "instance_id": "act_0290"
+}

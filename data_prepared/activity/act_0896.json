@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0896",
+  "event_type": "行业论坛",
+  "client": "行业协会",
+  "scale_people": 150,
+  "budget_cny": 431000,
+  "duration_days": 1,
+  "location_pref": "一线城市高端酒店",
+  "venue_options": [
+    {
+      "name": "商务会所",
+      "capacity": 206,
+      "rental_cny": 41000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "会议中心",
+      "capacity": 186,
+      "rental_cny": 57000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "闭门圆桌(如需)",
+    "预算内完成",
+    "VIP接待",
+    "媒体管控"
+  ],
+  "stakeholders": [
+    "政商嘉宾",
+    "媒体",
+    "主办方",
+    "赞助商"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2439.3,
+    "budget_jitter": 1.179
+  },
+  "instance_id": "act_0896"
+}

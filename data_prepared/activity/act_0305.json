@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0305",
+  "event_type": "团队建设",
+  "client": "制造企业某车间",
+  "scale_people": 33,
+  "budget_cny": 55000,
+  "duration_days": 1,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 40,
+      "rental_cny": 7000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 36,
+      "rental_cny": 10000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 38,
+      "rental_cny": 7000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "餐饮安排",
+    "含住宿(若多日)",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "行政",
+    "员工",
+    "部门负责人",
+    "团建教练"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1735.1,
+    "budget_jitter": 0.957
+  },
+  "instance_id": "act_0305"
+}

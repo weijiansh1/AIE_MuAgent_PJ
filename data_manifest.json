@@ -1,0 +1,88 @@
+{
+  "_comment": "数据来源清单。每个原始数据文件必须有记录：来源/采集日期/版本/字段说明/是否合成。这是「有源可循」的核心。新增数据时在对应 files 数组里追加。",
+  "fundamental": {
+    "_task": "公司基本面分析（真实数据，用户放入 data_raw/fundamental/）",
+    "primary_dataset": "标普500数据集",
+    "_dataset_choice_rationale": "选用标普500数据集而非SEC指标数据集。理由：标普500有Ticker(可读)、有EPS(fund任务核心字段)、有GICS Sector行业分类(行业分析师要用)、fundamentals+prices+securities三表齐全能做估值。SEC那套虽指标更细(146MB)但company_id是数字非ticker、缺行业映射、过重。",
+    "files": [
+      {
+        "filename": "标普500数据集/标普500数据集/fundamentals.csv",
+        "source": "S&P 500 Fundamentals Data (Kaggle)",
+        "source_url": "（用户填：原始Kaggle页面URL）",
+        "acquired_date": "（用户填：YYYY-MM-DD）",
+        "n_rows": 1781,
+        "n_companies_covered": "约500家",
+        "fields": "Ticker Symbol, Period Ending, Accounts Payable, After Tax ROE, Cash Ratio, Cost of Revenue, EBIT, Earnings Before Tax, Gross Margin, Gross Profit, Net Income, Net Cash Flow-Operating, Total Assets, Total Liabilities, Total Equity, Total Revenue, For Year, Earnings Per Share, Estimated Shares Outstanding 等70+财务指标",
+        "synthetic": false,
+        "role": "fundamental任务的主财务数据来源",
+        "notes": "每公司多年财务记录，按 Period Ending 索引"
+      },
+      {
+        "filename": "标普500数据集/标普500数据集/securities.csv",
+        "source": "S&P 500 Fundamentals Data (Kaggle)",
+        "n_rows": 505,
+        "fields": "Ticker symbol, Security(公司名), GICS Sector, GICS Sub Industry, Address of Headquarters, Date first added, CIK",
+        "synthetic": false,
+        "role": "公司元信息+行业分类（行业分析师用GICS Sector）",
+        "notes": "505家标普500成分股"
+      },
+      {
+        "filename": "标普500数据集/标普500数据集/prices-split-adjusted.csv",
+        "source": "S&P 500 Fundamentals Data (Kaggle)",
+        "n_rows": 851264,
+        "fields": "date, symbol, open, close, low, high, volume (前复权)",
+        "synthetic": false,
+        "role": "股价数据（估值分析师+波动率/风险分析用）",
+        "notes": "85万条，按 symbol+date 索引"
+      },
+      {
+        "filename": "SEC指标数据集/SEC指标数据集/indicators_by_company.csv",
+        "source": "SEC Financial Data",
+        "n_rows": 0,
+        "synthetic": false,
+        "status": "备用（未采用，见 primary_dataset rationale）",
+        "notes": "146MB，company_id非ticker，缺行业映射，过重。保留作扩展。"
+      }
+    ],
+    "selected_instances": "待定：将从505家中选15家作为固定实例集(fundamental_0001~0015)，覆盖不同GICS行业/难度。选定后写入此字段。"
+  },
+  "activity": {
+    "_task": "活动策划（合成数据，由 code/tasks/activity/gen_synthetic.py 生成）",
+    "synthetic": true,
+    "_declaration": "本任务数据为合成构造，非真实采集。活动策划任务self-contained（给定需求约束即可），合成数据可接受，但论文需声明。",
+    "primary_dataset": "activity_scenarios_1000.json",
+    "files": [
+      {
+        "filename": "activity_scenarios_1000.json",
+        "source": "synthetic (由本实验生成，基于真实行业参数区间参数化采样)",
+        "generator": "code/tasks/activity/gen_synthetic.py",
+        "constraint_library": "code/tasks/activity/constraint_library.py",
+        "constraint_sources": [
+          "网络搜索返回的行业经验参考表（年会/发布会人均成本、场地、KOL费用）",
+          "模型内置的活动策划行业常识（其他8类活动）"
+        ],
+        "generation_seed": 42,
+        "n_scenarios": 1000,
+        "fields": "scenario_id, event_type(10类), client, scale_people, budget_cny, duration_days, location_pref(按类型关联), venue_options[{name,capacity,rental_cny,feature}], constraints[], stakeholders[], success_criteria, difficulty(hard/medium/easy)",
+        "type_distribution": {"企业年会":140,"新品发布会":120,"团队建设":120,"学术会议":100,"婚礼":120,"行业展会":80,"城市庆典":60,"电竞赛事":80,"行业论坛":80,"校园文化节":100},
+        "difficulty_distribution": {"hard":86,"medium":571,"easy":343},
+        "_difficulty_note": "部分类型(发布会/论坛/展会等)hard=0，是其budget_jitter区间偏宽松的真实特性，非bug。实验已接受此局限。",
+        "scale_range": "21-19200 人",
+        "budget_range": "10,000-11,164,000 元",
+        "synthetic": true,
+        "reproducibility": "纯确定性生成，固定seed=42无LLM参与。重跑得同样1000条。",
+        "notes": "正式实验数据集。10类活动，参数落在真实行业区间。"
+      },
+      {
+        "filename": "activity_scenarios.json",
+        "source": "synthetic (手工编写样例)",
+        "n_scenarios": 10,
+        "synthetic": true,
+        "status": "deprecated (被 1000 条版本替代，保留作格式参考)"
+      }
+    ]
+  },
+  "single_baseline": {
+    "_comment": "Single拓扑无独立数据，复用对应任务的input，只是只给1个Agent全量信息。"
+  }
+}

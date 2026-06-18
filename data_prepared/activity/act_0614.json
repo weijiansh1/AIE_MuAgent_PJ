@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0614",
+  "event_type": "行业展会",
+  "client": "政府经贸部门",
+  "scale_people": 600,
+  "budget_cny": 289000,
+  "duration_days": 2,
+  "location_pref": "国际展览中心",
+  "venue_options": [
+    {
+      "name": "国际展览中心",
+      "capacity": 973,
+      "rental_cny": 268000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "体育馆改造展场",
+      "capacity": 758,
+      "rental_cny": 213000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "安保/人流管控",
+    "含展位/论坛/对接",
+    "物流布撤展"
+  ],
+  "stakeholders": [
+    "安保",
+    "参展商",
+    "观众",
+    "场馆",
+    "主办方"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 435.3,
+    "budget_jitter": 1.106
+  },
+  "instance_id": "act_0614"
+}

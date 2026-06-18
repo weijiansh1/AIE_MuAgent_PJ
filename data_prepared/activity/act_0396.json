@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0396",
+  "event_type": "学术会议",
+  "client": "医学中心",
+  "scale_people": 52,
+  "budget_cny": 51000,
+  "duration_days": 4,
+  "location_pref": "大学校园或邻近",
+  "venue_options": [
+    {
+      "name": "大学会议中心",
+      "capacity": 58,
+      "rental_cny": 13000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 53,
+      "rental_cny": 7000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "论文评审流程",
+    "同声传译(国际会议)"
+  ],
+  "stakeholders": [
+    "讲者",
+    "赞助商",
+    "参会者",
+    "组委会",
+    "学生志愿者"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1081.9,
+    "budget_jitter": 0.913
+  },
+  "instance_id": "act_0396"
+}

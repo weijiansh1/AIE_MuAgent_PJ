@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0568",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 57,
+  "budget_cny": 92000,
+  "duration_days": 1,
+  "location_pref": "花园/庄园型场地",
+  "venue_options": [
+    {
+      "name": "艺术空间",
+      "capacity": 65,
+      "rental_cny": 13000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 75,
+      "rental_cny": 23000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 67,
+      "rental_cny": 16000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "个性化主题",
+    "含仪式/婚宴/摄影/流程",
+    "双方家庭协调",
+    "雨天预案(户外)"
+  ],
+  "stakeholders": [
+    "双方家庭",
+    "摄影团队",
+    "新人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1830.5,
+    "budget_jitter": 0.882
+  },
+  "instance_id": "act_0568"
+}

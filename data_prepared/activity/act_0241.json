@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0241",
+  "event_type": "新品发布会",
+  "client": "智能硬件初创",
+  "scale_people": 100,
+  "budget_cny": 144000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 114,
+      "rental_cny": 42000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 102,
+      "rental_cny": 33000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "线上直播并发",
+    "保密期前不泄露",
+    "含KOL邀约"
+  ],
+  "stakeholders": [
+    "直播平台",
+    "产品团队",
+    "媒体",
+    "KOL"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1508.6,
+    "budget_jitter": 0.958
+  },
+  "instance_id": "act_0241"
+}

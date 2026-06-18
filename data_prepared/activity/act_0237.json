@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0237",
+  "event_type": "新品发布会",
+  "client": "游戏厂商",
+  "scale_people": 150,
+  "budget_cny": 366000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，利于传播",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 203,
+      "rental_cny": 80000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "品牌旗舰店",
+      "capacity": 186,
+      "rental_cny": 70000,
+      "feature": "需改造"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 261,
+      "rental_cny": 85000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "需媒体区/体验区/直播",
+    "预算内完成",
+    "保密期前不泄露",
+    "线上直播并发"
+  ],
+  "stakeholders": [
+    "KOL",
+    "产品团队",
+    "媒体",
+    "市场部",
+    "直播平台"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2145.7,
+    "budget_jitter": 1.137
+  },
+  "instance_id": "act_0237"
+}

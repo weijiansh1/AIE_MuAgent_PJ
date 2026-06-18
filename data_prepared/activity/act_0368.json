@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0368",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 70,
+  "budget_cny": 242000,
+  "duration_days": 1,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 73,
+      "rental_cny": 13000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 75,
+      "rental_cny": 15000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 71,
+      "rental_cny": 22000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "破冰/协作/休闲平衡",
+    "含住宿(若多日)",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "部门负责人",
+    "员工"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2931.7,
+    "budget_jitter": 1.18
+  },
+  "instance_id": "act_0368"
+}

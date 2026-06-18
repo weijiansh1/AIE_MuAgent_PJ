@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0332",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 63,
+  "budget_cny": 123000,
+  "duration_days": 1,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "温泉酒店",
+      "capacity": 68,
+      "rental_cny": 27000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 68,
+      "rental_cny": 24000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "含交通方案",
+    "餐饮安排",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "团建教练"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1802.7,
+    "budget_jitter": 1.081
+  },
+  "instance_id": "act_0332"
+}

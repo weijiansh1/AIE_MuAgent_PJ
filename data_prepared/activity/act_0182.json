@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0182",
+  "event_type": "新品发布会",
+  "client": "汽车厂商",
+  "scale_people": 410,
+  "budget_cny": 988000,
+  "duration_days": 1,
+  "location_pref": "品牌总部所在城市",
+  "venue_options": [
+    {
+      "name": "科技园区展厅",
+      "capacity": 625,
+      "rental_cny": 155000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 493,
+      "rental_cny": 97000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "需媒体区/体验区/直播",
+    "保密期前不泄露"
+  ],
+  "stakeholders": [
+    "市场部",
+    "产品团队",
+    "KOL",
+    "直播平台"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2207.3,
+    "budget_jitter": 1.091
+  },
+  "instance_id": "act_0182"
+}

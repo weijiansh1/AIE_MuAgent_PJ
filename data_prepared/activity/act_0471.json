@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0471",
+  "event_type": "学术会议",
+  "client": "工程院",
+  "scale_people": 210,
+  "budget_cny": 359000,
+  "duration_days": 2,
+  "location_pref": "一线城市，交通便利",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 270,
+      "rental_cny": 103000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "会展中心",
+      "capacity": 249,
+      "rental_cny": 97000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "特邀讲者差旅",
+    "含主旨/分会/海报",
+    "同声传译(国际会议)",
+    "论文评审流程"
+  ],
+  "stakeholders": [
+    "组委会",
+    "学生志愿者",
+    "参会者"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1880.2,
+    "budget_jitter": 0.91
+  },
+  "instance_id": "act_0471"
+}

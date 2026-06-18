@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0339",
+  "event_type": "团队建设",
+  "client": "外企中国区",
+  "scale_people": 48,
+  "budget_cny": 130000,
+  "duration_days": 1,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "城市团建基地",
+      "capacity": 50,
+      "rental_cny": 14000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 62,
+      "rental_cny": 19000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 58,
+      "rental_cny": 15000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "含住宿(若多日)",
+    "餐饮安排"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "部门负责人",
+    "行政",
+    "员工"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2788.1,
+    "budget_jitter": 0.97
+  },
+  "instance_id": "act_0339"
+}

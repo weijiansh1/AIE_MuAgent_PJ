@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0108",
+  "event_type": "企业年会",
+  "client": "某科技公司",
+  "scale_people": 940,
+  "budget_cny": 1471000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，交通便利",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 999,
+      "rental_cny": 100000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "户外广场",
+      "capacity": 1199,
+      "rental_cny": 286000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "总预算内完成",
+    "需应急预案",
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "员工",
+    "行政/HR",
+    "公司管理层",
+    "外部供应商"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1373.5,
+    "budget_jitter": 1.14
+  },
+  "instance_id": "act_0108"
+}

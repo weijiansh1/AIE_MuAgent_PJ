@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0972",
+  "event_type": "校园文化节",
+  "client": "社团联合会",
+  "scale_people": 5300,
+  "budget_cny": 203000,
+  "duration_days": 4,
+  "location_pref": "邻近校园的公共空间",
+  "venue_options": [
+    {
+      "name": "学生活动中心",
+      "capacity": 10118,
+      "rental_cny": 854000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "礼堂",
+      "capacity": 9069,
+      "rental_cny": 783000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "多社团活动统筹",
+    "校园安全合规",
+    "学生自主执行",
+    "低预算创意"
+  ],
+  "stakeholders": [
+    "校方",
+    "学生",
+    "各社团"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 52.6,
+    "budget_jitter": 0.726
+  },
+  "instance_id": "act_0972"
+}

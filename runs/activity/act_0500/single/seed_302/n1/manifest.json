@@ -1,0 +1,21 @@
+{
+  "run_id": "act_0500__single__N1__seed_302",
+  "task": "activity",
+  "instance_id": "act_0500",
+  "topology": "single",
+  "seed": 302,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#single"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 1,
+  "generated_at": "2026-06-17T02:07:48.569299+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": null
+}

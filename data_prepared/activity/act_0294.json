@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0294",
+  "event_type": "团队建设",
+  "client": "外企中国区",
+  "scale_people": 160,
+  "budget_cny": 326000,
+  "duration_days": 1,
+  "location_pref": "城市内团建基地",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 184,
+      "rental_cny": 25000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 191,
+      "rental_cny": 50000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 187,
+      "rental_cny": 19000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "破冰/协作/休闲平衡",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "团建教练"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2355.3,
+    "budget_jitter": 0.865
+  },
+  "instance_id": "act_0294"
+}

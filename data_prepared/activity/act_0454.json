@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0454",
+  "event_type": "学术会议",
+  "client": "大学研究院",
+  "scale_people": 310,
+  "budget_cny": 795000,
+  "duration_days": 4,
+  "location_pref": "国际会议中心标准",
+  "venue_options": [
+    {
+      "name": "大学会议中心",
+      "capacity": 381,
+      "rental_cny": 57000,
+      "feature": "需改造"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 344,
+      "rental_cny": 103000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "预算内完成",
+    "论文评审流程",
+    "含主旨/分会/海报"
+  ],
+  "stakeholders": [
+    "参会者",
+    "学生志愿者",
+    "组委会"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2141.8,
+    "budget_jitter": 1.198
+  },
+  "instance_id": "act_0454"
+}

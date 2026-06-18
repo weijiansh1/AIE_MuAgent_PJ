@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0945",
+  "event_type": "校园文化节",
+  "client": "大学学生会",
+  "scale_people": 1200,
+  "budget_cny": 67000,
+  "duration_days": 6,
+  "location_pref": "校园广场+礼堂+操场",
+  "venue_options": [
+    {
+      "name": "操场",
+      "capacity": 2333,
+      "rental_cny": 475000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "学生活动中心",
+      "capacity": 2378,
+      "rental_cny": 388000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "礼堂",
+      "capacity": 1930,
+      "rental_cny": 518000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "学生自主执行",
+    "低预算创意",
+    "校园安全合规"
+  ],
+  "stakeholders": [
+    "学生会",
+    "赞助商(如有)",
+    "各社团",
+    "校方"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 47.6,
+    "budget_jitter": 1.177
+  },
+  "instance_id": "act_0945"
+}

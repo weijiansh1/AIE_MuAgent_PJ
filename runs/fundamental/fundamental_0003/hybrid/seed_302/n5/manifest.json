@@ -1,0 +1,25 @@
+{
+  "run_id": "fundamental_0003__hybrid__N5__seed_302",
+  "task": "fundamental",
+  "instance_id": "fundamental_0003",
+  "topology": "hybrid",
+  "seed": 302,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#hybrid"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 1,
+  "generated_at": "2026-06-16T17:04:42.654819+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": {
+    "stop_reason": "converged",
+    "n_rounds": 4,
+    "max_rounds": 6
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0100",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 910,
+  "budget_cny": 1317000,
+  "duration_days": 2,
+  "location_pref": "新一线城市，性价比高",
+  "venue_options": [
+    {
+      "name": "企业自有礼堂",
+      "capacity": 1247,
+      "rental_cny": 424000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 1130,
+      "rental_cny": 283000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)",
+    "容纳全部员工"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "公司管理层",
+    "外部供应商",
+    "员工",
+    "演出团队"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1189.1,
+    "budget_jitter": 1.217
+  },
+  "instance_id": "act_0100"
+}

@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0574",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 160,
+  "budget_cny": 235000,
+  "duration_days": 1,
+  "location_pref": "新人家乡/工作地",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 186,
+      "rental_cny": 29000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 161,
+      "rental_cny": 20000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "双方家庭协调",
+    "含仪式/婚宴/摄影/流程"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "双方家庭",
+    "婚庆团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1358.6,
+    "budget_jitter": 1.082
+  },
+  "instance_id": "act_0574"
+}

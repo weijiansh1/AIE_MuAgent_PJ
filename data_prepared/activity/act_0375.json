@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0375",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 47,
+  "budget_cny": 80000,
+  "duration_days": 2,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 50,
+      "rental_cny": 14000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 61,
+      "rental_cny": 21000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 48,
+      "rental_cny": 5000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "预算内完成",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "行政",
+    "员工",
+    "团建教练"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2016.1,
+    "budget_jitter": 0.839
+  },
+  "instance_id": "act_0375"
+}

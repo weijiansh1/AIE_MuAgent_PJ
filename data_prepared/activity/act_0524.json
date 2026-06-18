@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0524",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 110,
+  "budget_cny": 201000,
+  "duration_days": 1,
+  "location_pref": "新人家乡/工作地",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 161,
+      "rental_cny": 48000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 144,
+      "rental_cny": 53000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 153,
+      "rental_cny": 39000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "含仪式/婚宴/摄影/流程",
+    "双方家庭协调",
+    "个性化主题",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "酒店",
+    "双方家庭",
+    "新人",
+    "摄影团队",
+    "婚庆团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 2449.7,
+    "budget_jitter": 0.744
+  },
+  "instance_id": "act_0524"
+}

@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0666",
+  "event_type": "行业展会",
+  "client": "产业集群联盟",
+  "scale_people": 600,
+  "budget_cny": 385000,
+  "duration_days": 2,
+  "location_pref": "一线/新一线城市",
+  "venue_options": [
+    {
+      "name": "会议中心展厅",
+      "capacity": 1196,
+      "rental_cny": 98000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "临时展棚区",
+      "capacity": 727,
+      "rental_cny": 169000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "体育馆改造展场",
+      "capacity": 1191,
+      "rental_cny": 279000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含展位/论坛/对接",
+    "预算内完成",
+    "安保/人流管控"
+  ],
+  "stakeholders": [
+    "安保",
+    "观众",
+    "参展商",
+    "主办方",
+    "场馆"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 496.7,
+    "budget_jitter": 1.292
+  },
+  "instance_id": "act_0666"
+}

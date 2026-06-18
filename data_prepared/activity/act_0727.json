@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0727",
+  "event_type": "城市庆典",
+  "client": "区委区政府",
+  "scale_people": 16500,
+  "budget_cny": 6342000,
+  "duration_days": 3,
+  "location_pref": "文化地标",
+  "venue_options": [
+    {
+      "name": "文化广场",
+      "capacity": 38447,
+      "rental_cny": 13710000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "公园",
+      "capacity": 35448,
+      "rental_cny": 7278000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "媒体报道统筹",
+    "预算内完成",
+    "公共安全/交通疏导",
+    "多场次统筹"
+  ],
+  "stakeholders": [
+    "演出团体",
+    "市民",
+    "政府"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 456.1,
+    "budget_jitter": 0.843
+  },
+  "instance_id": "act_0727"
+}

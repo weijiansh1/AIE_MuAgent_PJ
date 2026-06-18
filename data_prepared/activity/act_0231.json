@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0231",
+  "event_type": "新品发布会",
+  "client": "美妆品牌",
+  "scale_people": 410,
+  "budget_cny": 1029000,
+  "duration_days": 1,
+  "location_pref": "地标性场地",
+  "venue_options": [
+    {
+      "name": "科技园区展厅",
+      "capacity": 547,
+      "rental_cny": 52000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "艺术中心",
+      "capacity": 650,
+      "rental_cny": 157000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "含KOL邀约",
+    "预算内完成",
+    "需媒体区/体验区/直播",
+    "保密期前不泄露"
+  ],
+  "stakeholders": [
+    "市场部",
+    "直播平台",
+    "KOL"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2367.4,
+    "budget_jitter": 1.061
+  },
+  "instance_id": "act_0231"
+}

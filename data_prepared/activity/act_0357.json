@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0357",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 120,
+  "budget_cny": 206000,
+  "duration_days": 1,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 153,
+      "rental_cny": 42000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 154,
+      "rental_cny": 18000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "餐饮安排",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "部门负责人",
+    "员工",
+    "行政"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 2217.9,
+    "budget_jitter": 0.774
+  },
+  "instance_id": "act_0357"
+}

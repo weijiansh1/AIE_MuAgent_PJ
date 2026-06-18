@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0022",
+  "event_type": "企业年会",
+  "client": "某零售集团",
+  "scale_people": 160,
+  "budget_cny": 110000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 202,
+      "rental_cny": 78000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 218,
+      "rental_cny": 29000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 154,
+      "rental_cny": 14000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "容纳全部员工",
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "公司管理层",
+    "演出团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 626.2,
+    "budget_jitter": 1.102
+  },
+  "instance_id": "act_0022"
+}

@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0021",
+  "event_type": "企业年会",
+  "client": "某零售集团",
+  "scale_people": 690,
+  "budget_cny": 429000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，交通便利",
+  "venue_options": [
+    {
+      "name": "户外广场",
+      "capacity": 809,
+      "rental_cny": 152000,
+      "feature": "需改造"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 736,
+      "rental_cny": 283000,
+      "feature": "需改造"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 725,
+      "rental_cny": 77000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "含餐饮/节目/颁奖/抽奖",
+    "容纳全部员工",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "公司管理层",
+    "演出团队",
+    "外部供应商"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 635.7,
+    "budget_jitter": 0.977
+  },
+  "instance_id": "act_0021"
+}

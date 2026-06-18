@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0523",
+  "event_type": "婚礼",
+  "client": "明星夫妇(保密)",
+  "scale_people": 360,
+  "budget_cny": 532000,
+  "duration_days": 1,
+  "location_pref": "新人家乡/工作地",
+  "venue_options": [
+    {
+      "name": "花园会所",
+      "capacity": 487,
+      "rental_cny": 134000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "艺术空间",
+      "capacity": 402,
+      "rental_cny": 154000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 434,
+      "rental_cny": 37000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "双方家庭协调",
+    "个性化主题"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "新人",
+    "婚庆团队",
+    "酒店",
+    "双方家庭"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1071.7,
+    "budget_jitter": 1.378
+  },
+  "instance_id": "act_0523"
+}

@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0861",
+  "event_type": "行业论坛",
+  "client": "商学院",
+  "scale_people": 120,
+  "budget_cny": 454000,
+  "duration_days": 2,
+  "location_pref": "地标性会议场所",
+  "venue_options": [
+    {
+      "name": "会议中心",
+      "capacity": 161,
+      "rental_cny": 48000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "商务会所",
+      "capacity": 164,
+      "rental_cny": 60000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 141,
+      "rental_cny": 14000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "媒体管控",
+    "VIP接待",
+    "白皮书/成果发布"
+  ],
+  "stakeholders": [
+    "媒体",
+    "政商嘉宾",
+    "赞助商"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 3855.9,
+    "budget_jitter": 0.982
+  },
+  "instance_id": "act_0861"
+}

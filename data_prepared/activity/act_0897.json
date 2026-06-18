@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0897",
+  "event_type": "行业论坛",
+  "client": "媒体集团",
+  "scale_people": 140,
+  "budget_cny": 596000,
+  "duration_days": 1,
+  "location_pref": "地标性会议场所",
+  "venue_options": [
+    {
+      "name": "智库自有场地",
+      "capacity": 156,
+      "rental_cny": 31000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 143,
+      "rental_cny": 27000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "媒体管控",
+    "白皮书/成果发布",
+    "闭门圆桌(如需)"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "主办方",
+    "政商嘉宾"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 3765.3,
+    "budget_jitter": 1.131
+  },
+  "instance_id": "act_0897"
+}

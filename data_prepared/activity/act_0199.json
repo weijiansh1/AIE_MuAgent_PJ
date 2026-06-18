@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0199",
+  "event_type": "新品发布会",
+  "client": "消费电子品牌",
+  "scale_people": 130,
+  "budget_cny": 831000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "艺术中心",
+      "capacity": 218,
+      "rental_cny": 55000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 193,
+      "rental_cny": 46000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "品牌旗舰店",
+      "capacity": 191,
+      "rental_cny": 44000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "线上直播并发",
+    "含KOL邀约",
+    "需媒体区/体验区/直播"
+  ],
+  "stakeholders": [
+    "直播平台",
+    "媒体",
+    "市场部",
+    "KOL",
+    "产品团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 4644.9,
+    "budget_jitter": 1.376
+  },
+  "instance_id": "act_0199"
+}

@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0224",
+  "event_type": "新品发布会",
+  "client": "消费电子品牌",
+  "scale_people": 370,
+  "budget_cny": 1526000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，利于传播",
+  "venue_options": [
+    {
+      "name": "艺术中心",
+      "capacity": 587,
+      "rental_cny": 139000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 509,
+      "rental_cny": 190000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "需媒体区/体验区/直播",
+    "预算内完成",
+    "含KOL邀约"
+  ],
+  "stakeholders": [
+    "市场部",
+    "KOL",
+    "直播平台",
+    "媒体",
+    "产品团队"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 3835.6,
+    "budget_jitter": 1.075
+  },
+  "instance_id": "act_0224"
+}

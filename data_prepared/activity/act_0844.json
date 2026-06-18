@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0844",
+  "event_type": "行业论坛",
+  "client": "投资机构",
+  "scale_people": 65,
+  "budget_cny": 179000,
+  "duration_days": 2,
+  "location_pref": "商务中心",
+  "venue_options": [
+    {
+      "name": "会议中心",
+      "capacity": 72,
+      "rental_cny": 7000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "商务会所",
+      "capacity": 65,
+      "rental_cny": 25000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "闭门圆桌(如需)",
+    "白皮书/成果发布",
+    "VIP接待"
+  ],
+  "stakeholders": [
+    "政商嘉宾",
+    "主办方",
+    "媒体",
+    "赞助商"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2522.9,
+    "budget_jitter": 1.09
+  },
+  "instance_id": "act_0844"
+}

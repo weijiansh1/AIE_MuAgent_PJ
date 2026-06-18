@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0034",
+  "event_type": "企业年会",
+  "client": "某医药企业",
+  "scale_people": 1100,
+  "budget_cny": 1003000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "企业自有礼堂",
+      "capacity": 1564,
+      "rental_cny": 563000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 1055,
+      "rental_cny": 392000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "容纳全部员工",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "演出团队",
+    "外部供应商",
+    "员工"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 1152.0,
+    "budget_jitter": 0.791
+  },
+  "instance_id": "act_0034"
+}

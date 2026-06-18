@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0232",
+  "event_type": "新品发布会",
+  "client": "游戏厂商",
+  "scale_people": 180,
+  "budget_cny": 589000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 246,
+      "rental_cny": 65000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "品牌旗舰店",
+      "capacity": 183,
+      "rental_cny": 41000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 305,
+      "rental_cny": 64000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "线上直播并发",
+    "需媒体区/体验区/直播",
+    "保密期前不泄露"
+  ],
+  "stakeholders": [
+    "市场部",
+    "KOL",
+    "媒体",
+    "产品团队",
+    "直播平台"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2336.7,
+    "budget_jitter": 1.399
+  },
+  "instance_id": "act_0232"
+}

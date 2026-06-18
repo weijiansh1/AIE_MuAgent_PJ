@@ -1,0 +1,25 @@
+{
+  "run_id": "fundamental_0003__graph__N9__seed_301",
+  "task": "fundamental",
+  "instance_id": "fundamental_0003",
+  "topology": "graph",
+  "seed": 301,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#graph"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 61,
+  "generated_at": "2026-06-16T17:12:56.222544+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": {
+    "stop_reason": "converged",
+    "n_rounds": 5,
+    "max_rounds": 6
+  }
+}

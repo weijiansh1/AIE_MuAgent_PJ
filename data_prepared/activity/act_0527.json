@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0527",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 240,
+  "budget_cny": 210000,
+  "duration_days": 1,
+  "location_pref": "新人家乡/工作地",
+  "venue_options": [
+    {
+      "name": "艺术空间",
+      "capacity": 274,
+      "rental_cny": 73000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 354,
+      "rental_cny": 42000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "含仪式/婚宴/摄影/流程",
+    "个性化主题",
+    "双方家庭协调"
+  ],
+  "stakeholders": [
+    "新人",
+    "摄影团队",
+    "婚庆团队",
+    "双方家庭",
+    "酒店"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 983.2,
+    "budget_jitter": 0.891
+  },
+  "instance_id": "act_0527"
+}

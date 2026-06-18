@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0539",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 150,
+  "budget_cny": 184000,
+  "duration_days": 1,
+  "location_pref": "目的地婚礼(异地)",
+  "venue_options": [
+    {
+      "name": "花园会所",
+      "capacity": 159,
+      "rental_cny": 22000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 155,
+      "rental_cny": 35000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "个性化主题",
+    "预算内完成",
+    "含仪式/婚宴/摄影/流程"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "婚庆团队",
+    "新人",
+    "双方家庭"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 964.2,
+    "budget_jitter": 1.27
+  },
+  "instance_id": "act_0539"
+}

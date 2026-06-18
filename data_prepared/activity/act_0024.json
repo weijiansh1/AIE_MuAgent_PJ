@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0024",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 950,
+  "budget_cny": 1119000,
+  "duration_days": 2,
+  "location_pref": "企业自有场地",
+  "venue_options": [
+    {
+      "name": "户外广场",
+      "capacity": 958,
+      "rental_cny": 142000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 1048,
+      "rental_cny": 379000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "保密要求(如有)",
+    "容纳全部员工",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "演出团队",
+    "行政/HR"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1069.8,
+    "budget_jitter": 1.101
+  },
+  "instance_id": "act_0024"
+}

@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0308",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 140,
+  "budget_cny": 100000,
+  "duration_days": 1,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 175,
+      "rental_cny": 33000,
+      "feature": "需改造"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 157,
+      "rental_cny": 50000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 152,
+      "rental_cny": 41000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "餐饮安排",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "部门负责人",
+    "行政"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 866.2,
+    "budget_jitter": 0.826
+  },
+  "instance_id": "act_0308"
+}

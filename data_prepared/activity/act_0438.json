@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0438",
+  "event_type": "学术会议",
+  "client": "医学中心",
+  "scale_people": 180,
+  "budget_cny": 301000,
+  "duration_days": 3,
+  "location_pref": "一线城市，交通便利",
+  "venue_options": [
+    {
+      "name": "学术交流中心",
+      "capacity": 218,
+      "rental_cny": 79000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "会展中心",
+      "capacity": 248,
+      "rental_cny": 95000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 231,
+      "rental_cny": 81000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "特邀讲者差旅",
+    "论文评审流程",
+    "同声传译(国际会议)",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "参会者",
+    "组委会",
+    "学生志愿者",
+    "讲者"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1754.6,
+    "budget_jitter": 0.954
+  },
+  "instance_id": "act_0438"
+}

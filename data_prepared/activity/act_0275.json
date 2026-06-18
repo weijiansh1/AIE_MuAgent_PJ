@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0275",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 23,
+  "budget_cny": 62000,
+  "duration_days": 2,
+  "location_pref": "城市内团建基地",
+  "venue_options": [
+    {
+      "name": "城市团建基地",
+      "capacity": 26,
+      "rental_cny": 6000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 24,
+      "rental_cny": 5000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "餐饮安排",
+    "破冰/协作/休闲平衡",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "部门负责人",
+    "员工",
+    "行政"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2764.3,
+    "budget_jitter": 0.979
+  },
+  "instance_id": "act_0275"
+}

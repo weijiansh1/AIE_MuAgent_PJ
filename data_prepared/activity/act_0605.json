@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0605",
+  "event_type": "行业展会",
+  "client": "会展公司",
+  "scale_people": 1700,
+  "budget_cny": 778000,
+  "duration_days": 5,
+  "location_pref": "产业集聚城市",
+  "venue_options": [
+    {
+      "name": "国际展览中心",
+      "capacity": 3068,
+      "rental_cny": 645000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "会议中心展厅",
+      "capacity": 3148,
+      "rental_cny": 411000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "临时展棚区",
+      "capacity": 2864,
+      "rental_cny": 693000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "安保/人流管控",
+    "参展商管理",
+    "含展位/论坛/对接"
+  ],
+  "stakeholders": [
+    "场馆",
+    "主办方",
+    "安保",
+    "参展商"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 458.1,
+    "budget_jitter": 0.999
+  },
+  "instance_id": "act_0605"
+}

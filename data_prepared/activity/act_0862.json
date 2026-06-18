@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0862",
+  "event_type": "行业论坛",
+  "client": "智库",
+  "scale_people": 240,
+  "budget_cny": 356000,
+  "duration_days": 2,
+  "location_pref": "智库/商学院自有场地",
+  "venue_options": [
+    {
+      "name": "商务会所",
+      "capacity": 333,
+      "rental_cny": 41000,
+      "feature": "需改造"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 247,
+      "rental_cny": 62000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "VIP接待",
+    "白皮书/成果发布",
+    "媒体管控"
+  ],
+  "stakeholders": [
+    "主办方",
+    "赞助商",
+    "政商嘉宾",
+    "媒体"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1539.4,
+    "budget_jitter": 0.963
+  },
+  "instance_id": "act_0862"
+}

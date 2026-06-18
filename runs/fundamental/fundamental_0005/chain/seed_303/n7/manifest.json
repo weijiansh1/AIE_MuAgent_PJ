@@ -1,0 +1,21 @@
+{
+  "run_id": "fundamental_0005__chain__N7__seed_303",
+  "task": "fundamental",
+  "instance_id": "fundamental_0005",
+  "topology": "chain",
+  "seed": 303,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#chain"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 12,
+  "generated_at": "2026-06-16T17:46:30.154492+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": null
+}

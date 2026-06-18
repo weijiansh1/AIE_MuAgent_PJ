@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0536",
+  "event_type": "婚礼",
+  "client": "二婚家庭",
+  "scale_people": 220,
+  "budget_cny": 409000,
+  "duration_days": 1,
+  "location_pref": "花园/庄园型场地",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 238,
+      "rental_cny": 69000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "艺术空间",
+      "capacity": 299,
+      "rental_cny": 76000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 300,
+      "rental_cny": 57000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "雨天预案(户外)",
+    "个性化主题",
+    "含仪式/婚宴/摄影/流程",
+    "双方家庭协调"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "酒店",
+    "双方家庭"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2062.3,
+    "budget_jitter": 0.901
+  },
+  "instance_id": "act_0536"
+}

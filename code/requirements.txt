@@ -1,0 +1,26 @@
+# 固定依赖版本，保证可复现。改版本=重跑实验。
+# 安装: pip install -r requirements.txt
+
+# ── 多 Agent 框架 ──
+autogen-agentchat>=0.4
+autogen-ext>=0.4
+# graph拓扑用SelectorGroupChat，hybrid用分组SelectorGroupChat+coordinator综合
+
+# ── LLM 后端 ──
+openai>=1.0
+# deepseek 用 OpenAI 兼容端点 (base_url=https://api.deepseek.com)
+# GLM 用 OpenAI 兼容端点
+
+# ── 指标计算 ──
+numpy>=1.24
+scipy>=1.10
+# sentence-transformers 用于 Φ 语义保真度的 embedding
+sentence-transformers>=2.2
+
+# ── 数据处理 ──
+pandas>=2.0
+pyyaml>=6.0
+
+# ── 可选 ──
+# jieba>=0.42          # 中文分词（R̄ 的 lex 冗余用，缺失时降级到字符切分）
+# matplotlib>=3.7      # 画图

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0211",
+  "event_type": "新品发布会",
+  "client": "美妆品牌",
+  "scale_people": 290,
+  "budget_cny": 680000,
+  "duration_days": 1,
+  "location_pref": "品牌总部所在城市",
+  "venue_options": [
+    {
+      "name": "品牌旗舰店",
+      "capacity": 413,
+      "rental_cny": 85000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 393,
+      "rental_cny": 57000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "线上直播并发",
+    "保密期前不泄露",
+    "需媒体区/体验区/直播",
+    "含KOL邀约"
+  ],
+  "stakeholders": [
+    "直播平台",
+    "市场部",
+    "KOL"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1816.9,
+    "budget_jitter": 1.29
+  },
+  "instance_id": "act_0211"
+}

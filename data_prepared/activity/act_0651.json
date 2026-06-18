@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0651",
+  "event_type": "行业展会",
+  "client": "产业集群联盟",
+  "scale_people": 1700,
+  "budget_cny": 1360000,
+  "duration_days": 4,
+  "location_pref": "一线/新一线城市",
+  "venue_options": [
+    {
+      "name": "会议中心展厅",
+      "capacity": 2948,
+      "rental_cny": 903000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "国际展览中心",
+      "capacity": 3106,
+      "rental_cny": 291000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "物流布撤展",
+    "参展商管理",
+    "安保/人流管控"
+  ],
+  "stakeholders": [
+    "场馆",
+    "安保",
+    "观众",
+    "参展商",
+    "主办方"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 959.0,
+    "budget_jitter": 0.834
+  },
+  "instance_id": "act_0651"
+}

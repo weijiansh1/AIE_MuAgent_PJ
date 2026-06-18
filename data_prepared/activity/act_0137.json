@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0137",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 100,
+  "budget_cny": 146000,
+  "duration_days": 2,
+  "location_pref": "企业自有场地",
+  "venue_options": [
+    {
+      "name": "酒店宴会厅",
+      "capacity": 133,
+      "rental_cny": 15000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 128,
+      "rental_cny": 29000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "总预算内完成",
+    "保密要求(如有)",
+    "含餐饮/节目/颁奖/抽奖"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "演出团队",
+    "外部供应商"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1171.6,
+    "budget_jitter": 1.244
+  },
+  "instance_id": "act_0137"
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0829",
+  "event_type": "行业论坛",
+  "client": "媒体集团",
+  "scale_people": 89,
+  "budget_cny": 140000,
+  "duration_days": 2,
+  "location_pref": "地标性会议场所",
+  "venue_options": [
+    {
+      "name": "会议中心",
+      "capacity": 119,
+      "rental_cny": 24000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "智库自有场地",
+      "capacity": 114,
+      "rental_cny": 35000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "VIP接待",
+    "媒体管控"
+  ],
+  "stakeholders": [
+    "政商嘉宾",
+    "主办方",
+    "赞助商",
+    "媒体"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1843.0,
+    "budget_jitter": 0.855
+  },
+  "instance_id": "act_0829"
+}

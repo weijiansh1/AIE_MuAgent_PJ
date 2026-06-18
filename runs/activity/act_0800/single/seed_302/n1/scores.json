@@ -1,0 +1,33 @@
+{
+  "task": "activity",
+  "instance_id": "act_0800",
+  "topology": "single",
+  "seed": "302",
+  "phi_recv": null,
+  "phi_sys": null,
+  "redundancy_gain": null,
+  "redundancy_rbar": null,
+  "turn_balance_B": null,
+  "fact_consistency_psi": null,
+  "dim_coverage_omega": null,
+  "closure_lambda": null,
+  "topology_specific": {},
+  "comm_score": null,
+  "comm_score_status": "single_no_communication",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.517,
+      "per_dim": {
+        "completeness": 3,
+        "accuracy": 2,
+        "depth": 3,
+        "coherence": 3,
+        "actionability": 2
+      },
+      "geometric_mean": 0.51,
+      "min_score": 0.4
+    }
+  },
+  "n_rounds": null,
+  "n_agents": 1
+}

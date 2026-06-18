@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0059",
+  "event_type": "企业年会",
+  "client": "某医药企业",
+  "scale_people": 120,
+  "budget_cny": 97000,
+  "duration_days": 1,
+  "location_pref": "企业自有场地",
+  "venue_options": [
+    {
+      "name": "国际会议中心",
+      "capacity": 147,
+      "rental_cny": 50000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 167,
+      "rental_cny": 50000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 153,
+      "rental_cny": 52000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)",
+    "需应急预案"
+  ],
+  "stakeholders": [
+    "公司管理层",
+    "行政/HR",
+    "员工"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 741.1,
+    "budget_jitter": 1.094
+  },
+  "instance_id": "act_0059"
+}

@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0529",
+  "event_type": "婚礼",
+  "client": "二婚家庭",
+  "scale_people": 150,
+  "budget_cny": 277000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "精品酒店",
+      "capacity": 161,
+      "rental_cny": 52000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 167,
+      "rental_cny": 16000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "含仪式/婚宴/摄影/流程",
+    "个性化主题"
+  ],
+  "stakeholders": [
+    "新人",
+    "双方家庭",
+    "酒店"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1891.1,
+    "budget_jitter": 0.977
+  },
+  "instance_id": "act_0529"
+}

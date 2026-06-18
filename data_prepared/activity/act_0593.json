@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0593",
+  "event_type": "婚礼",
+  "client": "明星夫妇(保密)",
+  "scale_people": 160,
+  "budget_cny": 272000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "艺术空间",
+      "capacity": 203,
+      "rental_cny": 31000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 179,
+      "rental_cny": 17000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "含仪式/婚宴/摄影/流程",
+    "预算内完成",
+    "双方家庭协调"
+  ],
+  "stakeholders": [
+    "酒店",
+    "新人",
+    "双方家庭",
+    "婚庆团队",
+    "摄影团队"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1470.8,
+    "budget_jitter": 1.155
+  },
+  "instance_id": "act_0593"
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0685",
+  "event_type": "城市庆典",
+  "client": "区委区政府",
+  "scale_people": 4600,
+  "budget_cny": 972000,
+  "duration_days": 5,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "公园",
+      "capacity": 7393,
+      "rental_cny": 2399000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "文化广场",
+      "capacity": 7842,
+      "rental_cny": 2932000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "媒体报道统筹",
+    "公共安全/交通疏导",
+    "审批手续"
+  ],
+  "stakeholders": [
+    "政府",
+    "安保",
+    "市民",
+    "演出团体"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 214.1,
+    "budget_jitter": 0.987
+  },
+  "instance_id": "act_0685"
+}

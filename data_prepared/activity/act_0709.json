@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0709",
+  "event_type": "城市庆典",
+  "client": "开发区管委会",
+  "scale_people": 17100,
+  "budget_cny": 5470000,
+  "duration_days": 4,
+  "location_pref": "公园/公共空间",
+  "venue_options": [
+    {
+      "name": "公园",
+      "capacity": 40475,
+      "rental_cny": 9785000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 27560,
+      "rental_cny": 9649000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "文化广场",
+      "capacity": 23227,
+      "rental_cny": 5554000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "审批手续",
+    "媒体报道统筹",
+    "多场次统筹"
+  ],
+  "stakeholders": [
+    "市民",
+    "演出团体",
+    "安保",
+    "媒体",
+    "政府"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 344.9,
+    "budget_jitter": 0.927
+  },
+  "instance_id": "act_0709"
+}

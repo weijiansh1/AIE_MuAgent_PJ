@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0732",
+  "event_type": "城市庆典",
+  "client": "文旅局",
+  "scale_people": 4200,
+  "budget_cny": 1391000,
+  "duration_days": 3,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 9572,
+      "rental_cny": 1288000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "公园",
+      "capacity": 6552,
+      "rental_cny": 2027000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "多场次统筹",
+    "公共安全/交通疏导",
+    "审批手续"
+  ],
+  "stakeholders": [
+    "演出团体",
+    "政府",
+    "安保"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 374.6,
+    "budget_jitter": 0.884
+  },
+  "instance_id": "act_0732"
+}

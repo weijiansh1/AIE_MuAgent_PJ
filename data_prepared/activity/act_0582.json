@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0582",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 57,
+  "budget_cny": 77000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "庄园别墅",
+      "capacity": 84,
+      "rental_cny": 18000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 65,
+      "rental_cny": 10000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 77,
+      "rental_cny": 12000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "双方家庭协调",
+    "含仪式/婚宴/摄影/流程",
+    "个性化主题"
+  ],
+  "stakeholders": [
+    "婚庆团队",
+    "双方家庭",
+    "酒店",
+    "新人",
+    "摄影团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1158.7,
+    "budget_jitter": 1.167
+  },
+  "instance_id": "act_0582"
+}

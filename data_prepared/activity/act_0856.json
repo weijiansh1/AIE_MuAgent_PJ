@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0856",
+  "event_type": "行业论坛",
+  "client": "行业协会",
+  "scale_people": 120,
+  "budget_cny": 233000,
+  "duration_days": 2,
+  "location_pref": "智库/商学院自有场地",
+  "venue_options": [
+    {
+      "name": "商务会所",
+      "capacity": 138,
+      "rental_cny": 54000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "智库自有场地",
+      "capacity": 149,
+      "rental_cny": 15000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "VIP接待",
+    "媒体管控",
+    "白皮书/成果发布"
+  ],
+  "stakeholders": [
+    "主办方",
+    "媒体",
+    "赞助商",
+    "政商嘉宾"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1716.7,
+    "budget_jitter": 1.129
+  },
+  "instance_id": "act_0856"
+}

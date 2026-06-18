@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0725",
+  "event_type": "城市庆典",
+  "client": "市政部门",
+  "scale_people": 4900,
+  "budget_cny": 1752000,
+  "duration_days": 7,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 6650,
+      "rental_cny": 1230000,
+      "feature": "需改造"
+    },
+    {
+      "name": "多分会场",
+      "capacity": 7124,
+      "rental_cny": 2218000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "多场次统筹",
+    "审批手续",
+    "公共安全/交通疏导"
+  ],
+  "stakeholders": [
+    "演出团体",
+    "安保",
+    "政府"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 334.0,
+    "budget_jitter": 1.07
+  },
+  "instance_id": "act_0725"
+}

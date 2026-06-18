@@ -1,0 +1,25 @@
+{
+  "run_id": "act_0800__graph__N5__seed_303",
+  "task": "activity",
+  "instance_id": "act_0800",
+  "topology": "graph",
+  "seed": 303,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#graph"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 43,
+  "generated_at": "2026-06-17T09:21:10.747076+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": {
+    "stop_reason": "converged",
+    "n_rounds": 3,
+    "max_rounds": 6
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0028",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 190,
+  "budget_cny": 148000,
+  "duration_days": 1,
+  "location_pref": "新一线城市，性价比高",
+  "venue_options": [
+    {
+      "name": "国际会议中心",
+      "capacity": 188,
+      "rental_cny": 40000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 224,
+      "rental_cny": 20000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "演出团队",
+    "员工",
+    "外部供应商",
+    "公司管理层"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 711.0,
+    "budget_jitter": 1.096
+  },
+  "instance_id": "act_0028"
+}

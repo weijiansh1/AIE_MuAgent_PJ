@@ -1,0 +1,21 @@
+{
+  "run_id": "act_0800__chain__N9__seed_303",
+  "task": "activity",
+  "instance_id": "act_0800",
+  "topology": "chain",
+  "seed": 303,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#chain"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 14,
+  "generated_at": "2026-06-17T08:08:45.137287+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": null
+}

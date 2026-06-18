@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0364",
+  "event_type": "团队建设",
+  "client": "制造企业某车间",
+  "scale_people": 96,
+  "budget_cny": 276000,
+  "duration_days": 2,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "海边民宿群",
+      "capacity": 103,
+      "rental_cny": 11000,
+      "feature": "需改造"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 124,
+      "rental_cny": 15000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 107,
+      "rental_cny": 10000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "餐饮安排",
+    "预算内完成",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "行政",
+    "部门负责人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2727.1,
+    "budget_jitter": 1.055
+  },
+  "instance_id": "act_0364"
+}

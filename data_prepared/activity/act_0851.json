@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0851",
+  "event_type": "行业论坛",
+  "client": "行业协会",
+  "scale_people": 84,
+  "budget_cny": 124000,
+  "duration_days": 2,
+  "location_pref": "地标性会议场所",
+  "venue_options": [
+    {
+      "name": "智库自有场地",
+      "capacity": 116,
+      "rental_cny": 21000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "商务会所",
+      "capacity": 112,
+      "rental_cny": 40000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 86,
+      "rental_cny": 15000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "媒体管控",
+    "白皮书/成果发布",
+    "闭门圆桌(如需)"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "主办方",
+    "媒体"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1149.0,
+    "budget_jitter": 1.289
+  },
+  "instance_id": "act_0851"
+}

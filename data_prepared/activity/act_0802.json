@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0802",
+  "event_type": "电竞赛事",
+  "client": "电竞联盟",
+  "scale_people": 400,
+  "budget_cny": 273000,
+  "duration_days": 1,
+  "location_pref": "综合体育馆",
+  "venue_options": [
+    {
+      "name": "展览中心",
+      "capacity": 507,
+      "rental_cny": 109000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "电竞馆",
+      "capacity": 615,
+      "rental_cny": 51000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "演艺中心",
+      "capacity": 531,
+      "rental_cny": 157000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "线上直播并发",
+    "选手/解说/裁判管理",
+    "转播设备",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "选手",
+    "线下观众",
+    "线上观众"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 792.3,
+    "budget_jitter": 0.86
+  },
+  "instance_id": "act_0802"
+}

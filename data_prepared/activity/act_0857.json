@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0857",
+  "event_type": "行业论坛",
+  "client": "商学院",
+  "scale_people": 180,
+  "budget_cny": 584000,
+  "duration_days": 1,
+  "location_pref": "商务中心",
+  "venue_options": [
+    {
+      "name": "会议中心",
+      "capacity": 226,
+      "rental_cny": 77000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "五星级酒店",
+      "capacity": 183,
+      "rental_cny": 15000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "VIP接待",
+    "媒体管控",
+    "闭门圆桌(如需)"
+  ],
+  "stakeholders": [
+    "媒体",
+    "主办方",
+    "赞助商"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2857.5,
+    "budget_jitter": 1.135
+  },
+  "instance_id": "act_0857"
+}

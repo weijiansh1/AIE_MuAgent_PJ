@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0111",
+  "event_type": "企业年会",
+  "client": "某互联网公司",
+  "scale_people": 1200,
+  "budget_cny": 2100000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，交通便利",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 1461,
+      "rental_cny": 228000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 1772,
+      "rental_cny": 693000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "户外广场",
+      "capacity": 1592,
+      "rental_cny": 175000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "含餐饮/节目/颁奖/抽奖",
+    "需应急预案",
+    "保密要求(如有)",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "公司管理层",
+    "员工",
+    "行政/HR",
+    "外部供应商",
+    "演出团队"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1377.2,
+    "budget_jitter": 1.271
+  },
+  "instance_id": "act_0111"
+}

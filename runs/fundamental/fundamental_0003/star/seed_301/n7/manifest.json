@@ -1,0 +1,21 @@
+{
+  "run_id": "fundamental_0003__star__N7__seed_301",
+  "task": "fundamental",
+  "instance_id": "fundamental_0003",
+  "topology": "star",
+  "seed": 301,
+  "stage": "full",
+  "config_refs": {
+    "models": "config/models.json",
+    "topology": "config/topologies.yaml#star"
+  },
+  "code_git_hash": "",
+  "data_source": "",
+  "agent_model": "deepseek-v4-flash",
+  "agent_temperature": 0.3,
+  "autogen_version": "",
+  "n_messages": 13,
+  "generated_at": "2026-06-16T16:19:56.762123+00:00",
+  "prompt_template_versions": {},
+  "graph_termination": null
+}

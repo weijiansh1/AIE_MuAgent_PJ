@@ -1,0 +1,60 @@
+{
+  "_comment": "所有指标阈值固化在此。改阈值=重算所有指标（不重跑实验，只重跑analyze.py）。配置间相对排序应稳定（元评估验证）。",
+  "axis1_fidelity": {
+    "_comment": "Φ语义保真度：clause级embedding软匹配",
+    "tau_high": 0.75,
+    "tau_low": 0.45,
+    "_retain_formula": "retain = clip((cos - tau_low)/(tau_high - tau_low), 0, 1)",
+    "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "clause_min_len": 5,
+    "clause_split_regex": "[。\\n；;！!？?]"
+  },
+  "axis2a_redundancy": {
+    "_comment": "R̄冗余率",
+    "alpha": 0.4,
+    "beta": 0.6,
+    "ngram_n": 4,
+    "tau_sem": 0.75
+  },
+  "axis2b_consistency": {
+    "_comment": "Ψ事实一致性（硬门槛）",
+    "tau_psi": null,
+    "_tau_psi_note": "由基线运行的25分位数定，首次跑完后回填此值",
+    "min_agents_share": 2
+  },
+  "axis2b_coverage": {
+    "_comment": "Ω维度覆盖",
+    "M_cover_threshold": 2,
+    "_M_note": "维度被覆盖⟺count≥M条消息"
+  },
+  "axis2b_closure": {
+    "_comment": "Λ逻辑闭环",
+    "sim_threshold": 0.45,
+    "open_markers": ["？", "?", "需要关注", "值得研究", "风险在于", "有待", "尚不清楚", "能否", "是否"]
+  },
+  "comm_score": {
+    "_comment": "主评分聚合（几何平均，短板效应）",
+    "w_recv": 0.35,
+    "w_sys": 0.35,
+    "w_cov": 0.30,
+    "_formula": "CommScore = Φ_recv^w_recv · Φ_sys^w_sys · Ω^w_cov"
+  },
+  "meta_eval": {
+    "_comment": "元评估判据",
+    "probe_stability_spearman_min": 0.8,
+    "m_y_correlation_min": 0.5
+  },
+  "graph_convergence": {
+    "_comment": "Graph/Hybrid推理区的自适应停止参数。自适应为主，max_rounds兜底防爆跑。",
+    "mode": "adaptive",
+    "convergence_criterion": "连续W轮，新消息与前文语义冗余 > threshold → 判收敛",
+    "W_consecutive": 3,
+    "redundancy_threshold": 0.85,
+    "max_rounds": 20,
+    "_max_rationale": "兜底硬上限。正常收敛(5-12轮)碰不到，只兜失控情况。超过标记truncated=True。",
+    "min_rounds": 4,
+    "_min_rationale": "最少4轮，避免过早停止，保证有实质辩论。",
+    "covariate_in_analysis": "n_rounds",
+    "_covariate_note": "中介分析时轮数作协变量：Y=β0+β1·topology+β2·n_rounds+β3·M+ε，剥除轮数影响看拓扑效应。"
+  }
+}

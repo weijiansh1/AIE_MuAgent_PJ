@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0077",
+  "event_type": "企业年会",
+  "client": "某科技公司",
+  "scale_people": 820,
+  "budget_cny": 1337000,
+  "duration_days": 1,
+  "location_pref": "企业自有场地",
+  "venue_options": [
+    {
+      "name": "企业自有礼堂",
+      "capacity": 996,
+      "rental_cny": 248000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 776,
+      "rental_cny": 202000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "保密要求(如有)",
+    "容纳全部员工",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "演出团队",
+    "外部供应商",
+    "公司管理层",
+    "行政/HR"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1412.8,
+    "budget_jitter": 1.154
+  },
+  "instance_id": "act_0077"
+}

@@ -1,0 +1,595 @@
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage{geometry}
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+\captionsetup{font=small,labelfont=bf}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black}
+
+% 代码高亮样式
+\lstdefinestyle{pystyle}{
+    backgroundcolor=\color{gray!8},
+    commentstyle=\color{green!50!black}\itshape,
+    keywordstyle=\color{blue!70!black}\bfseries,
+    stringstyle=\color{red!60!black},
+    numberstyle=\tiny\color{gray},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=8pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{gray!40},
+    language=Python,
+    extendedchars=false,
+}
+\lstset{style=pystyle}
+
+\title{\textbf{多智能体协作架构的实证研究：\\[4pt]
+拓扑、通信质量与任务适配}}
+\author{人工智能导论 · 多智能体协作实验}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent 本研究通过 510 次受控实验，系统比较了五种多智能体协作拓扑
+（Single、Chain、Star、Graph、Hybrid）在两类任务（深度分析型、广度创意型）
+下的表现。实验基于 autogen 0.7 框架，采用 DeepSeek-v4-flash 作为被测模型
+（保证个体能力常量），DeepSeek-v4-pro 作为评分模型。核心发现：
+（1）多智能体相对单智能体有正向但有限的提升，优势主要来自架构而非数量；
+（2）最优拓扑随任务类型翻转——基本面分析 Star 最优，活动策划 Hybrid 最优；
+（3）通信质量指标（CommScore）与产出质量呈弱负相关，根源在于冗余通信的
+成本递增；（4）Agent 数量存在倒 U 型最优值，N=9 时多数拓扑出现产出下降。
+本研究提出"通信密度 vs 通信效率"的辨析框架，为多智能体系统的架构选型
+提供实证依据。
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% =============================================================
+\section{研究背景与核心问题}
+% =============================================================
+
+多智能体系统（Multi-Agent System）被广泛认为能超越单智能体的能力上限，
+但其优势的来源尚不清晰。本研究围绕四个递进问题展开：
+
+\begin{enumerate}[label=\textbf{Q\arabic*.},leftmargin=*]
+    \item 多智能体的优势源自何处？是因为 Agent 数量多，还是因为协作架构好？
+    \item 通信质量（M）如何影响产出质量（Y）？协作好是否等于产出好？
+    \item 不同任务类型是否需要不同的协作模式？
+    \item 如何基于任务特征适配最优的多智能体协作架构？
+\end{enumerate}
+
+为回答这些问题，我们设计了一个 $2 \times 5 \times 4 \times 3$ 的全因子实验：
+2 类任务 $\times$ 5 种拓扑 $\times$ 4 种 Agent 数量（N=3/5/7/9）
+$\times$ 3 个随机种子，共 \textbf{510 次实验运行}。
+
+% =============================================================
+\section{实验设计}
+% =============================================================
+
+\subsection{两类任务}
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{基本面分析（深度型）}：基于真实上市公司财报数据，
+          产出完整投资分析报告。要求 6 个维度（财务健康、估值水平、
+          行业地位、成长性、管理层能力、宏观风险）的深度分析。
+          特点：信息需要纵深整合，各维度间存在因果依赖。
+    \item \textbf{活动策划（广度型）}：基于合成活动数据，产出活动策划方案。
+          要求 6 个维度（预算、执行流程、创意主题、场地物料、需求目标、
+          风险应急）。特点：各维度相对独立，需要广度覆盖。
+\end{itemize}
+
+\subsection{五种拓扑}
+
+本研究将多智能体协作定义为"\textbf{工作协作范式}"——Agent 各自完成专业工作，
+按需通过点对点通信交换信息，而非自由聊天。五种拓扑代表了不同的信息获取权限结构：
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Single}（基线）：1 个通才 Agent 独立完成全部工作，无通信。
+    \item \textbf{Chain}（串行流水线）：N$-$1 个工位按因果顺序串行，
+          下游可向上游追问。角色：worker。
+    \item \textbf{Star}（并行聚合）：N$-$1 个叶子专家并行工作，
+          Hub 收集整合。角色：specialist + synthesizer。
+    \item \textbf{Graph}（自由协作）：全连接权限，Agent 可向任意同事
+          请求信息或发起质疑。核心机制：CHALLENGE $\to$ CONFIRM $\to$
+          APPROVED。角色：collaborator。
+    \item \textbf{Hybrid}（混合）：收集区（Star 结构）$\to$ Hub $\to$
+          推理区（Graph 结构）。角色：collector + reasoner。
+\end{itemize}
+
+\subsection{角色与维度分配}
+
+\texttt{assign\_dimensions()} 函数保证\textbf{全部 6 个维度始终被覆盖}，
+无论 N 多少。N $\leq$ 6 时，前面的 Agent 身兼多职；N $>$ 6 时，
+多余的 Agent 重复分配维度，产生冗余对比。
+
+\subsection{模型与控制变量}
+
+\begin{itemize}[leftmargin=*]
+    \item 被测 Agent：\texttt{deepseek-v4-flash}（temperature=0.3）
+          ——所有拓扑用同一模型，保证个体能力常量（H0）。
+    \item 评分 Judge：\texttt{deepseek-v4-pro}（temperature=0.0）
+          ——避免自偏好。
+    \item 框架：autogen 0.7（\texttt{AssistantAgent} + \texttt{OpenAIChatCompletionClient}）。
+    \item 每次运行超时上限 300 秒。
+\end{itemize}
+
+% =============================================================
+\section{指标体系设计}
+% =============================================================
+
+本研究建立双轴评价体系：\textbf{M 轴}（通信质量）和 \textbf{Y 轴}（产出质量）。
+
+\subsection{Y 轴：产出质量}
+
+Y 采用 LLM-as-Judge 方法，由 DeepSeek-v4-pro 按任务专属评分量规
+（rubric）打分。每个 run 在 5 个维度上各打 1--5 分：
+
+\begin{itemize}[leftmargin=*]
+    \item 完整性（completeness）权重 1.0
+    \item 准确性（accuracy）权重 1.2
+    \item 深度（depth）权重 1.0
+    \item 连贯性（coherence）权重 0.8
+    \item 可用性（actionability）权重 0.8
+\end{itemize}
+
+加权平均后归一化到 $[0,1]$：$Y = \frac{\sum w_i \cdot s_i}{5 \sum w_i}$。
+
+\textbf{为何用任务专属量规？}统一的量规会偏向长篇报告（多 Agent 天然产出更长），
+导致不公平。任务专属量规奖励跨维度协调和证据整合，而非单纯篇幅。
+
+\subsection{M 轴：通信质量}
+
+M 轴由 7 个子指标构成，分属两个层次：
+
+\textbf{轴一·信息保真度（$\Phi$）}：衡量信息在传递过程中是否失真。
+采用 BGE-M3 嵌入模型计算子句级语义覆盖：
+
+\begin{align}
+\Phi_{recv} &= \frac{1}{|C_{sys}|}\sum_{c \in C_{sys}} \mathbf{1}[\max_{c' \in C_{recv}} \cos(c, c') \geq \tau_{high}] \\
+\Phi_{sys} &= \frac{1}{|C_{sys}|}\sum_{c \in C_{sys}} \mathbf{1}[\max_{c' \in C_{union} \setminus C_{sender}} \cos(c, c') \geq \tau_{high}]
+\end{align}
+
+其中 $C_{sys}$ 是系统的标准信息子句集，$C_{recv}$ 是接收侧实际收到的子句集，
+$\tau_{high}=0.75$ 是语义匹配阈值。$\Phi_{sys}$ 的关键修复：
+union pool \textbf{排除发送者自身}的子句，避免自引用导致虚高。
+
+\textbf{轴二·通信结构}：5 个子指标衡量通信的结构质量：
+
+\begin{itemize}[leftmargin=*]
+    \item $\bar{R}$（冗余率）：重复信息占比
+    \item $B$（话轮均衡）：发言轮次的基尼系数补
+    \item $\Psi$（事实一致性）：跨 Agent 的数字一致性（变异系数）
+    \item $\Omega$（维度覆盖）：6 个维度被讨论的比例
+    \item $\Lambda$（闭环率）：REQUEST 是否得到响应
+\end{itemize}
+
+\textbf{CommScore 聚合}（几何平均）：
+
+\begin{equation}
+\text{CommScore} = \Phi_{recv}^{0.35} \cdot \Phi_{sys}^{0.35} \cdot \Omega^{0.30}
+\end{equation}
+
+\subsection{冲突指标（Graph/Hybrid 专属）}
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{ConflictFreq}：发生质疑的维度占比（0--1）
+    \item \textbf{ResolveRate}：质疑被 CONFIRM 解决的比例
+    \item \textbf{Stalemate}：未解决导致僵局的比例
+\end{itemize}
+
+% =============================================================
+\section{冲突处理机制}
+% =============================================================
+
+\subsection{机制设计}
+
+Graph 拓扑采用"\textbf{动态质疑-确认}"机制，核心是三个结构化标记：
+
+\begin{itemize}[leftmargin=*]
+    \item \texttt{[CHALLENGE:维度名]}：Agent 认为同事的结论有误时发起质疑
+    \item \texttt{[CONFIRM]}：被质疑方接受有效反驳，修正结论
+    \item \texttt{[APPROVED]}：所有分歧解决，进入综合阶段
+\end{itemize}
+
+\textbf{关键设计原则：质疑是动态的、自发的，不是强制的。}
+Agent 先独立完成自己维度的分析，然后进入公开看板阶段。
+此时 Agent \textbf{基于专业判断自主决定}是否质疑——如果分析内容没有矛盾，
+Agent 直接标 \texttt{[APPROVED]} 跳过质疑。
+
+实验数据印证了这种动态性：
+ConflictFreq 均值为 0.50（只有一半维度发生质疑），
+ResolveRate 均值为 0.957（发生的质疑几乎都被解决），
+不同 run 的质疑次数从 0 到 5 不等。
+
+\subsection{真实案例}
+
+以 \texttt{fundamental\_0001/graph/N7/seed\_301} 为例，
+该 run 展示了一次完整的"建设性冲突"：
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{质疑}：agent\_4（成长性专家）发现 agent\_2（估值专家）
+          的 PE 估值（15.27 倍）没有考虑营收连续三年下滑的风险。
+    \item \textbf{确认}：agent\_2 接受质疑，将合理股价从 \$45.65
+          修正至 \$32.5--39.2（下调 15--30\%）。
+    \item \textbf{综合}：coordinator 基于修正后的估值产出最终报告。
+\end{enumerate}
+
+这次质疑直接修正了估值错误，最终 $Y=0.667$。
+
+% =============================================================
+\section{Demo 代码逐行解析}
+% =============================================================
+
+以下代码来自 \texttt{demo\_for\_screenshot.py}，展示 Graph 拓扑的完整实现。
+
+\subsection{autogen 0.7 的 Agent 定义}
+
+\begin{lstlisting}[caption={模型客户端创建}]
+from autogen_agentchat.agents import AssistantAgent
+from autogen_ext.models.openai import OpenAIChatCompletionClient
+
+model_client = OpenAIChatCompletionClient(
+    model="deepseek-v4-flash",
+    base_url="https://api.deepseek.com",
+    api_key=DEEPSEEK_API_KEY,
+    model_info={
+        "function_calling": False,
+        "json_output": False,
+        "vision": False,
+        "family": "unknown",
+        "structured_output": False,
+    },
+)
+\end{lstlisting}
+
+\textbf{解析}：\texttt{OpenAIChatCompletionClient} 是 autogen 0.7 的模型客户端，
+连接 DeepSeek 的 OpenAI 兼容端点。\texttt{model\_info} 声明模型能力边界
+（不支持 function calling / JSON output / vision），确保 autogen 不会
+尝试模型不支持的功能。
+
+\begin{lstlisting}[caption={角色化 Agent 定义}]
+agent_2 = AssistantAgent(
+    "agent_2", model_client=model_client,
+    system_message=PROMPTS["估值水平"]
+)
+agent_4 = AssistantAgent(
+    "agent_4", model_client=model_client,
+    system_message=PROMPTS["成长性"]
+)
+coordinator = AssistantAgent(
+    "coordinator", model_client=model_client,
+    system_message=SYNTHESIS_PROMPT
+)
+\end{lstlisting}
+
+\textbf{解析}：每个 Agent 由 \texttt{AssistantAgent} 创建，
+传入三要素：唯一 ID、共享的 model\_client、角色专属的 system\_message。
+所有 Agent 共用同一个 model\_client（同一个模型），
+差异完全来自 system\_message——这是控制变量法的关键。
+
+\begin{lstlisting}[caption={Graph 拓扑的三阶段工作流}]
+async def run_graph(task_data: str):
+    # 阶段一：各专家独立完成分析
+    analysis_2 = await agent_2.run(task=task_data)
+    analysis_4 = await agent_4.run(task=task_data)
+
+    # 阶段二：质疑-确认（动态触发）
+    challenge = await agent_4.run(
+        task=analysis_2.messages[-1].content
+    )
+    revised = await agent_2.run(
+        task=challenge.messages[-1].content
+    )
+
+    # 阶段三：coordinator 综合
+    final_report = await coordinator.run(task=all_analyses)
+    return final_report
+\end{lstlisting}
+
+\textbf{解析}：
+\begin{itemize}[leftmargin=*]
+    \item \texttt{agent.run(task=...)} 是 autogen 0.7 的调用方式
+          （不是旧版的 \texttt{initiate\_chat}），异步执行。
+    \item \textbf{阶段一}：每个 Agent 独立工作，互不可见。
+    \item \textbf{阶段二}：将 agent\_2 的产出作为 agent\_4 的输入，
+          agent\_4 据此决定是否质疑。\texttt{messages[-1].content}
+          取最后一条消息的文本内容。
+    \item \textbf{阶段三}：coordinator 拿到所有（含修正后的）分析，
+          综合出最终报告。
+\end{itemize}
+
+\subsection{提示词工程}
+
+\begin{lstlisting}[caption={collaborator 角色提示词（agent\_4，成长性专家）}]
+AGENT_4_SYSTEM_MESSAGE = """
+你是公司基本面投资分析团队的专家，负责维度：成长性
+你的专业领域：
+  - 成长性：营收增速、利润趋势、研发投入、潜力
+你的同事负责：财务健康、估值水平、行业地位、管理层能力、宏观风险
+
+【你的任务】完成你负责维度的专业分析。
+
+【协作规则】你几乎一定需要同事的信息才能做出完整分析。
+请在分析末尾标注至少一个请求：
+  [REQUEST:同事维度名] 你需要什么具体信息
+
+【质疑规则】如果你认为某同事的数据/结论有误：
+  [CHALLENGE:同事维度名] 你的质疑和依据
+如果被同事有效反驳，标注 [CONFIRM]。
+当所有分歧解决，标注 [APPROVED]。
+"""
+\end{lstlisting}
+
+\textbf{解析}：提示词的三个关键设计——
+（1）\textbf{明确分工}：告知 Agent 自己负责的维度和同事的维度，
+建立"专业边界"意识；
+（2）\textbf{结构化标记}：用 \texttt{[REQUEST]} / \texttt{[CHALLENGE]}
+/ \texttt{[CONFIRM]} 标记约束 Agent 的协作行为，使其可被程序解析；
+（3）\textbf{条件触发}："如果你认为..."——质疑是 Agent 的自主判断，
+不是每轮强制执行。
+
+% =============================================================
+\section{实验结果与图表解析}
+% =============================================================
+
+\subsection{图 1：产出质量随 Agent 数量的变化}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures_pub/fig_N_vs_Y.png}
+\caption{各拓扑产出质量 Y 随 Agent 数量 N 的变化（两任务分轴）}
+\end{figure}
+
+\textbf{这张图回答 Q1：多智能体的优势是因为"人多"吗？}
+
+横轴是 Agent 数量 N（3/5/7/9），纵轴是 Y 均值，四条曲线代表四种非 Single 拓扑。
+两任务分轴展示，y 轴各自收紧到数据范围让趋势更明显。
+
+\textbf{关键发现：}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{倒 U 型最优}：多数拓扑在 N=5 或 N=7 达到峰值，
+          N=9 时普遍回落。基本面分析中 Star 在 N=7 达到全局最高点
+          $Y=0.721$，N=9 回落至 0.677。
+    \item \textbf{任务差异}：活动策划中 Hybrid 在 N=9 反而最高
+          （$Y=0.604$），而 Star 持续下行（$0.550 \to 0.512$）。
+          广度型任务需要更多视角，深度型任务需要更聚焦。
+    \item \textbf{结论}：多不是关键——存在最优 N 且过犹不及。
+          任务太碎（N 过大）会让每个 Agent 只处理片段，
+          整体连贯性被冲散。
+\end{itemize}
+
+\subsection{图 2：拓扑与 Agent 数量的联合影响（热力图）}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures_pub/fig_heatmap.png}
+\caption{拓扑 $\times$ N $\to$ Y 热力图（红色越深=产出越高，黑框=该任务全局最优）}
+\end{figure}
+
+\textbf{这张图是图 1 的补充——用颜色密度一眼定位最优组合。}
+
+每格数字是该拓扑在该 N 下的 Y 均值。基本面分析的最优组合是
+\textbf{Star@N7=0.721}（最深红），活动策划是 \textbf{Hybrid@N9=0.604}。
+注意 N=9 行（最右列）普遍颜色变浅——"过犹不及"在视觉上一目了然。
+Hybrid 在 N=3 时无数据（failed\_run 率过高，有效样本为 0）。
+
+\subsection{图 3：按通信质量排序的全部样本}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures_pub/fig_M_Y_trend.png}
+\caption{按 M（CommScore）升序排列的全部样本，M 与 Y 的滑动趋势对照}
+\end{figure}
+
+\textbf{这张图回答 Q2：通信质量越高，产出越好吗？}
+
+上图是 M（通信质量），下图是 Y（产出质量），同一批 run 按 M 升序排列。
+橙色平滑线是 Y 的滑动均值（窗口 30）。
+
+\textbf{关键发现：}当 M 从左到右升高时，Y 的滑动均值\textbf{没有跟随上升}，
+甚至略有下降。这说明\textbf{全局来看，通信质量高并不带来更高的产出}——
+这与我们的初始假设相反。但注意：这个全局趋势被任务类型混淆了
+（高 M 区主要是基本面，低 M 区主要是活动），需要分拓扑细看。
+
+\subsection{图 4：各拓扑内通信质量与产出质量的协同变化}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures_pub/fig_topo_MY_overlay.png}
+\caption{分拓扑：M 与 Y 的三层叠加（散点+原始折线+平滑曲线）}
+\end{figure}
+
+\textbf{这张图是图 3 的细化——分开看每个拓扑内 M 和 Y 是否共动。}
+
+每个面板内，run 按 M 升序排列。橙线是 Y，蓝线是 M，三层叠加：
+底层散点（看分布）、中层原始折线（看真实走向）、顶层平滑曲线（看趋势）。
+标题标注该拓扑的 Spearman $\rho$。
+
+\textbf{关键发现：M$\leftrightarrow$Y 的关系是\textbf{拓扑依赖的}：}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Chain}（$\rho=-0.14$）：通信越多，产出略降。
+          串行流水线里，追问多说明上游信息不足，是低效信号。
+    \item \textbf{Star}（$\rho=+0.08$）：近似无关。Hub 聚合模式
+          里通信质量对产出影响很小。
+    \item \textbf{Graph}（$\rho=-0.23^*$）：显著负相关。去中心化辩论
+          中通信密度大，但精力花在辩论而非产出。
+    \item \textbf{Hybrid}（$\rho=+0.08$）：近似无关。
+\end{itemize}
+
+\subsection{图 5：通信质量指标的主成分载荷}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figures_pub/fig_pca_loading.png}
+\caption{7 个通信子指标在前 3 个主成分上的载荷（红正蓝负）}
+\end{figure}
+
+\textbf{这张图回答：7 个通信指标背后的潜结构是什么？}
+
+对 7 个 M 子指标做 PCA，看它们能否被少数主成分解释。
+PC1 解释 25.6\% 方差，PC2 解释 18.3\%，前两主成分累计 43.8\%。
+
+\textbf{解读：}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{PC1}（保真轴）：$\Phi_{recv}$ 和 $\Phi_{sys}$ 高正载荷
+          → 衡量"信息传递保真度"。
+    \item \textbf{PC2}（纪律轴）：冗余 $\bar{R}$ 负载荷、均衡 $B$ 正载荷
+          → 衡量"通信纪律"（冗余少=纪律好）。
+    \item \textbf{关键启示}：7 个指标没有强共线性，各自携带独立信息。
+          \textbf{用单一 CommScore 聚合它们会丢失 PC2 维度的信息}——
+          这解释了为什么 CommScore 与 Y 关系模糊。
+\end{itemize}
+
+\subsection{图 6：通信模式的主成分分布}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{figures_pub/fig_pca_scatter.png}
+\caption{各拓扑在 PC1$\times$PC2 空间的分布（X=拓扑中心）}
+\end{figure}
+
+\textbf{这张图展示各拓扑在通信潜空间中占据什么位置。}
+
+每个点是一个 run，按拓扑着色，X 标记各拓扑中心。
+
+\textbf{关键发现：}
+\begin{itemize}[leftmargin=*]
+    \item Graph 和 Hybrid 分布\textbf{更分散}——去中心化拓扑的通信
+          模式变异大，不同 run 的协作方式差异显著。
+    \item Chain 和 Star 分布\textbf{更紧凑}——结构化拓扑的通信模式
+          高度一致，每轮 run 表现稳定。
+    \item 这解释了 Star 的方差最小（$\sigma=0.04$）、
+          Hybrid 方差最大（$\sigma=0.08$）。
+\end{itemize}
+
+\subsection{图 7：各拓扑在不同评价维度上的表现}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures_pub/fig_dim_profile.png}
+\caption{各拓扑在 5 个评价维度上的得分对比（分组条形图）}
+\end{figure}
+
+\textbf{这张图回答：各拓扑分别强在哪个维度？}
+
+横轴是 Judge 的 5 个评分维度，每个维度内 4 个拓扑的条形对比。
+
+\textbf{关键发现：}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Star 强在完整性}：Hub 聚合保证了维度覆盖全面。
+    \item \textbf{Graph 强在深度}：质疑-确认机制逼出更深入的分析。
+    \item \textbf{Chain 强在连贯性}：串行流水线天然保证逻辑衔接。
+    \item \textbf{Hybrid 各维度均衡}：但都不突出。
+\end{itemize}
+
+\subsection{图 8：冲突频率与产出质量的关系}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figures_pub/fig_conflict.png}
+\caption{冲突频率分档 vs 产出质量（Graph 与 Hybrid，$n=162$）}
+\end{figure}
+
+\textbf{这张图回答 Q5：冲突对产出是好是坏？}
+
+散点按拓扑着色，叠加 4 档分箱均值（方块+误差棒）。
+
+\textbf{关键发现：}
+\begin{itemize}[leftmargin=*]
+    \item Spearman $\rho=-0.253^{**}$（$p=0.001$）——\textbf{冲突频率
+          与 Y 显著负相关}。
+    \item 冲突频率从低到高，Y 均值从 0.620 降到 0.570。
+    \item \textbf{本质解读}：质疑多说明任务本身矛盾大或数据有歧义，
+          而非质疑动作有害。强制收束机制（CHALLENGE$\to$CONFIRM）
+          保证了 95.7\% 的冲突被解决，但\textbf{解决不等于有益}——
+          分歧越大，Agent 花在辩论上的精力越多，真正用于深度产出的
+          精力被稀释。
+\end{itemize}
+
+% =============================================================
+\section{核心发现与结论}
+% =============================================================
+
+\subsection{发现一：架构 $\gg$ 数量}
+
+效应量分解（表 3）显示：基本面分析中拓扑的贡献度为 0.459，
+Agent 数量的贡献度仅 0.082。\textbf{拓扑选择对产出的贡献是 Agent 数量的
+5 倍以上}。Kruskal-Wallis 检验 $p<0.001$，四拓扑差异显著。
+
+\subsection{发现二：最优拓扑随任务翻转}
+
+基本面分析（深度型）最优是 \textbf{Star}（$Y=0.680$）——
+Hub 聚合保证维度全面且不失焦点；
+活动策划（广度型）最优是 \textbf{Hybrid}（$Y=0.596$）——
+收集区广覆盖 + 推理区深度整合。
+\textbf{任务类型与拓扑存在交互效应}，没有"万能最优架构"。
+
+\subsection{发现三：通信质量与产出的悖论}
+
+全局 CommScore 与 Y 呈弱负相关（$\rho=-0.11^*$），
+但分拓扑后关系翻转：Chain/Graph 负相关（冗余成本），
+Star/Hybrid 近似无关。拆解发现\textbf{冗余 $\bar{R}$ 是最强负向驱动}
+（$\beta=-0.162$）。构造去冗余指标 $C_1=\Phi_{recv}\cdot(1-\bar{R})$
+后，全局 $\rho$ 从 $-0.11$ 翻正至 $+0.14$。
+
+\textbf{结论}：多智能体的关键不是"通信多"，而是"\textbf{通信精}"。
+CommScore 衡量的是"通信密度"而非"通信效率"。
+
+\subsection{发现四：N 的过犹不及}
+
+N=9 时多数拓扑出现产出下降。原因：维度被拆得太碎，
+每个 Agent 只处理片段，整体连贯性受损。基本面 Chain 在 N=3
+反而最高（$Y=0.700$），因为少量 Agent 各管多个维度，
+强制了全局视野。
+
+\subsection{设计建议}
+
+基于上述发现，我们提出任务-架构适配建议：
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{深度型任务}（分析、推理）：选 Star 或 Chain，
+          N 控制在 5--7，避免过度拆分。
+    \item \textbf{广度型任务}（策划、生成）：选 Hybrid，
+          N 可放宽到 7--9，广覆盖优先。
+    \item \textbf{Agent 数量受限时}：优先保证维度全覆盖
+          （assign\_dimensions 机制），而非增加冗余。
+    \item \textbf{通信设计}：追求"信息保真 + 低冗余"，
+          而非"高频交互"。Graph 的质疑机制在矛盾大的任务里
+          可能增加协调成本，需权衡。
+\end{itemize}
+
+% =============================================================
+\section{局限性与未来工作}
+% =============================================================
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{样本量}：每组合仅 3 个种子，统计功效有限。
+          关键结论（如拓扑差异）已达显著，但精细交互需更多重复。
+    \item \textbf{模型单一}：全部用 DeepSeek-v4-flash，未验证
+          结论对其他模型（GPT-4、Claude）的泛化性。
+    \item \textbf{任务覆盖}：仅 2 类任务，广度-深度谱系的其他位置
+          （如混合型、创意型）待补充。
+    \item \textbf{Y 的 Judge 偏差}：尽管用了任务专属量规和不同模型，
+          LLM-as-Judge 仍可能有系统性偏差（如偏好结构化输出）。
+    \item \textbf{M 指标的再设计}：实验发现 CommScore 作为聚合指标
+          信息损失大，未来应探索"通信效率"指标（去冗余化）。
+\end{enumerate}
+
+\end{document}

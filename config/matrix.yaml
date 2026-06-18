@@ -1,0 +1,42 @@
+# 实验矩阵。分阶段（A主效应/B数量消融/C约束对抗消融），每阶段独立可跑。
+# 详见 ../导论课/通信质量基准_整合版/PIPELINE_修正版.md §三
+
+tasks:
+  - key: fundamental
+    name: "公司基本面分析（深度型/分析推理型）"
+    data: "data_raw/fundamental/（用户放入，真实财报数据）"
+    agent_roles_N9: ["financial", "industry", "management", "macro", "valuation", "growth", "risk", "competitor", "sentiment"]
+    dimensions: [财务健康, 行业地位, 管理层能力, 宏观风险, 估值水平, 成长性]
+
+  - key: activity
+    name: "活动策划（广度型/创意协作型）"
+    data: "data_raw/activity/（合成数据，manifest声明synthetic）"
+    agent_roles_N9: [需求分析, 预算规划, 创意设计, 场地物料, 执行流程, 风险应急, 供应商, 宣传, 嘉宾邀约]
+    dimensions: [需求目标, 预算, 场地物料, 创意主题, 执行流程, 风险应急]
+
+topologies_all: [single, chain, star, graph, hybrid]
+
+ablation_N: [3, 5, 7, 9]        # Agent 数量消融
+ablation_constraint: [strict, loose]   # 通信约束消融
+repeats: 3                       # 每配置重复次数（消随机）
+
+# ── 分阶段（继承 PIPELINE 修正版 §三，精简版）──
+stages:
+
+  stage_A:  # 主效应：回答 Q0(优于单Agent吗)、Q1(哪种拓扑最优/任务依赖吗)
+    fixed: {N: 7, constraint: strict}
+    grid: "2任务 × 5拓扑 × 3重复 = 30 run"
+    answers: [Q0, Q1]
+
+  stage_B:  # 数量消融：回答 Q3(数量影响)
+    fixed: {topology: "<stage_A得出的最优拓扑>", constraint: strict}
+    grid: "2任务 × 4数量 × 3重复 = 24 run"
+    answers: [Q3_quantity]
+
+  stage_C:  # 约束/对抗消融：回答 Q3(约束影响)
+    fixed: {topology: "<最优>", N: 7}
+    grid: "2任务 × 2约束 × 3重复 = 24 run"
+    answers: [Q3_constraint]
+    _note: "对抗消融{none,judge,debate}为可选第三消融，资源允许时加跑。"
+
+total_runs: "~78 (A+B+C)，完整网格240+为后续扩展"

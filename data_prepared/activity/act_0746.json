@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0746",
+  "event_type": "电竞赛事",
+  "client": "体育赛事公司",
+  "scale_people": 900,
+  "budget_cny": 481000,
+  "duration_days": 3,
+  "location_pref": "综合体育馆",
+  "venue_options": [
+    {
+      "name": "电竞馆",
+      "capacity": 1143,
+      "rental_cny": 287000,
+      "feature": "需改造"
+    },
+    {
+      "name": "演艺中心",
+      "capacity": 988,
+      "rental_cny": 224000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "赛程编排",
+    "转播设备",
+    "线上直播并发"
+  ],
+  "stakeholders": [
+    "直播平台",
+    "线上观众",
+    "线下观众"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 529.5,
+    "budget_jitter": 1.009
+  },
+  "instance_id": "act_0746"
+}

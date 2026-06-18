@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0036",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 360,
+  "budget_cny": 254000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "国际会议中心",
+      "capacity": 455,
+      "rental_cny": 92000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "酒店宴会厅",
+      "capacity": 431,
+      "rental_cny": 115000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "含餐饮/节目/颁奖/抽奖",
+    "需应急预案",
+    "容纳全部员工",
+    "总预算内完成"
+  ],
+  "stakeholders": [
+    "行政/HR",
+    "员工",
+    "公司管理层",
+    "外部供应商"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 744.2,
+    "budget_jitter": 0.947
+  },
+  "instance_id": "act_0036"
+}

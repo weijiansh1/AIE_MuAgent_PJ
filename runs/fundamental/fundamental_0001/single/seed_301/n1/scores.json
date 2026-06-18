@@ -1,0 +1,33 @@
+{
+  "task": "fundamental",
+  "instance_id": "fundamental_0001",
+  "topology": "single",
+  "seed": "301",
+  "phi_recv": null,
+  "phi_sys": null,
+  "redundancy_gain": null,
+  "redundancy_rbar": null,
+  "turn_balance_B": null,
+  "fact_consistency_psi": null,
+  "dim_coverage_omega": null,
+  "closure_lambda": null,
+  "topology_specific": {},
+  "comm_score": null,
+  "comm_score_status": "single_no_communication",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.575,
+      "per_dim": {
+        "completeness": 3,
+        "accuracy": 1,
+        "depth": 4,
+        "coherence": 4,
+        "actionability": 3
+      },
+      "geometric_mean": 0.54,
+      "min_score": 0.2
+    }
+  },
+  "n_rounds": null,
+  "n_agents": 1
+}

@@ -1,0 +1,122 @@
+# 五种拓扑的完整定义。每种拓扑是一个「信息流契约」——
+# 每个 agent 能看到谁的输出、产出流向谁，由拓扑定义死。
+# 这是让「架构」成为可控变量的前提：都让 agent 自由看所有消息，就没有拓扑差异。
+#
+# 设计依据：../导论课/通信质量基准_整合版/PIPELINE_修正版.md §三
+# trace 记录规范：../DATA_RECORDING_SPEC.md §二
+
+# ── 贯穿原则：信息流契约 ──
+# 拓扑 = 信息可见性 + 汇聚结构。不是「对话风格」。
+# 每种拓扑回答：每个agent能看到谁的输出？产出流向哪里？
+
+topologies:
+
+  # ============================================================
+  # 拓扑 1 · Single（零通信基线）
+  # ============================================================
+  single:
+    description: "单Agent全量信息，独立完成→直接产报告。零通信。"
+    purpose: "Q0(多Agent凭什么比单Agent好)的对照锚点"
+    info_visibility: "1个agent拿全量任务数据"
+    aggregation: "无（直接产报告）"
+    autogen_impl: "单个 AssistantAgent，无 GroupChat"
+    routing_source: null
+    receiver: null
+    trace: "空（无agent间通信）"
+    M_metrics: "全 null（零通信无定义）"
+    only_eval: "Y"
+    n_agents: 1
+    _honesty: "给单agent全量信息是「理想单agent」的乐观上界。真实单agent可能因上下文限制拿不到全量——这是caveat，论文需声明。"
+    _expected_result: "若所有多Agent配置 ≤ Single → 多Agent无优势（证伪协作有益，负面但有价值）"
+
+  # ============================================================
+  # 拓扑 2 · Chain（链式，串行）
+  # ============================================================
+  chain:
+    description: "A1→A2→…→AN。每个agent只读上一个的输出。传话游戏。"
+    purpose: "测累积信息损失（数据加工不等式 H_RQ4）"
+    info_visibility: "A_i 只看 A_{i-1} 的输出。A_1 是唯一看原始数据的agent，其余都只看上游结论。"
+    _info_contract_note: "关键：只有A1看原始财报。A2看不到原始数据，只看到A1的分析结论。这是纯正的传话游戏，信息每传一手都损失。"
+    aggregation: "串行：A_1→A_2→…→A_N→报告"
+    autogen_impl: "显式串行编排（手动顺序调每个agent），不用GroupChat。把上一个的输出作为下一个的输入。"
+    routing_source: "explicit"
+    receiver: "明确（下一个agent）"
+    rounds: "固定 = N（每个agent发言一次）"
+    _fund_example: "数据分析师→基本面分析师→行业宏观分析师→市场分析师→…→报告撰写"
+    _expected_failure: "累积损失。Φ逐跳序列应单调下降，端到端Φ ≤ min(各跳Φ)。"
+
+  # ============================================================
+  # 拓扑 3 · Star（星形，Hub汇总）
+  # ============================================================
+  star:
+    description: "{A1..A_{N-1}}→Hub→报告。叶子并行产出，Hub汇总。"
+    purpose: "测Hub瓶颈（所有信息挤过一个节点压缩）"
+    info_visibility: "N-1个叶子各自只看原始数据，互不可见。只有Hub看到所有叶子。"
+    _info_contract_note: "关键：叶子之间完全隔离——财务分析师不知道行业分析师说了什么。这正是「广度型任务最优」假设(H1)的来源：各维度独立，辩论引入噪音。"
+    aggregation: "叶子→Hub(coordinator)→报告。Hub看到全部叶子后综合。"
+    autogen_impl: "显式编排。叶子并行产出，收齐后全部喂给Hub，Hub综合。不用GroupChat。"
+    routing_source: "explicit"
+    receiver: "Hub（叶子→Hub），broadcast（Hub→报告）"
+    hub: "coordinator（最后一个角色）"
+    rounds: "固定 = 2阶段（叶子1轮 + Hub综合1轮）"
+    _expected_failure: "Hub瓶颈。Hub把N-1份分析压缩成一份报告，必然丢信息。拓扑特异指标Bot(瓶颈度)应高。"
+    _vs_chain: "Chain是串行加压（每人看上一手），Star是并行后压缩（各看原始，Hub兜底）。失效模式完全不同。"
+
+  # ============================================================
+  # 拓扑 4 · Graph（图，自由辩论）
+  # ============================================================
+  graph:
+    description: "全员可见，SelectorGroupChat自由辩论→coordinator综合→报告。"
+    purpose: "测信息循环污染 vs 交叉验证收益（深度型任务最优候选 H2）"
+    info_visibility: "所有agent看到所有前文（broadcast），可自由辩论、质疑、修正。"
+    _info_contract_note: "关键：唯一一个agent能互相看见并反驳的拓扑。财务分析师能质疑行业分析师的结论。这是「深度型任务需要交叉验证」的机制。"
+    aggregation: "SelectorGroupChat多轮辩论→coordinator综合→报告"
+    autogen_impl: "SelectorGroupChat，LLM selector每轮自主选下一个speaker。selector看历史决策。"
+    routing_source: "selector"
+    receiver: "broadcast（autogen默认全员可见）"
+    _selector_note: "selector_decision记进trace（选了谁、为什么），可追溯。Φ遇broadcast用union公式。"
+    references_method: "prompt强制agent自标引用[ref:turn_3] + LLM抽取兜底。Graph是唯一需要自标引用的拓扑。"
+    rounds:
+      mode: "adaptive"           # 自适应停止（你的主张）
+      convergence_criterion: "连续 W=3 轮，新消息与前文的语义冗余 > 0.85（几乎没有新信息）"
+      max_rounds: 20             # 兜底硬上限（防爆跑）。设得足够宽，正常收敛(5-12轮)碰不到，只兜失控情况。
+      min_rounds: 4              # 最少4轮，避免过早停止
+      _max_rounds_rationale: "不是破坏自然性，是给不可靠的LLM selector兜底。autogen官方要求SelectorGroupChat必配max_turns。99%的run自然收敛碰不到上限。"
+      _truncation_handling: "超过max_rounds的run标记truncated=True，分析时透明处理（不cherry-pick，但单独看是否影响结论）。"
+    _convergence_reproducibility: "收敛判据固化（连续W轮冗余>0.85），任何人能复现「何时停」的判断。不是黑箱。"
+    _rounds_covariate: "轮数记进trace和manifest。中介分析时n_rounds作协变量控制（Y=β0+β1·topology+β2·n_rounds+β3·M+ε），剥除轮数影响后看拓扑效应。"
+    _expected_failure: "信息循环污染（错误反复强化）+ 协调开销（冗余高，R̄应高）。"
+    _vs_star: "Star隔离防污染但无交叉验证；Graph交叉验证但易污染。这是「不同任务最优拓扑不同」的核心对照。"
+
+  # ============================================================
+  # 拓扑 5 · Hybrid（星形+图组合，分区）
+  # ============================================================
+  hybrid:
+    description: "收集区(星形)→Hub→桥接→推理区(图辩论)→报告。分区分工。"
+    purpose: "折中（组内深度+组间广度），测桥接损失"
+    info_visibility: "两阶段。收集区：叶子星形，各自看原始数据→Hub。推理区：图，自由辩论。"
+    _info_contract_note: "关键：分区分工——收集区负责广度采集(像Star)，推理区负责深度辩论(像Graph)。两者靠Hub→推理区入口的桥接边连接。"
+    aggregation: "叶子→Hub→(桥接边)→推理区图辩论→报告"
+    autogen_impl: "叶子显式编排到Hub；Hub输出喂给推理区的SelectorGroupChat。"
+    routing_source: "混合（收集区explicit，推理区selector）"
+    partition: "ids = [收集区k个] + [Hub] + [推理区m个]，k+1+m=N，默认k=(N-1)//2，要求N≥5"
+    rounds:
+      collect_phase: "固定 = 2阶段（叶子1轮 + Hub综合1轮）"
+      reason_phase:
+        mode: "adaptive"
+        convergence_criterion: "同graph"
+        max_rounds: 20
+        min_rounds: 4
+    _fund_example: "收集区(3人)：财务/行业/宏观数据采集→Hub；推理区(3人)：估值/风险/策略分析师基于Hub综合数据辩论"
+    _expected_failure: "桥接损失。收集区多维度信息过Hub压缩成一份再传推理区，交接处必然丢信息。拓扑特异指标Bridge(桥接损失率)应显著。"
+
+# ============================================================
+# 五种拓扑对照速查
+# ============================================================
+# | 拓扑   | 信息可见性           | 汇聚        | routing   | 测什么失效   | 任务假设        |
+# |--------|---------------------|-------------|-----------|-------------|----------------|
+# | Single | 全量(1人)           | 无          | —         | (基线)      | Q0对照          |
+# | Chain  | 只看上一手          | 串行        | explicit  | 累积损失    | H_RQ4           |
+# | Star   | 各看原始,互不可见   | Hub         | explicit  | Hub瓶颈     | H1(广度型最优)  |
+# | Graph  | 全员可见,可辩论     | coordinator | selector  | 循环污染    | H2(深度型最优)  |
+# | Hybrid | 分区:采集→辩论      | Hub→图      | 混合      | 桥接损失    | 折中            |

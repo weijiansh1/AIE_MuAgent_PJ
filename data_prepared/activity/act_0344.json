@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0344",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 65,
+  "budget_cny": 185000,
+  "duration_days": 2,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 71,
+      "rental_cny": 21000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 81,
+      "rental_cny": 29000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "破冰/协作/休闲平衡",
+    "含住宿(若多日)",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "部门负责人",
+    "员工"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2895.5,
+    "budget_jitter": 0.982
+  },
+  "instance_id": "act_0344"
+}

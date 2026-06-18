@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0570",
+  "event_type": "婚礼",
+  "client": "明星夫妇(保密)",
+  "scale_people": 55,
+  "budget_cny": 155000,
+  "duration_days": 1,
+  "location_pref": "花园/庄园型场地",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 73,
+      "rental_cny": 15000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "艺术空间",
+      "capacity": 67,
+      "rental_cny": 23000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "双方家庭协调",
+    "含仪式/婚宴/摄影/流程",
+    "预算内完成",
+    "雨天预案(户外)"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "新人",
+    "双方家庭",
+    "婚庆团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2229.9,
+    "budget_jitter": 1.263
+  },
+  "instance_id": "act_0570"
+}

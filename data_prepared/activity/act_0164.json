@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0164",
+  "event_type": "新品发布会",
+  "client": "智能硬件初创",
+  "scale_people": 100,
+  "budget_cny": 608000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，利于传播",
+  "venue_options": [
+    {
+      "name": "艺术中心",
+      "capacity": 149,
+      "rental_cny": 44000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "品牌旗舰店",
+      "capacity": 119,
+      "rental_cny": 10000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "保密期前不泄露",
+    "含KOL邀约",
+    "需媒体区/体验区/直播"
+  ],
+  "stakeholders": [
+    "产品团队",
+    "直播平台",
+    "KOL",
+    "市场部",
+    "媒体"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 4477.0,
+    "budget_jitter": 1.358
+  },
+  "instance_id": "act_0164"
+}

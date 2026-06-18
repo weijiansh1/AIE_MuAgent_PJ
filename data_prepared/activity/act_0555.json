@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0555",
+  "event_type": "婚礼",
+  "client": "二婚家庭",
+  "scale_people": 79,
+  "budget_cny": 151000,
+  "duration_days": 1,
+  "location_pref": "目的地婚礼(异地)",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 80,
+      "rental_cny": 12000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 82,
+      "rental_cny": 25000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "雨天预案(户外)",
+    "含仪式/婚宴/摄影/流程",
+    "双方家庭协调"
+  ],
+  "stakeholders": [
+    "双方家庭",
+    "摄影团队",
+    "酒店",
+    "新人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1795.3,
+    "budget_jitter": 1.062
+  },
+  "instance_id": "act_0555"
+}

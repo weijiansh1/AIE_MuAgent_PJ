@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0112",
+  "event_type": "企业年会",
+  "client": "某科技公司",
+  "scale_people": 730,
+  "budget_cny": 403000,
+  "duration_days": 2,
+  "location_pref": "一线城市(北上广深)，交通便利",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 776,
+      "rental_cny": 81000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 716,
+      "rental_cny": 234000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 725,
+      "rental_cny": 96000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "需应急预案",
+    "总预算内完成",
+    "含餐饮/节目/颁奖/抽奖",
+    "容纳全部员工"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "行政/HR",
+    "员工"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 630.7,
+    "budget_jitter": 0.875
+  },
+  "instance_id": "act_0112"
+}

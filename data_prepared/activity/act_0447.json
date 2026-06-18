@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0447",
+  "event_type": "学术会议",
+  "client": "学会/协会",
+  "scale_people": 470,
+  "budget_cny": 842000,
+  "duration_days": 3,
+  "location_pref": "会议酒店",
+  "venue_options": [
+    {
+      "name": "会展中心",
+      "capacity": 470,
+      "rental_cny": 60000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "大学会议中心",
+      "capacity": 526,
+      "rental_cny": 56000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 631,
+      "rental_cny": 139000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "论文评审流程",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "讲者",
+    "参会者",
+    "组委会",
+    "学生志愿者"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1618.5,
+    "budget_jitter": 1.106
+  },
+  "instance_id": "act_0447"
+}

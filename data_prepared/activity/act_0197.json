@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0197",
+  "event_type": "新品发布会",
+  "client": "消费电子品牌",
+  "scale_people": 270,
+  "budget_cny": 507000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，利于传播",
+  "venue_options": [
+    {
+      "name": "地标建筑",
+      "capacity": 378,
+      "rental_cny": 52000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "艺术中心",
+      "capacity": 472,
+      "rental_cny": 143000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 354,
+      "rental_cny": 65000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "含KOL邀约",
+    "需媒体区/体验区/直播",
+    "线上直播并发"
+  ],
+  "stakeholders": [
+    "KOL",
+    "直播平台",
+    "产品团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1690.9,
+    "budget_jitter": 1.11
+  },
+  "instance_id": "act_0197"
+}

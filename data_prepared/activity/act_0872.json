@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0872",
+  "event_type": "行业论坛",
+  "client": "媒体集团",
+  "scale_people": 200,
+  "budget_cny": 287000,
+  "duration_days": 1,
+  "location_pref": "智库/商学院自有场地",
+  "venue_options": [
+    {
+      "name": "商务会所",
+      "capacity": 252,
+      "rental_cny": 69000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "智库自有场地",
+      "capacity": 211,
+      "rental_cny": 58000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "VIP接待",
+    "预算内完成",
+    "闭门圆桌(如需)",
+    "媒体管控"
+  ],
+  "stakeholders": [
+    "媒体",
+    "主办方",
+    "政商嘉宾",
+    "赞助商"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1525.6,
+    "budget_jitter": 0.939
+  },
+  "instance_id": "act_0872"
+}

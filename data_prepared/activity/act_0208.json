@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0208",
+  "event_type": "新品发布会",
+  "client": "汽车厂商",
+  "scale_people": 180,
+  "budget_cny": 336000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 282,
+      "rental_cny": 83000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 191,
+      "rental_cny": 72000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "艺术中心",
+      "capacity": 261,
+      "rental_cny": 29000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含KOL邀约",
+    "保密期前不泄露",
+    "线上直播并发"
+  ],
+  "stakeholders": [
+    "产品团队",
+    "直播平台",
+    "市场部",
+    "KOL",
+    "媒体"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1801.4,
+    "budget_jitter": 1.035
+  },
+  "instance_id": "act_0208"
+}

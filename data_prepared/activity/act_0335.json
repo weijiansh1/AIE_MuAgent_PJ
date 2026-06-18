@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0335",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 54,
+  "budget_cny": 70000,
+  "duration_days": 1,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 60,
+      "rental_cny": 11000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 69,
+      "rental_cny": 20000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "餐饮安排",
+    "含住宿(若多日)"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "部门负责人",
+    "行政"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1126.9,
+    "budget_jitter": 1.147
+  },
+  "instance_id": "act_0335"
+}

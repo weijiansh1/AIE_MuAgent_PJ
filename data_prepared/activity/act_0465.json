@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0465",
+  "event_type": "学术会议",
+  "client": "学会/协会",
+  "scale_people": 200,
+  "budget_cny": 417000,
+  "duration_days": 2,
+  "location_pref": "国际会议中心标准",
+  "venue_options": [
+    {
+      "name": "会展中心",
+      "capacity": 267,
+      "rental_cny": 94000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 271,
+      "rental_cny": 86000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "大学会议中心",
+      "capacity": 253,
+      "rental_cny": 53000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "预算内完成",
+    "含主旨/分会/海报",
+    "特邀讲者差旅"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "讲者",
+    "组委会"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2457.5,
+    "budget_jitter": 0.848
+  },
+  "instance_id": "act_0465"
+}

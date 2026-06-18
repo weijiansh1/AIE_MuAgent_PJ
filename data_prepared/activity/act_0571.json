@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0571",
+  "event_type": "婚礼",
+  "client": "跨国家庭",
+  "scale_people": 82,
+  "budget_cny": 205000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 113,
+      "rental_cny": 32000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 114,
+      "rental_cny": 23000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "个性化主题",
+    "含仪式/婚宴/摄影/流程",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "婚庆团队",
+    "酒店",
+    "摄影团队"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1826.7,
+    "budget_jitter": 1.37
+  },
+  "instance_id": "act_0571"
+}

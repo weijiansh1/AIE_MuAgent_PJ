@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0681",
+  "event_type": "城市庆典",
+  "client": "市政部门",
+  "scale_people": 3400,
+  "budget_cny": 1153000,
+  "duration_days": 5,
+  "location_pref": "多分会场(全市分布)",
+  "venue_options": [
+    {
+      "name": "公园",
+      "capacity": 5120,
+      "rental_cny": 1765000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "中心广场",
+      "capacity": 7878,
+      "rental_cny": 1815000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 6472,
+      "rental_cny": 2422000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "公共安全/交通疏导",
+    "预算内完成",
+    "媒体报道统筹",
+    "审批手续"
+  ],
+  "stakeholders": [
+    "演出团体",
+    "市民",
+    "政府",
+    "安保"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 289.8,
+    "budget_jitter": 1.17
+  },
+  "instance_id": "act_0681"
+}

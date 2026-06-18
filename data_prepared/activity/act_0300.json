@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0300",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 130,
+  "budget_cny": 206000,
+  "duration_days": 2,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "海边民宿群",
+      "capacity": 160,
+      "rental_cny": 30000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 157,
+      "rental_cny": 62000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "餐饮安排",
+    "破冰/协作/休闲平衡",
+    "含交通方案",
+    "含住宿(若多日)"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "团建教练",
+    "员工"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 2030.8,
+    "budget_jitter": 0.78
+  },
+  "instance_id": "act_0300"
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0333",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 140,
+  "budget_cny": 307000,
+  "duration_days": 3,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 154,
+      "rental_cny": 46000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 171,
+      "rental_cny": 35000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "破冰/协作/休闲平衡",
+    "含住宿(若多日)",
+    "餐饮安排",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "员工",
+    "团建教练",
+    "部门负责人"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2400.3,
+    "budget_jitter": 0.915
+  },
+  "instance_id": "act_0333"
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0058",
+  "event_type": "企业年会",
+  "client": "某医药企业",
+  "scale_people": 140,
+  "budget_cny": 208000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "国际会议中心",
+      "capacity": 162,
+      "rental_cny": 45000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 173,
+      "rental_cny": 24000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "总预算内完成",
+    "保密要求(如有)",
+    "容纳全部员工",
+    "含餐饮/节目/颁奖/抽奖"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "行政/HR",
+    "员工"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1405.1,
+    "budget_jitter": 1.058
+  },
+  "instance_id": "act_0058"
+}

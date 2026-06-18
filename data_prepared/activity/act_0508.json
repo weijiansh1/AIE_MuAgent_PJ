@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0508",
+  "event_type": "婚礼",
+  "client": "二婚家庭",
+  "scale_people": 220,
+  "budget_cny": 215000,
+  "duration_days": 1,
+  "location_pref": "目的地婚礼(异地)",
+  "venue_options": [
+    {
+      "name": "花园会所",
+      "capacity": 220,
+      "rental_cny": 22000,
+      "feature": "需改造"
+    },
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 304,
+      "rental_cny": 36000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "双方家庭协调",
+    "预算内完成",
+    "个性化主题"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "酒店",
+    "双方家庭",
+    "婚庆团队",
+    "新人"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "hard",
+  "_meta": {
+    "per_capita_cny": 1346.8,
+    "budget_jitter": 0.727
+  },
+  "instance_id": "act_0508"
+}

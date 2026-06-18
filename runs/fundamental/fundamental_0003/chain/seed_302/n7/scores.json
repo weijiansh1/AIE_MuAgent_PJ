@@ -1,0 +1,41 @@
+{
+  "task": "fundamental",
+  "instance_id": "fundamental_0003",
+  "topology": "chain",
+  "seed": "302",
+  "phi_recv": 0.6294,
+  "phi_sys": 0.9796,
+  "redundancy_gain": 0.3502,
+  "redundancy_rbar": 0.0239,
+  "turn_balance_B": 0.866,
+  "fact_consistency_psi": 0.6667,
+  "dim_coverage_omega": 1.0,
+  "closure_lambda": 1.0,
+  "topology_specific": {
+    "conflict": {
+      "conflict_freq": 0.0,
+      "resolve_rate": 1.0,
+      "stalemate": 0.0,
+      "n_challenges": 0,
+      "n_confirms": 0
+    }
+  },
+  "comm_score": 0.8443,
+  "comm_score_status": "ok",
+  "Y": {
+    "v4pro": {
+      "weighted_mean": 0.575,
+      "per_dim": {
+        "completeness": 3,
+        "accuracy": 1,
+        "depth": 4,
+        "coherence": 3,
+        "actionability": 4
+      },
+      "geometric_mean": 0.54,
+      "min_score": 0.2
+    }
+  },
+  "n_rounds": null,
+  "n_agents": 7
+}

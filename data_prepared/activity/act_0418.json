@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0418",
+  "event_type": "学术会议",
+  "client": "国家实验室",
+  "scale_people": 120,
+  "budget_cny": 276000,
+  "duration_days": 2,
+  "location_pref": "国际会议中心标准",
+  "venue_options": [
+    {
+      "name": "大学会议中心",
+      "capacity": 147,
+      "rental_cny": 59000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "会展中心",
+      "capacity": 155,
+      "rental_cny": 39000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "学术交流中心",
+      "capacity": 160,
+      "rental_cny": 40000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "同声传译(国际会议)",
+    "特邀讲者差旅",
+    "含主旨/分会/海报",
+    "论文评审流程"
+  ],
+  "stakeholders": [
+    "学生志愿者",
+    "参会者",
+    "组委会"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2165.4,
+    "budget_jitter": 1.063
+  },
+  "instance_id": "act_0418"
+}

@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0412",
+  "event_type": "学术会议",
+  "client": "工程院",
+  "scale_people": 150,
+  "budget_cny": 202000,
+  "duration_days": 4,
+  "location_pref": "一线城市，交通便利",
+  "venue_options": [
+    {
+      "name": "学术交流中心",
+      "capacity": 183,
+      "rental_cny": 22000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "会展中心",
+      "capacity": 152,
+      "rental_cny": 24000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "同声传译(国际会议)",
+    "含主旨/分会/海报",
+    "特邀讲者差旅"
+  ],
+  "stakeholders": [
+    "参会者",
+    "赞助商",
+    "讲者",
+    "组委会"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1156.9,
+    "budget_jitter": 1.165
+  },
+  "instance_id": "act_0412"
+}

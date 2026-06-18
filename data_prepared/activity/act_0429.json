@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0429",
+  "event_type": "学术会议",
+  "client": "学会/协会",
+  "scale_people": 170,
+  "budget_cny": 573000,
+  "duration_days": 3,
+  "location_pref": "大学校园或邻近",
+  "venue_options": [
+    {
+      "name": "学术交流中心",
+      "capacity": 231,
+      "rental_cny": 43000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "大学会议中心",
+      "capacity": 207,
+      "rental_cny": 33000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "同声传译(国际会议)",
+    "论文评审流程"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "组委会",
+    "学生志愿者",
+    "讲者"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2970.4,
+    "budget_jitter": 1.135
+  },
+  "instance_id": "act_0429"
+}

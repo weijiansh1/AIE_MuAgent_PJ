@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0269",
+  "event_type": "团队建设",
+  "client": "制造企业某车间",
+  "scale_people": 120,
+  "budget_cny": 199000,
+  "duration_days": 3,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 137,
+      "rental_cny": 30000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "山间营地",
+      "capacity": 152,
+      "rental_cny": 42000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "破冰/协作/休闲平衡",
+    "含住宿(若多日)",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "行政",
+    "部门负责人"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1426.9,
+    "budget_jitter": 1.164
+  },
+  "instance_id": "act_0269"
+}

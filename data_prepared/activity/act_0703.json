@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0703",
+  "event_type": "城市庆典",
+  "client": "市政部门",
+  "scale_people": 8800,
+  "budget_cny": 2191000,
+  "duration_days": 7,
+  "location_pref": "公园/公共空间",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 12807,
+      "rental_cny": 1717000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "文化广场",
+      "capacity": 16021,
+      "rental_cny": 5557000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "中心广场",
+      "capacity": 14560,
+      "rental_cny": 1849000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "多场次统筹",
+    "公共安全/交通疏导",
+    "媒体报道统筹",
+    "审批手续"
+  ],
+  "stakeholders": [
+    "市民",
+    "政府",
+    "媒体",
+    "安保"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 270.3,
+    "budget_jitter": 0.921
+  },
+  "instance_id": "act_0703"
+}

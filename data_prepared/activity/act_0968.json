@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0968",
+  "event_type": "校园文化节",
+  "client": "学院学生会",
+  "scale_people": 640,
+  "budget_cny": 52000,
+  "duration_days": 5,
+  "location_pref": "学生活动中心",
+  "venue_options": [
+    {
+      "name": "学生活动中心",
+      "capacity": 849,
+      "rental_cny": 183000,
+      "feature": "需改造"
+    },
+    {
+      "name": "礼堂",
+      "capacity": 995,
+      "rental_cny": 344000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "操场",
+      "capacity": 773,
+      "rental_cny": 235000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "校园安全合规",
+    "预算内完成(通常极紧)",
+    "多社团活动统筹",
+    "学生自主执行"
+  ],
+  "stakeholders": [
+    "各社团",
+    "学生会",
+    "赞助商(如有)"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 72.4,
+    "budget_jitter": 1.127
+  },
+  "instance_id": "act_0968"
+}

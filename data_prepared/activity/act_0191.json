@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0191",
+  "event_type": "新品发布会",
+  "client": "食品饮料公司",
+  "scale_people": 290,
+  "budget_cny": 1493000,
+  "duration_days": 1,
+  "location_pref": "品牌总部所在城市",
+  "venue_options": [
+    {
+      "name": "艺术中心",
+      "capacity": 491,
+      "rental_cny": 141000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 517,
+      "rental_cny": 125000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "含KOL邀约",
+    "预算内完成",
+    "线上直播并发",
+    "保密期前不泄露"
+  ],
+  "stakeholders": [
+    "产品团队",
+    "市场部",
+    "直播平台",
+    "KOL",
+    "媒体"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 3820.4,
+    "budget_jitter": 1.348
+  },
+  "instance_id": "act_0191"
+}

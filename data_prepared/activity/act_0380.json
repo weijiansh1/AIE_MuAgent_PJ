@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0380",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 32,
+  "budget_cny": 68000,
+  "duration_days": 3,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "海边民宿群",
+      "capacity": 32,
+      "rental_cny": 5000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 38,
+      "rental_cny": 13000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 41,
+      "rental_cny": 16000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "破冰/协作/休闲平衡",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "行政",
+    "团建教练"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1723.8,
+    "budget_jitter": 1.239
+  },
+  "instance_id": "act_0380"
+}

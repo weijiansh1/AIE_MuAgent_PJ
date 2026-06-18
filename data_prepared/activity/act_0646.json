@@ -1,0 +1,46 @@
+{
+  "scenario_id": "act_0646",
+  "event_type": "行业展会",
+  "client": "行业协会",
+  "scale_people": 1800,
+  "budget_cny": 1547000,
+  "duration_days": 5,
+  "location_pref": "国际展览中心",
+  "venue_options": [
+    {
+      "name": "国际展览中心",
+      "capacity": 3009,
+      "rental_cny": 990000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "体育馆改造展场",
+      "capacity": 2695,
+      "rental_cny": 582000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "会议中心展厅",
+      "capacity": 3521,
+      "rental_cny": 565000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "参展商管理",
+    "安保/人流管控",
+    "含展位/论坛/对接"
+  ],
+  "stakeholders": [
+    "主办方",
+    "安保",
+    "观众"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 837.9,
+    "budget_jitter": 1.026
+  },
+  "instance_id": "act_0646"
+}

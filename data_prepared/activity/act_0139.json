@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0139",
+  "event_type": "企业年会",
+  "client": "某咨询公司",
+  "scale_people": 150,
+  "budget_cny": 237000,
+  "duration_days": 1,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "户外广场",
+      "capacity": 207,
+      "rental_cny": 61000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "企业自有礼堂",
+      "capacity": 190,
+      "rental_cny": 63000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "容纳全部员工",
+    "需应急预案",
+    "保密要求(如有)"
+  ],
+  "stakeholders": [
+    "外部供应商",
+    "演出团队",
+    "公司管理层"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1226.4,
+    "budget_jitter": 1.289
+  },
+  "instance_id": "act_0139"
+}

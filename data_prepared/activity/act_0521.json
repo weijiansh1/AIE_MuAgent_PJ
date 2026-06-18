@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0521",
+  "event_type": "婚礼",
+  "client": "跨国家庭",
+  "scale_people": 240,
+  "budget_cny": 448000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "艺术空间",
+      "capacity": 245,
+      "rental_cny": 47000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 345,
+      "rental_cny": 63000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "个性化主题",
+    "双方家庭协调",
+    "预算内完成",
+    "雨天预案(户外)"
+  ],
+  "stakeholders": [
+    "摄影团队",
+    "酒店",
+    "新人",
+    "婚庆团队",
+    "双方家庭"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1332.9,
+    "budget_jitter": 1.399
+  },
+  "instance_id": "act_0521"
+}

@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0312",
+  "event_type": "团队建设",
+  "client": "金融机构某团队",
+  "scale_people": 150,
+  "budget_cny": 213000,
+  "duration_days": 3,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "近郊度假村",
+      "capacity": 168,
+      "rental_cny": 54000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 194,
+      "rental_cny": 20000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "城市团建基地",
+      "capacity": 172,
+      "rental_cny": 57000,
+      "feature": "需改造"
+    }
+  ],
+  "constraints": [
+    "含住宿(若多日)",
+    "破冰/协作/休闲平衡",
+    "预算内完成",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "部门负责人",
+    "团建教练",
+    "员工",
+    "行政"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1147.5,
+    "budget_jitter": 1.235
+  },
+  "instance_id": "act_0312"
+}

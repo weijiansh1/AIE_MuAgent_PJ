@@ -1,0 +1,43 @@
+{
+  "scenario_id": "act_0734",
+  "event_type": "城市庆典",
+  "client": "市政部门",
+  "scale_people": 10100,
+  "budget_cny": 2664000,
+  "duration_days": 6,
+  "location_pref": "公园/公共空间",
+  "venue_options": [
+    {
+      "name": "文化广场",
+      "capacity": 17244,
+      "rental_cny": 6192000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 15310,
+      "rental_cny": 2776000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "媒体报道统筹",
+    "审批手续",
+    "公共安全/交通疏导",
+    "多场次统筹"
+  ],
+  "stakeholders": [
+    "媒体",
+    "市民",
+    "政府",
+    "安保",
+    "演出团体"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 229.6,
+    "budget_jitter": 1.149
+  },
+  "instance_id": "act_0734"
+}

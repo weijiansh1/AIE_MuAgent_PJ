@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0299",
+  "event_type": "团队建设",
+  "client": "外企中国区",
+  "scale_people": 27,
+  "budget_cny": 49000,
+  "duration_days": 2,
+  "location_pref": "周边城市短途",
+  "venue_options": [
+    {
+      "name": "海边民宿群",
+      "capacity": 33,
+      "rental_cny": 5000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "温泉酒店",
+      "capacity": 31,
+      "rental_cny": 8000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "近郊度假村",
+      "capacity": 29,
+      "rental_cny": 11000,
+      "feature": "受天气影响"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "破冰/协作/休闲平衡",
+    "餐饮安排"
+  ],
+  "stakeholders": [
+    "行政",
+    "员工",
+    "部门负责人",
+    "团建教练"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1919.6,
+    "budget_jitter": 0.945
+  },
+  "instance_id": "act_0299"
+}

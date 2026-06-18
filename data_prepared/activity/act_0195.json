@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0195",
+  "event_type": "新品发布会",
+  "client": "食品饮料公司",
+  "scale_people": 280,
+  "budget_cny": 620000,
+  "duration_days": 1,
+  "location_pref": "地标性场地",
+  "venue_options": [
+    {
+      "name": "品牌旗舰店",
+      "capacity": 330,
+      "rental_cny": 70000,
+      "feature": "配套齐全"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 487,
+      "rental_cny": 187000,
+      "feature": "交通不便"
+    }
+  ],
+  "constraints": [
+    "需媒体区/体验区/直播",
+    "预算内完成",
+    "含KOL邀约"
+  ],
+  "stakeholders": [
+    "直播平台",
+    "产品团队",
+    "KOL",
+    "媒体"
+  ],
+  "success_criteria": "多方利益平衡，执行细节到位",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2143.9,
+    "budget_jitter": 1.032
+  },
+  "instance_id": "act_0195"
+}

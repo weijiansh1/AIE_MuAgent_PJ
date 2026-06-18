@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0162",
+  "event_type": "新品发布会",
+  "client": "美妆品牌",
+  "scale_people": 120,
+  "budget_cny": 413000,
+  "duration_days": 1,
+  "location_pref": "一线城市(北上广深)，利于传播",
+  "venue_options": [
+    {
+      "name": "科技园区展厅",
+      "capacity": 146,
+      "rental_cny": 43000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 159,
+      "rental_cny": 53000,
+      "feature": "免费但容量有限"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 137,
+      "rental_cny": 35000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "保密期前不泄露",
+    "线上直播并发",
+    "含KOL邀约",
+    "需媒体区/体验区/直播"
+  ],
+  "stakeholders": [
+    "媒体",
+    "市场部",
+    "KOL",
+    "产品团队",
+    "直播平台"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2991.3,
+    "budget_jitter": 1.151
+  },
+  "instance_id": "act_0162"
+}

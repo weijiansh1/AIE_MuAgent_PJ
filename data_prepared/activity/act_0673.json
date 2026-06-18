@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0673",
+  "event_type": "行业展会",
+  "client": "行业协会",
+  "scale_people": 4700,
+  "budget_cny": 5255000,
+  "duration_days": 5,
+  "location_pref": "一线/新一线城市",
+  "venue_options": [
+    {
+      "name": "临时展棚区",
+      "capacity": 9188,
+      "rental_cny": 2401000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "国际展览中心",
+      "capacity": 7584,
+      "rental_cny": 1856000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "含展位/论坛/对接",
+    "物流布撤展",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "主办方",
+    "安保",
+    "场馆"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 989.7,
+    "budget_jitter": 1.13
+  },
+  "instance_id": "act_0673"
+}

@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0321",
+  "event_type": "团队建设",
+  "client": "创业公司全员",
+  "scale_people": 40,
+  "budget_cny": 60000,
+  "duration_days": 2,
+  "location_pref": "近郊/度假型场地",
+  "venue_options": [
+    {
+      "name": "山间营地",
+      "capacity": 48,
+      "rental_cny": 7000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 40,
+      "rental_cny": 14000,
+      "feature": "含住宿餐饮"
+    }
+  ],
+  "constraints": [
+    "含交通方案",
+    "餐饮安排",
+    "含住宿(若多日)",
+    "破冰/协作/休闲平衡"
+  ],
+  "stakeholders": [
+    "团建教练",
+    "员工",
+    "部门负责人",
+    "行政"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1423.1,
+    "budget_jitter": 1.059
+  },
+  "instance_id": "act_0321"
+}

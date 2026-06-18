@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0575",
+  "event_type": "婚礼",
+  "client": "二婚家庭",
+  "scale_people": 240,
+  "budget_cny": 433000,
+  "duration_days": 1,
+  "location_pref": "目的地婚礼(异地)",
+  "venue_options": [
+    {
+      "name": "精品酒店",
+      "capacity": 342,
+      "rental_cny": 28000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 247,
+      "rental_cny": 81000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "个性化主题",
+    "含仪式/婚宴/摄影/流程"
+  ],
+  "stakeholders": [
+    "酒店",
+    "摄影团队",
+    "婚庆团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1290.9,
+    "budget_jitter": 1.399
+  },
+  "instance_id": "act_0575"
+}

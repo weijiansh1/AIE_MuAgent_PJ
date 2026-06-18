@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0623",
+  "event_type": "行业展会",
+  "client": "会展公司",
+  "scale_people": 1100,
+  "budget_cny": 584000,
+  "duration_days": 5,
+  "location_pref": "会展中心",
+  "venue_options": [
+    {
+      "name": "临时展棚区",
+      "capacity": 1794,
+      "rental_cny": 702000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "体育馆改造展场",
+      "capacity": 1343,
+      "rental_cny": 372000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "国际展览中心",
+      "capacity": 1654,
+      "rental_cny": 174000,
+      "feature": "专业转播设备"
+    }
+  ],
+  "constraints": [
+    "安保/人流管控",
+    "物流布撤展",
+    "参展商管理"
+  ],
+  "stakeholders": [
+    "场馆",
+    "安保",
+    "观众",
+    "主办方",
+    "参展商"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 425.3,
+    "budget_jitter": 1.248
+  },
+  "instance_id": "act_0623"
+}

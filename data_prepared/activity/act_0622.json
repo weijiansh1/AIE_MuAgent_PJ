@@ -1,0 +1,42 @@
+{
+  "scenario_id": "act_0622",
+  "event_type": "行业展会",
+  "client": "行业协会",
+  "scale_people": 3900,
+  "budget_cny": 1229000,
+  "duration_days": 2,
+  "location_pref": "会展中心",
+  "venue_options": [
+    {
+      "name": "临时展棚区",
+      "capacity": 6546,
+      "rental_cny": 1972000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "会议中心展厅",
+      "capacity": 7703,
+      "rental_cny": 2214000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "物流布撤展",
+    "预算内完成",
+    "参展商管理",
+    "安保/人流管控"
+  ],
+  "stakeholders": [
+    "观众",
+    "场馆",
+    "安保",
+    "参展商"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 326.5,
+    "budget_jitter": 0.965
+  },
+  "instance_id": "act_0622"
+}

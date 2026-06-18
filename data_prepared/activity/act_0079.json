@@ -1,0 +1,47 @@
+{
+  "scenario_id": "act_0079",
+  "event_type": "企业年会",
+  "client": "某金融机构",
+  "scale_people": 2000,
+  "budget_cny": 2156000,
+  "duration_days": 2,
+  "location_pref": "二线城市，本地资源为主",
+  "venue_options": [
+    {
+      "name": "酒店宴会厅",
+      "capacity": 2832,
+      "rental_cny": 334000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "国际会议中心",
+      "capacity": 2271,
+      "rental_cny": 274000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "体育馆",
+      "capacity": 2801,
+      "rental_cny": 902000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "保密要求(如有)",
+    "需应急预案",
+    "含餐饮/节目/颁奖/抽奖",
+    "容纳全部员工"
+  ],
+  "stakeholders": [
+    "员工",
+    "外部供应商",
+    "演出团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 882.5,
+    "budget_jitter": 1.222
+  },
+  "instance_id": "act_0079"
+}

@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0544",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 57,
+  "budget_cny": 97000,
+  "duration_days": 1,
+  "location_pref": "目的地婚礼(异地)",
+  "venue_options": [
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 60,
+      "rental_cny": 8000,
+      "feature": "专业转播设备"
+    },
+    {
+      "name": "精品酒店",
+      "capacity": 62,
+      "rental_cny": 9000,
+      "feature": "地标性强"
+    },
+    {
+      "name": "花园会所",
+      "capacity": 67,
+      "rental_cny": 11000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "双方家庭协调",
+    "个性化主题",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "新人",
+    "双方家庭",
+    "酒店",
+    "婚庆团队",
+    "摄影团队"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1246.7,
+    "budget_jitter": 1.364
+  },
+  "instance_id": "act_0544"
+}

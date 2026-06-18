@@ -1,0 +1,32 @@
+{
+  "_comment": "模型版本与分工。被测Agent统一用deepseek-v4-flash保证H0(个体能力常量)；Judge用不同模型族GLM规避自偏好。改模型=重跑全部实验。",
+  "framework": {
+    "name": "autogen",
+    "version": ">=0.4",
+    "_note": "autogen v0.4+ AgentChat API (AssistantAgent / SelectorGroupChat)。固定版本写 requirements.txt。"
+  },
+  "agents": {
+    "model": "deepseek-v4-flash",
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "temperature": 0.3,
+    "role": "被测Agent群（全部拓扑/任务/消融配置统一使用，保证H0）"
+  },
+  "judge": {
+    "primary": {
+      "model": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com",
+      "temperature": 0.0,
+      "role": "主分析Y来源（中介分析/拓扑排行用此Judge的分）"
+    },
+    "_judge_rationale": "Judge用deepseek-v4-pro（比被测flash更强）。同平台不同能力层级：pro评分能力>flash，保证Judge可信。原计划用GLM-5.1但key欠费(429)，改用deepseek-v4-pro。自偏好风险：被测和Judge同平台但不同模型，风险低于同模型，论文声明。",
+    "dimensions": ["completeness", "accuracy", "depth", "coherence", "actionability"],
+    "_dimensions_note": "只评5个通用维度(进主Y)。任务专属维度本版不评，省成本。",
+    "n_samples": 3,
+    "_n_samples_note": "每维度采样3次取中位(规范≥3降噪)。"
+  },
+  "env_keys": {
+    "deepseek": "DEEPSEEK_API_KEY"
+  }
+}

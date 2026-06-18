@@ -1,0 +1,49 @@
+{
+  "scenario_id": "act_0483",
+  "event_type": "婚礼",
+  "client": "新人",
+  "scale_people": 300,
+  "budget_cny": 439000,
+  "duration_days": 1,
+  "location_pref": "精品酒店",
+  "venue_options": [
+    {
+      "name": "精品酒店",
+      "capacity": 339,
+      "rental_cny": 75000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "海边/山顶仪式区",
+      "capacity": 398,
+      "rental_cny": 97000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "庄园别墅",
+      "capacity": 350,
+      "rental_cny": 128000,
+      "feature": "媒体友好"
+    }
+  ],
+  "constraints": [
+    "个性化主题",
+    "双方家庭协调",
+    "雨天预案(户外)",
+    "预算内完成"
+  ],
+  "stakeholders": [
+    "婚庆团队",
+    "酒店",
+    "新人",
+    "双方家庭",
+    "摄影团队"
+  ],
+  "success_criteria": "预算内覆盖创意/预算/场地/流程/风险5维度，方案完整可执行",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 1119.2,
+    "budget_jitter": 1.309
+  },
+  "instance_id": "act_0483"
+}

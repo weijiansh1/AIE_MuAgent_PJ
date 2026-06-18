@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0715",
+  "event_type": "城市庆典",
+  "client": "文旅局",
+  "scale_people": 19200,
+  "budget_cny": 11164000,
+  "duration_days": 4,
+  "location_pref": "文化地标",
+  "venue_options": [
+    {
+      "name": "体育馆",
+      "capacity": 39584,
+      "rental_cny": 12722000,
+      "feature": "媒体友好"
+    },
+    {
+      "name": "中心广场",
+      "capacity": 30806,
+      "rental_cny": 3982000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "多场次统筹",
+    "审批手续",
+    "公共安全/交通疏导"
+  ],
+  "stakeholders": [
+    "安保",
+    "政府",
+    "市民",
+    "演出团体"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 487.5,
+    "budget_jitter": 1.193
+  },
+  "instance_id": "act_0715"
+}

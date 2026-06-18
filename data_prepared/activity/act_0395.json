@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0395",
+  "event_type": "学术会议",
+  "client": "国家实验室",
+  "scale_people": 100,
+  "budget_cny": 109000,
+  "duration_days": 3,
+  "location_pref": "大学校园或邻近",
+  "venue_options": [
+    {
+      "name": "会展中心",
+      "capacity": 122,
+      "rental_cny": 41000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "星级酒店",
+      "capacity": 111,
+      "rental_cny": 43000,
+      "feature": "免费但容量有限"
+    }
+  ],
+  "constraints": [
+    "特邀讲者差旅",
+    "含主旨/分会/海报",
+    "论文评审流程"
+  ],
+  "stakeholders": [
+    "学生志愿者",
+    "讲者",
+    "赞助商",
+    "参会者"
+  ],
+  "success_criteria": "流程严谨，风险可控，预算不超",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1082.2,
+    "budget_jitter": 1.008
+  },
+  "instance_id": "act_0395"
+}

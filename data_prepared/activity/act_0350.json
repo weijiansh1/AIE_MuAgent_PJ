@@ -1,0 +1,41 @@
+{
+  "scenario_id": "act_0350",
+  "event_type": "团队建设",
+  "client": "互联网公司某部门",
+  "scale_people": 92,
+  "budget_cny": 126000,
+  "duration_days": 2,
+  "location_pref": "自然景区",
+  "venue_options": [
+    {
+      "name": "城市团建基地",
+      "capacity": 98,
+      "rental_cny": 23000,
+      "feature": "含住宿餐饮"
+    },
+    {
+      "name": "海边民宿群",
+      "capacity": 100,
+      "rental_cny": 11000,
+      "feature": "配套齐全"
+    }
+  ],
+  "constraints": [
+    "破冰/协作/休闲平衡",
+    "餐饮安排",
+    "含交通方案"
+  ],
+  "stakeholders": [
+    "行政",
+    "部门负责人",
+    "员工",
+    "团建教练"
+  ],
+  "success_criteria": "低预算下参与度与创意最大化",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 1507.6,
+    "budget_jitter": 0.907
+  },
+  "instance_id": "act_0350"
+}

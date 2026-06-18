@@ -1,0 +1,48 @@
+{
+  "scenario_id": "act_0154",
+  "event_type": "新品发布会",
+  "client": "食品饮料公司",
+  "scale_people": 300,
+  "budget_cny": 868000,
+  "duration_days": 1,
+  "location_pref": "线上+线下融合",
+  "venue_options": [
+    {
+      "name": "星级酒店",
+      "capacity": 326,
+      "rental_cny": 93000,
+      "feature": "需分会场/分批"
+    },
+    {
+      "name": "地标建筑",
+      "capacity": 502,
+      "rental_cny": 178000,
+      "feature": "受天气影响"
+    },
+    {
+      "name": "科技园区展厅",
+      "capacity": 513,
+      "rental_cny": 73000,
+      "feature": "需分会场/分批"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "线上直播并发",
+    "保密期前不泄露"
+  ],
+  "stakeholders": [
+    "产品团队",
+    "媒体",
+    "市场部",
+    "直播平台",
+    "KOL"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "medium",
+  "_meta": {
+    "per_capita_cny": 2660.5,
+    "budget_jitter": 1.088
+  },
+  "instance_id": "act_0154"
+}

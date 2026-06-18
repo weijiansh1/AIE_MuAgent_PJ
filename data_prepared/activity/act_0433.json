@@ -1,0 +1,40 @@
+{
+  "scenario_id": "act_0433",
+  "event_type": "学术会议",
+  "client": "学会/协会",
+  "scale_people": 240,
+  "budget_cny": 606000,
+  "duration_days": 3,
+  "location_pref": "大学校园或邻近",
+  "venue_options": [
+    {
+      "name": "会展中心",
+      "capacity": 287,
+      "rental_cny": 111000,
+      "feature": "交通不便"
+    },
+    {
+      "name": "学术交流中心",
+      "capacity": 270,
+      "rental_cny": 83000,
+      "feature": "地标性强"
+    }
+  ],
+  "constraints": [
+    "预算内完成",
+    "特邀讲者差旅",
+    "论文评审流程"
+  ],
+  "stakeholders": [
+    "赞助商",
+    "讲者",
+    "组委会"
+  ],
+  "success_criteria": "创意亮点突出，传播/参与效果好",
+  "difficulty": "easy",
+  "_meta": {
+    "per_capita_cny": 2197.5,
+    "budget_jitter": 1.149
+  },
+  "instance_id": "act_0433"
+}
